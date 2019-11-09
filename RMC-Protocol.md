@@ -17,6 +17,7 @@ This is a simple remote method call protocol that lies on top of the [PRUDP Prot
 | 0x5 | 1 | 0=Error 1=Success |
 
 **On success:**
+
 | Offset | Size | Description |
 | -------- | -------- | -------- |
 | 0x6 | 4 | Call id |

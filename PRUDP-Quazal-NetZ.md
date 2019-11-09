@@ -1,6 +1,6 @@
 # PRUDP/Quazal Packet/NetZ
 
-* QPacket Format
+* [QPacket Format](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format)
 * SYN Packet
 * CONNECT Packet
 * DATA Packet

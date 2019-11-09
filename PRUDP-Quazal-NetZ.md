@@ -8,3 +8,4 @@
 * DISCONNECT Packet
 * Compression
 * Encryption
+* Checksum

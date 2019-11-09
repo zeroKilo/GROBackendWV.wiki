@@ -1,3 +1,3 @@
 # **Research Information**
 
-* PRUDP-Protocol
+* [PRUDP-Protocol](https://github.com/Kinnay/NintendoClients/wiki/PRUDP-Protocol)

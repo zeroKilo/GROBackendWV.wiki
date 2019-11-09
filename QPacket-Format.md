@@ -60,11 +60,11 @@ VPort is a single byte that is split in upper nibble and lower nibble, the lower
 This byte contains again 2 information. The upper 5 bits contain the flags and the lower 3 bits contain the packet type.
 
 Possible Types:
-* SYN
-* CONNECT
-* DATA
-* DISCONNECT
-* PING
+* SYN = 0
+* CONNECT = 0
+* DATA = 0
+* DISCONNECT = 0
+* PING = 0
 
 Possible Flags:
 * FLAG_ACK = 1

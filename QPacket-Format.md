@@ -1,4 +1,9 @@
 # QPacket Format
+
+* [Example Packet](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#example-packet)
+* [VPort Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#vport-structure)
+* [Packet Type Flags Byte Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#packet-type-flags)
+
 `
 
 	QPacket {

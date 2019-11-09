@@ -3,8 +3,8 @@
 ## General Information
 
 * [General Overview](https://github.com/zeroKilo/GRPBackendWV/wiki/Networking---Overview)
-* PRUDP/Quazal/NetZ
-* RMC
+* [PRUDP/Quazal/NetZ](https://github.com/zeroKilo/GRPBackendWV/wiki/PRUDP-Quazal-NetZ)
+* [RMC](https://github.com/zeroKilo/GRPBackendWV/wiki/RMC)
 
 ## Reversing Help
 

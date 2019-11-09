@@ -61,10 +61,10 @@ This byte contains again 2 information. The upper 5 bits contain the flags and t
 
 Possible Types:
 * SYN = 0
-* CONNECT = 0
-* DATA = 0
-* DISCONNECT = 0
-* PING = 0
+* CONNECT = 1
+* DATA = 2
+* DISCONNECT = 3
+* PING = 4
 
 Possible Flags:
 * FLAG_ACK = 1

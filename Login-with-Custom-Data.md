@@ -49,7 +49,7 @@ after user and classname follow two uints, the latter one contains the remaining
 	public ushort unk4 = 0x1;
 	public ushort unk5 = 0;`
 
-the PID in the kerberos ticket has to match the PID in the outher packet. the connection string should use a different port for the secure server. 
+the PID in the kerberos ticket has to match the PID in the outer packet. the connection string should use a different port for the secure server. 
 
 ### Example
 `

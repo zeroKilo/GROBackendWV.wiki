@@ -1,5 +1,5 @@
 # QPacket Checksum Algorithm
-this checksum algorithm uses the key from yeti.ini in its calculation
+this checksum algorithm uses the key from [yeti.ini](https://github.com/zeroKilo/GRPBackendWV/wiki/Yeti.ini) in its calculation
 
 ## Example Code
 

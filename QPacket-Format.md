@@ -76,3 +76,27 @@ Possible Flags:
 * FLAG_RELIABLE = 2
 * FLAG_NEED_ACK = 4
 * FLAG_HAS_SIZE = 8
+
+### Session ID
+this is a unique ID that will be used in response packets to distinguish different sessions of a stream, its simply reused in the reply packet
+
+### Signature
+in the first SYN response, the server sends an additional Connection ID, this is used by the client/game for further requests by the client as signature, so the server can distinguish between different clients. the client in his first CONNECT packet also has a connection signature field, which the server will use for all future responses.
+
+### Sequence ID
+this is used to match request and response packets, in that both packets must have the same SeqID
+
+### Connection Signature
+this field is ONLY present in the SYN and CONNECT packets and is used to assigned the other side a signature
+
+### Part Number
+this field is ONLY present in DATA packets and is used to reassemble bigger DATA payloads
+
+### Payload Size
+this field is ONLY present if the flag field contains FLAG_HAS_SIZE and contains the size of the following payload
+
+### Payload
+this byte array are the rest of the packet bytes minus the checksum byte at the end, usually only DATA packets contain payloads, which in turn contain encrypted and compressed RMC packets. But on the first CONNECT packet by the client to the secure server, it also contains a payload, a kerberos ticket it request beforehand
+
+### Checksum
+this byte is checksum of all packet bytes with the key from yeti.ini

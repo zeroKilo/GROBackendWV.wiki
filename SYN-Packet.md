@@ -36,4 +36,5 @@ this packet is the first UDP packet a client sends to make a connection. Session
 		PayLoad      : 
 		Checksum     : 0x6F
 	}
+	09.11.2019 18:47:44 : [UDP Redirector] send : UDPPacket { SYN (  A   )}
 	`

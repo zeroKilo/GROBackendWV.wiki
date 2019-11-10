@@ -8,7 +8,7 @@ a kerberos ticket is used to authenticate a client to a secure server, the conte
         public byte[] ticketBuffer;`
 the session key is a 16 byte random key that is used for decrypting and encrypting other buffers. the server PID should match the connection string PID that was used before. the ticketBuffer contains unknown data, but 36 bytes of random data is ok too, because the client never has to process this.
 
-After the content is created, is a encrypted with a key thats derived from the user PID. It uses them RC4 encryption as used in the DATA QPackets. After that a 16 byte HMAC of the encrypted buffer is appended
+After the content is created, it is encrypted with a key thats derived from the user PID. It uses them RC4 encryption as used in the DATA QPackets. After that a 16 byte HMAC of the encrypted buffer is appended
 
 ## Example Code for Generating
 

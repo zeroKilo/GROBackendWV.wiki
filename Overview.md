@@ -10,7 +10,7 @@
 5. it also request a [kerberos ticket](https://github.com/zeroKilo/GRPBackendWV/wiki/Kerberos-Ticket) for connecting to the secure server
 
 ### Entering Lobby
-1. it now connects to the secure server with PRUDP again, this time the CONNECT QPacket has a payload and its the requested ticket 
+1. it now connects to the secure server with PRUDP again, this time the [CONNECT](https://github.com/zeroKilo/GRPBackendWV/wiki/CONNECT-Packet) QPacket has a payload and its the requested ticket 
 2. todo
 
 ## Ports used

@@ -2,6 +2,7 @@
 this packet is send after login button is pressed, it contains the username and password, the online key is an empty string
 * [Request Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/Login-with-Custom-Data#request-packet-structure)
 * [Response Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/Login-with-Custom-Data#response-packet-structure)
+* [Example Packet Exchange](https://github.com/zeroKilo/GRPBackendWV/wiki/Login-with-Custom-Data#example-packet-exchange)
 
 ## Request Packet Structure
 `

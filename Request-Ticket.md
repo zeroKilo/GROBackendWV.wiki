@@ -1,8 +1,8 @@
 # Request Ticket
 this packet is send after the login to request a kerberos ticket for login to the secure server
-* [Request Packet Structure]()
-* [Response Packet Structure]()
-* [Example Packet Exchange]()
+* [Request Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/Request-Ticket#request-packet-structure)
+* [Response Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/Request-Ticket#response-packet-structure)
+* [Example Packet Exchange](https://github.com/zeroKilo/GRPBackendWV/wiki/Request-Ticket#example-packet-exchange)
 
 ## Request Packet Structure
 `

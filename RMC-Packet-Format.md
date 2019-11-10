@@ -20,6 +20,8 @@ Example: `48 00 00 00 8A 08 00 00 00 02 00 00 00 ...`
 * * the most significant bit (0x80) defines if its a request(=1) or a response(=0), the 7 other bits make up the protocol value
 * * if the protocol value is 0x7F (all bits on) then 2 additional bytes have to be read and interpreted as a 16bit protocol value
 
+![](https://i.imgur.com/LmmtMpj.png)
+
 now the processing depends on the req/res flag in the protocol byte
 ### if its a request
 * then come 4 bytes as UINT containing the call id

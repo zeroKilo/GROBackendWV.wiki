@@ -1,0 +1,1 @@
+# QPacket Checksum Algorithm

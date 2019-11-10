@@ -3,6 +3,14 @@
 * [Example Packet](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#example-packet)
 * [VPort Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#vport-structure)
 * [Packet Type Flags Byte Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#packet-type-flags)
+* [Session ID](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#session-id)
+* [Signature](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#signature)
+* [Sequence ID](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#sequence-id)
+* [Connect Signature](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#connection-signature)
+* [Part Number](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#part-number)
+* [Payload Size](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#payload-size)
+* [Payload](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#payload)
+* [Checksum](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#checksum)
 
 `
 
@@ -99,4 +107,4 @@ this field is ONLY present if the flag field contains FLAG_HAS_SIZE and contains
 this byte array are the rest of the packet bytes minus the checksum byte at the end, usually only DATA packets contain payloads, which in turn contain encrypted and compressed RMC packets. But on the first CONNECT packet by the client to the secure server, it also contains a payload, a kerberos ticket it request beforehand
 
 ### Checksum
-this byte is checksum of all packet bytes with the key from yeti.ini
+this byte is a checksum of all the packet bytes sofar with the key from yeti.ini

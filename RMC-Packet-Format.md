@@ -1,5 +1,5 @@
 # RMC Packet Format
-these packets are contained in the DATA QPackets and have a common header but different payloads.
+these packets are contained in the [DATA](https://github.com/zeroKilo/GRPBackendWV/wiki/DATA-Packet) [QPackets](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format) and have a common header but different payloads.
 
 `
 

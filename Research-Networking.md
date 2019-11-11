@@ -12,4 +12,5 @@
 
 * [ODSK.dll Useful binary edits](https://github.com/zeroKilo/GRPBackendWV/wiki/ODSK.dll-Useful-binary-edits)
 * [yeti.ini](https://github.com/zeroKilo/GRPBackendWV/wiki/Yeti.ini)
+* [Reversed Structures](https://github.com/zeroKilo/GRPBackendWV/wiki/Reversed-Structures)
 

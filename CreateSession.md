@@ -44,35 +44,35 @@ This packet is sent to the secure server after [RegisterEx](https://github.com/z
 			[Unknown 3 : ]
 			[Unknown 4 : 0x00000048]
 
-13/11/2019 13:50:29 : [RMC] send ACK packet
-13/11/2019 13:50:29 : [RMC] send : 31 3F 0A ED 01 00 27 7F 05 00 00 F6 
-13/11/2019 13:50:29 : [RMC] send : UDPPacket {
-	From         : VPort[port=01 type=OldRVSec]
-	To           : VPort[port=15 type=OldRVSec]
-	Flags        : [FLAG_ACK]
-	Type         : DATA
-	Session ID   : 0xED
-	Signature    : 0x7F270001
-	Sequence ID  : 0x0005
-	Part Number  : 0x00
-	PayLoad      : 
-	Checksum     : 0xF6
-}
+	13/11/2019 13:50:29 : [RMC] send ACK packet
+	13/11/2019 13:50:29 : [RMC] send : 31 3F 0A ED 01 00 27 7F 05 00 00 F6 
+	13/11/2019 13:50:29 : [RMC] send : UDPPacket {
+		From         : VPort[port=01 type=OldRVSec]
+		To           : VPort[port=15 type=OldRVSec]
+		Flags        : [FLAG_ACK]
+		Type         : DATA
+		Session ID   : 0xED
+		Signature    : 0x7F270001
+		Sequence ID  : 0x0005
+		Part Number  : 0x00
+		PayLoad      : 
+		Checksum     : 0xF6
+	}
 
-13/11/2019 13:50:29 : [RMC] send response packet
-13/11/2019 13:50:29 : [RMC] send : 31 3F 22 ED 01 00 27 7F 06 00 00 0D FF D8 C8 71 9F 4C 00 64 B6 64 6F A6 1B FE C1 FF 56 ED E2 97 98 DF 
-13/11/2019 13:50:29 : [RMC] send : UDPPacket {
-	From         : VPort[port=01 type=OldRVSec]
-	To           : VPort[port=15 type=OldRVSec]
-	Flags        : [FLAG_NEED_ACK]
-	Type         : DATA
-	Session ID   : 0xED
-	Signature    : 0x7F270001
-	Sequence ID  : 0x0006
-	Part Number  : 0x00
-	PayLoad      : 12 00 00 00 24 01 15 00 00 00 01 80 00 00 00 00 00 00 00 00 00 00 
-	Checksum     : 0xDF
-}
+	13/11/2019 13:50:29 : [RMC] send response packet
+	13/11/2019 13:50:29 : [RMC] send : 31 3F 22 ED 01 00 27 7F 06 00 00 0D FF D8 C8 71 9F 4C 00 64 B6 64 6F A6 1B FE C1 FF 56 ED E2 97 98 DF 
+	13/11/2019 13:50:29 : [RMC] send : UDPPacket {
+		From         : VPort[port=01 type=OldRVSec]
+		To           : VPort[port=15 type=OldRVSec]
+		Flags        : [FLAG_NEED_ACK]
+		Type         : DATA
+		Session ID   : 0xED
+		Signature    : 0x7F270001
+		Sequence ID  : 0x0006
+		Part Number  : 0x00
+		PayLoad      : 12 00 00 00 24 01 15 00 00 00 01 80 00 00 00 00 00 00 00 00 00 00 
+		Checksum     : 0xDF
+	}
 
-13/11/2019 13:50:29 : [RMC] Response Data Content : 
-[RMCPacketResponseTelemetry_Method1]`
+	13/11/2019 13:50:29 : [RMC] Response Data Content : 
+	[RMCPacketResponseTelemetry_Method1]`

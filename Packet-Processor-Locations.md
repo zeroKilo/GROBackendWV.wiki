@@ -1,0 +1,27 @@
+# Location of Packet Processor for different Protocols
+
+`
+
+	R 102886E0 Process_LootService = 0x6A
+	R 102EAB40 Process_LeaderboardService = 0x83
+	R 10336BF0 Process_InboxMessageService = 0x86
+	O 101B4AC0 Process_Telemetry =0x24
+	R 1008B820 Process_ChatService =0x6E
+	R 10099EF0 Process_PartyService =0x70
+	R 101120B0 Process_AMMGame =0x65
+	R 10133B90 Process_ProgressionService =0x74
+	R 1014DD50 Process_PlayerProfileService =0x67
+	R 10188A90 Process_InventoryService =0x69
+	R 1024AE60 Process_LoadoutService =0x7B
+	R 10277F60 Process_UnlockService = 0x7D
+	R 102AC560 Process_RewardService = 0x76
+	R 10304FD0 Process_OpsProtocolService =0x80
+	R 103261B0 Process_ServerInfo =0x82
+	R 1033CC30 Process_ProfanityFilterService =0x87
+	R 1036D3D0 Process_AbilityService =0x89
+	R 10299610 Process_WeaponService = 0x6B
+	R 10242D00 Process_SkillsService = 0x7A
+	R 102D61D0 Process_MissionService = 0x6F
+	R 102BF650 Process_ArmorService = 0x68
+	R=RDVDLL.dll O=ODSK.dll
+`

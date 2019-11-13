@@ -10,13 +10,13 @@ This packet is sent to the secure server after [RegisterEx](https://github.com/z
         public string unk1;
         public string unk2;
         public string unk3;
-        public uint unk4;
+        public uint unk4;`
 
 ## Response Packet Structure
 `
 
         public uint unk1;
-        public List<string> unk2 = new List<string>();
+        public List<string> unk2 = new List<string>();`
 
 ## Example Packet Exchange
 `

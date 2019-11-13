@@ -75,4 +75,6 @@ This packet is sent to the secure server after [RegisterEx](https://github.com/z
 }
 
 13/11/2019 13:50:29 : [RMC] Response Data Content : 
-[RMCPacketResponseTelemetry_Method1]`
+[RMCPacketResponseTelemetry_Method1]
+
+`

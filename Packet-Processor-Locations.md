@@ -23,5 +23,6 @@
 	R 10242D00 Process_SkillsService = 0x7A
 	R 102D61D0 Process_MissionService = 0x6F
 	R 102BF650 Process_ArmorService = 0x68
+	R 101EF520 Process_StoreService =0x77
 	R=RDVDLL.dll O=ODSK.dll
 `

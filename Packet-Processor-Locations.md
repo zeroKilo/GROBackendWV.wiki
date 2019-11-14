@@ -25,5 +25,6 @@
 	R 102BF650 Process_ArmorService = 0x68
 	R 101EF520 Process_StoreService =0x77
 	R 102A4900 Process_AvatarService = 0x7E
+	R 102F5160 Process_WeaponProficiencyService = 0x7F
 	R=RDVDLL.dll O=ODSK.dll
 `

@@ -15,4 +15,5 @@
 * [yeti.ini](https://github.com/zeroKilo/GRPBackendWV/wiki/Yeti.ini)
 * [Reversed Structures](https://github.com/zeroKilo/GRPBackendWV/wiki/Reversed-Structures)
 * [Packet Processor Locations](https://github.com/zeroKilo/GRPBackendWV/wiki/Packet-Processor-Locations)
+* [Dump of RMC names](https://github.com/zeroKilo/GRPBackendWV/wiki/Dump-of-RMC-names)
 

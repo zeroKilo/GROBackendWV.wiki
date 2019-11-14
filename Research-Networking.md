@@ -3,6 +3,7 @@
 ## General Information
 
 * [General Overview](https://github.com/zeroKilo/GRPBackendWV/wiki/Overview)
+* [Startup Commands](https://github.com/zeroKilo/GRPBackendWV/wiki/Startup-Commands)
 * [TCP Webrequest](https://github.com/zeroKilo/GRPBackendWV/wiki/TCP-Webrequests)
 * [PRUDP/Quazal/NetZ](https://github.com/zeroKilo/GRPBackendWV/wiki/PRUDP-Quazal-NetZ)
 * [RMC](https://github.com/zeroKilo/GRPBackendWV/wiki/RMC)

@@ -24,5 +24,6 @@
 	R 102D61D0 Process_MissionService = 0x6F
 	R 102BF650 Process_ArmorService = 0x68
 	R 101EF520 Process_StoreService =0x77
+	R 102A4900 Process_AvatarService = 0x7E
 	R=RDVDLL.dll O=ODSK.dll
 `

@@ -28,6 +28,6 @@
 	R 102F5160 Process_WeaponProficiencyService = 0x7F
 	R 1021E750 Process_AdvertisementsService = 0x79
 	R 101B9320 Process_AchievementsService = 0x73
-	R 1032E0D0 Process_PveArchetypeService =0x8B
+	R 1032E0D0 Process_PveArchetypeService =0x85
 	R=RDVDLL.dll O=ODSK.dll
 `

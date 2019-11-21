@@ -30,5 +30,6 @@
 	R 101B9320 Process_AchievementsService = 0x73
 	R 1032E0D0 Process_PveArchetypeService = 0x85
 	R 1037D650 Process_SurveyService = 0x8B
+	R 1035C3B0 Process_StatisticsService =0x72
 	R=RDVDLL.dll O=ODSK.dll
 `

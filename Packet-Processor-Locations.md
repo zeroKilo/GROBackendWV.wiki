@@ -31,5 +31,6 @@
 	R 1032E0D0 Process_PveArchetypeService = 0x85
 	R 1037D650 Process_SurveyService = 0x8B
 	R 1035C3B0 Process_StatisticsService =0x72
+	R 1019D950 Process_FriendsService = 0x6C
 	R=RDVDLL.dll O=ODSK.dll
 `

@@ -6,6 +6,7 @@
 	R 102EAB40 Process_LeaderboardService = 0x83
 	R 10336BF0 Process_InboxMessageService = 0x86
 	O 101B4AC0 Process_Telemetry =0x24
+	O 10147F40 ProcessAuthentication =0xA
 	R 1008B820 Process_ChatService =0x6E
 	R 10099EF0 Process_PartyService =0x70
 	R 101120B0 Process_AMMGame =0x65

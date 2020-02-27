@@ -1,6 +1,7 @@
 # Yeti_Release.exe useful binary edits
 
 ## Load Language files unencrypted
+* [download and replace with decrypted language files](https://drive.google.com/open?id=1txamRnBINJ46KQZ4kXEHAqHW25XmGxGX)
 * replace `51 52 50 E8 AF 52 52 00 83 C4 0C`
 * with `90 90 90 90 90 90 90 90 90 90 90`
 

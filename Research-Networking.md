@@ -11,7 +11,7 @@
 
 ## Reversing Help
 
-* [Useful binary edits](https://github.com/zeroKilo/GRPBackendWV/wiki/ODSK.dll-Useful-binary-edits)
+* [Useful binary edits](https://github.com/zeroKilo/GRPBackendWV/wiki/Useful-binary-edits)
 * [yeti.ini](https://github.com/zeroKilo/GRPBackendWV/wiki/Yeti.ini)
 * [Reversed Structures](https://github.com/zeroKilo/GRPBackendWV/wiki/Reversed-Structures)
 * [Packet Processor Locations](https://github.com/zeroKilo/GRPBackendWV/wiki/Packet-Processor-Locations)

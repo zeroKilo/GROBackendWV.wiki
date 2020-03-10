@@ -21,5 +21,5 @@ This file sets different parameter for the yeti engine. Also here are the parame
 ## SpyLoadAll
 enables logging when loading content files into LoadReport.txt
 
-##OnlineConfigServiceUrl, OnlineConfigKey, OnlineAccessKey
+## OnlineConfigServiceUrl, OnlineConfigKey, OnlineAccessKey
 these keys are hardcoded into the backend, please dont change

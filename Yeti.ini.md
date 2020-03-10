@@ -5,6 +5,7 @@ This file sets different parameter for the yeti engine. Also here are the parame
 `
 
 	[Parameter]
+	SpyLoadAll=1
 	CurrentLanguage=0
 	DumpProfileRepl=0
 	EnableProfanityFilter=1

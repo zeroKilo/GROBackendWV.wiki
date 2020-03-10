@@ -17,3 +17,9 @@ This file sets different parameter for the yeti engine. Also here are the parame
 	OnlineConfigServiceUrl=127.0.0.1
 	OnlineConfigKey=23ad683803a0457cabce83f905811dbc
 	OnlineAccessKey=8dtRv2oj`
+
+## SpyLoadAll
+enables logging when loading content files into LoadReport.txt
+
+##OnlineConfigServiceUrl, OnlineConfigKey, OnlineAccessKey
+these keys are hardcoded into the backend, please dont change

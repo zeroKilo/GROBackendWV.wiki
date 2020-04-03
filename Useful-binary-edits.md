@@ -1,5 +1,10 @@
 # Yeti_Release.exe useful binary edits
 
+## Enabled LoadReport.txt with keys of loaded content keys
+
+* replace `74 62 68 9C B1 25 01`
+* with `90 90 68 9C B1 25 01`
+
 ## Load Language files unencrypted
 * [download and replace with decrypted language files](https://drive.google.com/open?id=1txamRnBINJ46KQZ4kXEHAqHW25XmGxGX)
 * replace `51 52 50 E8 AF 52 52 00 83 C4 0C`

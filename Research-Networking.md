@@ -8,6 +8,7 @@
 * [PRUDP/Quazal/NetZ](https://github.com/zeroKilo/GRPBackendWV/wiki/PRUDP-Quazal-NetZ)
 * [RMC](https://github.com/zeroKilo/GRPBackendWV/wiki/RMC)
 * [Kerberos](https://github.com/zeroKilo/GRPBackendWV/wiki/Kerberos)
+* [Model IDs](https://github.com/zeroKilo/GRPBackendWV/wiki/Model-IDs)
 
 ## Reversing Help
 

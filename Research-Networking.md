@@ -8,7 +8,7 @@
 * [PRUDP/Quazal/NetZ](https://github.com/zeroKilo/GRPBackendWV/wiki/PRUDP-Quazal-NetZ)
 * [RMC](https://github.com/zeroKilo/GRPBackendWV/wiki/RMC)
 * [Kerberos](https://github.com/zeroKilo/GRPBackendWV/wiki/Kerberos)
-* [Model IDs](https://github.com/zeroKilo/GRPBackendWV/wiki/Model-IDs)
+* [Event Model IDs](https://github.com/zeroKilo/GRPBackendWV/wiki/Model-IDs)
 * [DBG Log Filter List](https://github.com/zeroKilo/GRPBackendWV/wiki/DBG-Log-Filter-List)
 * [Character Visual Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/Character-Visual-Structure)
 

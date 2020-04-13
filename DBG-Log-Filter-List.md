@@ -1,0 +1,89 @@
+# DBG Log Filter List
+
+this list maps the ids use in debug logging functions
+
+- 0		Global Log
+- 1		Infos For LD
+- 2		Profile
+- 3		Sensor
+- 4		Spawner
+- 5		Path
+- 6		Statistics
+- 7		Multi-targeting (NPCs)
+- 8		Who Killed Who
+- 10	Event
+- 11	SaveAndLoad
+- 12	Control Point
+- 13	Flag
+- 14	Spawning Position
+- 15	NavPoint
+- 16	NPC Mood
+- 17	AI Bhv Lite
+- 18	AI Bhv
+- 19	AI Archetype
+- 20	Show Front Line
+- 21	NPC Cover
+- 22	Risk Gauge
+- 23	Risk Gauge Light
+- 24	Entity formation
+- 25	Entity human
+- 26	Entity Dead reckoning
+- 28	Player
+- 30	Throw Item
+- 31	Weapon
+- 32	Entity
+- 33	Debug HUD
+- 34	Dynamic Vehicles
+- 35	Cover control
+- 36	Online
+- 37	Cover Cross
+- 38	Climb Down
+- 39	NPC Target
+- 43	Whistle
+- 44	FireToAI
+- 45	AIToFire
+- 47	Line of Fire
+- 48	Launch My Map
+- 49	Sound
+- 50	Tmp - not to submit -
+- 51	Voices
+- 52	Animation
+- 53	PathFind State
+- 54	PathFind Failed
+- 55	DynObject State
+- 56	Zones Display
+- 57	Test Shoot
+- 58	Intel
+- 59	Online Stress test
+- 60	New NPC Bhv 
+- 61	Thrown Item NPC Avoiding
+- 62	Quick Moves
+- 63	Chaingun Debug preFire
+- 64	Online Stress stat
+- 65	Camera
+- 66	NPC warnings
+- 67	Log NPC Order stop
+- 68	Sprite stuffs
+- 69	TRC
+- 70	TM8_DBG
+- 71	Display Distance
+- 72	Online Tracking
+- 74	Synapse
+- 75	NPC Life
+- 77	Tutorial
+- 79	Stressing Manager
+- 80	Spline Tools
+- 81	See/hide cone of Aim Snap
+- 82	UnspawnManager
+- 83	Look At Tools
+- 84	Matchmaking
+- 86	Ladder
+- 88	Stimuli See
+- 89	InCover States
+- 90	Player Speed
+- 93	Music
+- 94	Achievements
+- 96	Statistics (PC)
+- 98	Advanced weapon creation
+- 99	GRO Explosion
+- 101	Timer

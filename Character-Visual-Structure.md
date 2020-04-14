@@ -6,7 +6,7 @@ this is mostly a writeup how the 5 elements that make up the player appearance a
 
 	class    = 0..2		//the 3 character types
 	helmet   = asset key
-	head     = 0..7
+	head     = 0..6
 	power    = 0..6
 	camo     = 0..0x20
 	skinTone = 0..0x20`

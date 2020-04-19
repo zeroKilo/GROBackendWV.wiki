@@ -12,6 +12,7 @@
 * [DBG Log Filter List](https://github.com/zeroKilo/GRPBackendWV/wiki/DBG-Log-Filter-List)
 * [Character Visual Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/Character-Visual-Structure)
 * [Property Modefiers](https://github.com/zeroKilo/GRPBackendWV/wiki/Property-Modefiers)
+* [Weapon Structure Definition](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Structure-Definition)
 
 ## Reversing Help
 

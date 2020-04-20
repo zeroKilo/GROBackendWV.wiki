@@ -16,7 +16,7 @@
 1. templatecomponentlists should contain 1 item with key of weapon and value of 1 component map key
 2. this component should have type = 20 to refer to the [GripAndBarrel Component](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types)
 3. from the components the modefierlistid is used to select a modefierlist
-4. 2 skill modefiers should exist there with modtype 2 and proptype 105 (WCPT_Package_RDVForeGripID_I) & 106 (WCPT_Package_RDVBarrelID_I)
+4. 2 [skill modefiers](https://github.com/zeroKilo/GRPBackendWV/wiki/Property-Modefiers) should exist there with modtype 2 and proptype 105 (WCPT_Package_RDVForeGripID_I) & 106 (WCPT_Package_RDVBarrelID_I)
 5. their methodvalue selects components again by mapkey
 6. these components should have type 5 (WCMT_ForeGrip) & 6 (WCMT_Barrel)
 5. from these components the key member is used to load the GAOs

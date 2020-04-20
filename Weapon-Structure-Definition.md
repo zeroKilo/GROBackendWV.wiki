@@ -14,7 +14,7 @@
 
 ## ForeGrip and Barrel
 
-1. templatecomponentlists should contain 1 item with key of weapon and value of 2 component map keys
+1. templatecomponentlists should contain 1 item with key of weapon and value of 1 component map key
 2. from the components the modefierlistid is used to select a modefierlist
 3. 2 skill modefiers should exist there with modtype 2 and proptype 105 & 106 for grip and barrel
 4. their methodvalue selects components again by mapkey

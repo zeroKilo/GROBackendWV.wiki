@@ -35,7 +35,8 @@ Is a bitfield. For now, all bone structure parameters are set to 255 except the 
 4. 2 [skill modefiers](https://github.com/zeroKilo/GRPBackendWV/wiki/Property-Modefiers) should exist there with modtype 2 and proptype 105 (WCPT_Package_RDVForeGripID_I) & 106 (WCPT_Package_RDVBarrelID_I)
 5. their methodvalue selects components again by mapkey
 6. these components should have type 5 (WCMT_ForeGrip) & 6 (WCMT_Barrel)
-5. from these components the key member is used to load the GAOs
+7. from these components the key member is used to load the GAOs
+8. parent component for barrel: ForeGrip Component (type = 5)
 
 ### Scope
 
@@ -60,29 +61,33 @@ Is a bitfield. For now, all bone structure parameters are set to 255 except the 
 1. TCL should contain 1 item with key of weapon and as value the key of 1 component
 2. this component should have type = 12
 3. from this components the key member is used to load the GAO
+4, parent component: Fore Grip Component (type = 5)
 
 ## Possible Asset Keys
 
 ### Body Component (type = 0)
- - 0xAD102B48
+ - GRO-W-Ar-AsVal-Body.gao - 0xAD102A65 (2903517797)
 
-### Grip Component (type = 5)
- - 0x14803873
+### Stock Component (type = 4)
+ - GRO-W-Ar-AsVal-Stock-Folding-01.gao - 0xAD102B48 (2903518024)
+
+### Fore Grip Component (type = 5)
+ - GRO-W-Ar-AsVal-ForeGrip-02.gao - 0xAD102B0A‬ (2903517962)
 
 ### Barrel Component (type = 6)
- - 0x14803878
+ - GRO-W-Ar-AsVal-Barrel-Medium.gao - 0xAD102A54 (2903517780)
 
 ### Scope (type = 8)
- - 0xF7700653
+ - GRO-W-Scope-Acog-02.gao - 0xF7700653 (4151314003)
 
 ### Clip / Magazine (type = 9)
- - 0xAD102AA2
+ - GRO-W-Ar-AsVal-Clip-Basic.gao - 0xAD102AA2 (2903517858)
 
 ### Grenade Launcher (type = 10)
- - 0x8206E00D
+ - GRO-W-GrenadeLauncher.gao - 0x01800368 (25166696)
 
-### Laserpointer (type = 12)
- - 0x001045BE
+### Laser pointer (type = 12)
+ - GRO-W-LaserPointer.gao - 0x0180031A (25166618)
 
-### GripAndBarrel Parent Component (type = 20)
- - 0x14802EBA
+### GripAndBarrel Component (type = 20) (currently the same as ForeGrip Component)
+ - GRO-W-Ar-AsVal-ForeGrip-02.gao - 0xAD102B0A‬ (2903517962)

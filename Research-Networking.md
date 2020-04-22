@@ -14,6 +14,7 @@
 * [Property Modefiers](https://github.com/zeroKilo/GRPBackendWV/wiki/Property-Modefiers)
 * [Weapon Structure Definition](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Structure-Definition)
 * [Weapon Component Types](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types)
+* [Overlord News](https://github.com/zeroKilo/GRPBackendWV/wiki/Overlord-News)
 
 ## Reversing Help
 

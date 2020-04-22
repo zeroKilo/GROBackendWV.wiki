@@ -61,7 +61,7 @@ Is a bitfield. For now, all bone structure parameters are set to 255 except the 
 1. TCL should contain 1 item with key of weapon and as value the key of 1 component
 2. this component should have type = 12
 3. from this components the key member is used to load the GAO
-4. parent component: Fore Grip Component (type = 5)
+4. parent component: [Fore Grip Component](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types)
 
 ## Possible Asset Keys
 

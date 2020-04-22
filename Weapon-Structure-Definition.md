@@ -73,28 +73,28 @@ Is a bitfield. For now, all bone structure parameters are set to 255 except the 
 ## Possible Asset Keys
 
 ### Body Component (type = 0)
- - 0xAD102A65 (2903517797) - GRO-W-Ar-AsVal-Body.gao
+ - `0xAD102A65 (2903517797)` - GRO-W-Ar-AsVal-Body.gao
 
 ### Stock Component (type = 4)
- - 0xAD102B48 (2903518024) - GRO-W-Ar-AsVal-Stock-Folding-01.gao
+ - `0xAD102B48 (2903518024)` - GRO-W-Ar-AsVal-Stock-Folding-01.gao
 
 ### Fore Grip Component (type = 5)
- - 0xAD102B0A‬ (2903517962) - GRO-W-Ar-AsVal-ForeGrip-02.gao
+ - `0xAD102B0A‬ (2903517962)` - GRO-W-Ar-AsVal-ForeGrip-02.gao
 
 ### Barrel Component (type = 6)
- - 0xAD102A54 (2903517780) - GRO-W-Ar-AsVal-Barrel-Medium.gao
+ - `0xAD102A54 (2903517780)` - GRO-W-Ar-AsVal-Barrel-Medium.gao
 
 ### Scope (type = 8)
- - 0xF7700653 (4151314003) - GRO-W-Scope-Acog-02.gao
+ - `0xF7700653 (4151314003)` - GRO-W-Scope-Acog-02.gao
 
 ### Clip / Magazine (type = 9)
- - 0xAD102AA2 (2903517858) - GRO-W-Ar-AsVal-Clip-Basic.gao
+ - `0xAD102AA2 (2903517858)` - GRO-W-Ar-AsVal-Clip-Basic.gao
 
 ### Grenade Launcher (type = 10)
- - 0x01800368 (25166696) - GRO-W-GrenadeLauncher.gao
+ - `0x01800368 (25166696)` - GRO-W-GrenadeLauncher.gao
 
 ### Laser pointer (type = 12)
- - 0x0180031A (25166618) - GRO-W-LaserPointer.gao
+ - `0x0180031A (25166618)` - GRO-W-LaserPointer.gao
 
 ### GripAndBarrel Component (type = 20)
- - 0xAD102B0A‬ (2903517962) - GRO-W-Ar-AsVal-ForeGrip-02.gao
+ - `0xAD102B0A‬ (2903517962)` - GRO-W-Ar-AsVal-ForeGrip-02.gao

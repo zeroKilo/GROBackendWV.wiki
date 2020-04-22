@@ -13,7 +13,14 @@
 
 ## BoneStructure Parameter
 
-Is a bitfield. For now, all bone structure parameters are set to 255 except the weaponbody where its set to 8
+Is a bitfield. For now, all bone structure parameters are set to 255 except the [ForeGripAndBarrel](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) where it's set to 8. By default all the components' parent is weapon's [Body Component](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types), except for:
+
+1. [Barrel](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
+2. [BarrelAttach](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
+3. [Flashlight](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
+4. [Laser Pointer](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
+5. [Stock Attach](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) - parent: Stock
+6. [FG Bottom Attach](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
 
 ### Weapon Body
 

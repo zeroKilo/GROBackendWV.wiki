@@ -36,7 +36,7 @@ Is a bitfield. For now, all bone structure parameters are set to 255 except the 
 5. their methodvalue selects components again by mapkey
 6. these components should have type 5 (WCMT_ForeGrip) & 6 (WCMT_Barrel)
 7. from these components the key member is used to load the GAOs
-8. parent component for barrel: ForeGrip Component (type = 5)
+8. parent component for barrel: [ForeGrip Component](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types)
 
 ### Scope
 

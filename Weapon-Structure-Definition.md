@@ -49,6 +49,17 @@ Is a bitfield. For now, all bone structure parameters are set to 255 except the 
 2. this component should have type = 9
 3. from this components the key member is used to load the GAO
 
+### Grenade Launcher
+
+1. TCL should contain 1 item with key of weapon and as value the key of 1 component
+2. this component should have type = 10
+3. from this components the key member is used to load the GAO
+
+### Laserpointer
+
+1. TCL should contain 1 item with key of weapon and as value the key of 1 component
+2. this component should have type = 12
+3. from this components the key member is used to load the GAO
 
 ## Possible Asset Keys
 
@@ -66,6 +77,12 @@ Is a bitfield. For now, all bone structure parameters are set to 255 except the 
 
 ### Clip / Magazine (type = 9)
  - 0xAD102AA2
+
+### Grenade Launcher (type = 10)
+ - 0x8206E00D
+
+### Laserpointer (type = 12)
+ - 0x001045BE
 
 ### GripAndBarrel Parent Component (type = 20)
  - 0x14802EBA

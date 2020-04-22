@@ -49,3 +49,23 @@ Is a bitfield. For now, all bone structure parameters are set to 255 except the 
 2. this component should have type = 9
 3. from this components the key member is used to load the GAO
 
+
+## Possible Asset Keys
+
+### Body Component (type = 0)
+ - 0xAD102B48
+
+### Grip Component (type = 5)
+ - 0x14803873
+
+### Barrel Component (type = 6)
+ - 0x14803878
+
+### Scope (type = 8)
+ - 0xF7700653
+
+### Clip / Magazine (type = 9)
+ - 0xAD102AA2
+
+### GripAndBarrel Parent Component (type = 20)
+ - 0x14802EBA

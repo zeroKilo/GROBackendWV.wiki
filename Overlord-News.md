@@ -1,6 +1,6 @@
 # Overlord News
 
-not much is know yet about these, only that its responsible for the news splash screen. 
+not much is known about these yet, only that its responsible for the news splash screen. 
 
 ## Request
 

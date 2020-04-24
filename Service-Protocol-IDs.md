@@ -1,6 +1,7 @@
-#ID     Protocol
+# ID     Protocol
 
-`0xA	AuthenticationServiceClient
+`
+0xA	AuthenticationServiceClient
 0x24	TelemetryServiceClient
 
 0x65	AMMGameClientClient
@@ -43,4 +44,5 @@
 0x8A
 0x8B	SurveyServiceClient
 
-0x138A 	OverlordNewsProtocolClient `
+0x138A 	OverlordNewsProtocolClient
+`

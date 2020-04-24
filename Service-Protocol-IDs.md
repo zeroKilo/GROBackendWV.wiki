@@ -1,4 +1,4 @@
-`	
+`
 	0xA     AuthenticationServiceClient
 	0x24    TelemetryServiceClient
 

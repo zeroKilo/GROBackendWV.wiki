@@ -41,7 +41,18 @@
 ## Call Stack
 `
 
+	//UDP Receive, QPacket type DATA
+	OSDK
+	-> ???
+	-> Quazal::PRUDPStream::ReceiveIncomingPacket
+	-> Quazal::PRUDPEndPoint::ServiceIncomingPacket
+	-> Quazal::PRUDPEndPoint::Dispatch
+	-> Quazal::PRUDPEndPoint::HandlerDispatch
+	-> Quazal::ClientStreamManager::Receive (job gets scheduled here)
+	...
+	//RMC Processing
 	YETI
+	-> ???
 	-> sub_84FD60
 	-> sub_84D990
 	-> sub_86C0D0

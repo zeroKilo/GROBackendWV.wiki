@@ -15,7 +15,7 @@
 * [Weapon Structure Definition](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Structure-Definition)
 * [Weapon Component Types](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types)
 * [Overlord News](https://github.com/zeroKilo/GRPBackendWV/wiki/Overlord-News)
-* [Service Protocol Ids](https://github.com/zeroKilo/GRPBackendWV/wiki/Service-Protocol-IDs)
+* [Service Protocol IDs](https://github.com/zeroKilo/GRPBackendWV/wiki/Service-Protocol-IDs)
 
 ## Reversing Help
 

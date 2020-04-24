@@ -37,3 +37,23 @@
 	R 1011F140 Process_DBGTelemetry =0x75
 	R=RDVDLL.dll O=ODSK.dll
 `
+
+## Call Stack
+`YETI
+-> sub_84FD60
+-> sub_84D990
+-> sub_86C0D0
+-> sub_6AB200
+-> sub_6B56A0
+OSDK
+-> Quazal::Scheduler::DispatchAll
+-> Quazal::Scheduler::Dispatch
+-> Quazal::Scheduler::DispatchUnlocked
+-> Quazal::Scheduler::DispatchImpl
+-> Quazal::Scheduler::ProcessJob
+-> Quazal::JobProcessProtocolMessage::Execute
+-> Quazal::ClientProtocolRequestBroker::ProcessMessage
+-> Quazal::ClientProtocolRequestBroker::ProcessMessageCore
+-> Quazal::ClientProtocolRequestBroker::ProcessCallResponse
+-> Quazal::ClientProtocol::ProcessResponse
+-> (Packet Processor)`

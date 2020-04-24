@@ -1,4 +1,4 @@
-`
+
 	
 	0xA     AuthenticationServiceClient
 	0x24    TelemetryServiceClient
@@ -44,4 +44,3 @@
 	0x8B    SurveyServiceClient
 
 	0x138A  OverlordNewsProtocolClient
-`

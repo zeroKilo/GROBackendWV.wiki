@@ -40,6 +40,5 @@
 	0x89    AbilityServiceClient
 	0x8A
 	0x8B    SurveyServiceClient
-	
 	0x138A  OverlordNewsProtocolClient
 `

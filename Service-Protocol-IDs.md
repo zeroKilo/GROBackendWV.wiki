@@ -1,6 +1,7 @@
 `	
 	0xA     AuthenticationServiceClient
 	0x24    TelemetryServiceClient
+
 	0x65    AMMGameClientClient
  	0x66    AMMDedicatedServerClient
 	0x67    PlayerProfileServiceClient
@@ -40,5 +41,6 @@
 	0x89    AbilityServiceClient
 	0x8A
 	0x8B    SurveyServiceClient
+
 	0x138A  OverlordNewsProtocolClient
 `

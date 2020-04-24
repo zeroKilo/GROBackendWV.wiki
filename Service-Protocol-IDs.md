@@ -1,6 +1,6 @@
 #ID     Protocol
-`
-0xA	AuthenticationServiceClient
+
+`0xA	AuthenticationServiceClient
 0x24	TelemetryServiceClient
 
 0x65	AMMGameClientClient

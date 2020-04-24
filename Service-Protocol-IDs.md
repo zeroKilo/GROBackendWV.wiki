@@ -1,4 +1,4 @@
-#ID	Protocol
+#ID     Protocol
 
 0xA	AuthenticationServiceClient
 0x24	TelemetryServiceClient

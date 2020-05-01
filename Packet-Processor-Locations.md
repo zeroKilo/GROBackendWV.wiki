@@ -35,6 +35,9 @@
 	R 1019D950 Process_FriendsService = 0x6C
 	R 1040E290 Process_OverlordNewsProtocol = 0x138A
 	R 1011F140 Process_DBGTelemetry =0x75
+	O 1020DF40 Process_MessageDeliveryProtocol = 0x1B
+	O 10154EA0 Process_GlobalNotificationEvent = 0xE
+	O 10208FA0 Process_NATTraversalRelayProtocol = 0x3
 	R=RDVDLL.dll O=ODSK.dll
 `
 

@@ -14,7 +14,7 @@
 * [Weapon Component Types](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types)
 * [Overlord News](https://github.com/zeroKilo/GRPBackendWV/wiki/Overlord-News)
 * [Service Protocol IDs](https://github.com/zeroKilo/GRPBackendWV/wiki/Service-Protocol-IDs)
-* [Notification Types](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types)
+* [Notifications](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications)
 
 ## Writeups
 

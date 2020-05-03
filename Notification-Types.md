@@ -46,3 +46,25 @@ Quick Ref:
 - param1 is matchRequestID
 - param2 is used
 - paramString is used
+
+
+## Type 1011 - InventoryManager
+
+### Sub Type 1 - Unknown
+- param1 is used
+- param2 is used
+### Sub Type 2 - Unknown
+- param1 is used
+- param2 is used
+### Sub Type 3 - Unknown
+- param1 is used
+- param2 is used
+- param3 is used
+- paramString is used
+### Sub Type 4 - Unknown
+- param1 is used
+- param2 is used
+### Sub Type 5 - Unknown
+- param1 is used
+- param2 is used
+- paramString is used

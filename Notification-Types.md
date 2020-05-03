@@ -1,12 +1,11 @@
 # Notification Types
 
 Quick Ref:
-* [Type 1002 - AMMMatchMaking](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1002---ammmatchmaking)
-* [Type 1011 - InventoryManager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1011---inventorymanager)
+* [Type 1002 - AMM Matchmaking](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1002---ammmatchmaking)
+* [Type 1011 - Inventory Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1011---inventorymanager)
 
 
-## Type 1002 - AMMMatchMaking
-
+## Type 1002 - AMM Matchmaking
 ### Sub Type 1 - RDV_E_AMM_NOTIFICATION_SESSIONTAPPED
 - param1 is used
 - param2 is used
@@ -48,8 +47,14 @@ Quick Ref:
 - param2 is used
 - paramString is used
 
-## Type 1011 - InventoryManager
+## Type 1005 - Player Profile Manager
+### Sub Type 2 - Unknown
+- param1 is used
+- param2 is used
+- param3 is used
+- paramString is used
 
+## Type 1011 - Inventory Manager
 ### Sub Type 1 - Unknown
 - param1 is used
 - param2 is used

@@ -13,30 +13,30 @@ in RDV.dll
 	10005826 Player Profile Manager
 	10005835 Party Manager
 	10005F01 Empty
-	10006019 Unknown 1019
-	10006064 Unknown 1003
+	10006019 Inbox Message Manager
+	10006064 Achievements Manager
 	100062AD Empty
 	10006339 Empty
-	10006447 Unknown 1002
-	10006B0E InventoryManager
+	10006447 News Manager
+	10006B0E Inventory Manager
 	10006F2D Empty
 	10007180 Empty
 	1000732E Empty
-	1000764E AMMManager
-	10007AA9 Unknown 1007
+	1000764E AMM Manager
+	10007AA9 Unlock Manager
 	10007C0C Empty
-	10007CD4 Unknown 1022
+	10007CD4 Store Manager
 	10008C0B Empty
 	10009F2F Empty
 	10009FA7 Empty
-	1000B406 Unknown 1018
-	1000D18E Unknown 6, 1016
-	1000D387 Unknown 1009
-	1000D689 Unknown 1005, 1006
+	1000B406 Pve Archetype Manager
+	1000D18E Ops Manager
+	1000D387 Avatar Manager
+	1000D689 Friends Manager
 	1000DD23 Empty
 	1000E81D Empty
 	1000EB0B Empty
-	1000F9D9 Unknown 1010
+	1000F9D9 Reward Manager
 	10010348 Empty
-	1001151D Unknown 1014
-	100116A3 Unknown 1015`
+	1001151D Mission Manager
+	100116A3 Weapon Proficiency Manager`

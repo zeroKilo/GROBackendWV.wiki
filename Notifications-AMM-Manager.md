@@ -10,7 +10,7 @@
 - paramString can be either `amm.new.game` or `amm.hot.join`
 ## 1002 : 3 - CallGetSessionURLs
 - param1 is sessionID
-- param2 is used
+- param2 is teamID
 - paramString is gametype, given as integer
 ## 1002 : 4 - Unused
 ## 1002 : 5 - RDV_E_AMM_EVENT_PARTYLEADERTIMEDOUTSEARCH

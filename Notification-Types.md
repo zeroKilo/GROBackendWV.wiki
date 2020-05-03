@@ -1,7 +1,7 @@
 # Notification Types
 
 Quick Ref:
-* [Type 1002 - AMM Matchmaking](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1002---ammmatchmaking)
+* [Type 1002 - AMM Matchmaking](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1002---amm-matchmaking)
 * [Type 1011 - Inventory Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1011---inventorymanager)
 
 

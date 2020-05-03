@@ -4,7 +4,7 @@ Quick Ref:
 * [Type 1002 - AMM Matchmaking](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1002---amm-matchmaking)
 * [Type 1015 - Player Profile Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1005---player-profile-manager)
 * [Type 1011 - Inventory Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1011---inventory-manager)
-* [Player Profile Manager (again)]()
+* [Type 1022 - Player Profile Manager (again)](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1022---player-profile-manager-again)
 
 
 ## Type 1002 - AMM Matchmaking

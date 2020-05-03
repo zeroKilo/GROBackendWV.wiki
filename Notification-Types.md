@@ -4,6 +4,7 @@ Quick Ref:
 * [Type 1002 - AMM Matchmaking](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1002---amm-matchmaking)
 * [Type 1015 - Player Profile Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1005---player-profile-manager)
 * [Type 1011 - Inventory Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1011---inventory-manager)
+* [Player Profile Manager (again)]()
 
 
 ## Type 1002 - AMM Matchmaking
@@ -54,6 +55,29 @@ Quick Ref:
 - param2 is used
 - param3 is used
 - paramString is used
+### Sub Type 3 - Unknown
+- param1 is used
+- param2 is used
+### Sub Type 4 - Unknown
+- param1 is used
+- param2 is used
+- param3 is used
+### Sub Type 5 - Unknown
+- param1 is used
+- param2 is used
+- param3 is used
+### Sub Type 6 - Unknown
+- param1 is used
+### Sub Type 7 - Unknown
+- param1 is used
+- param2 is used
+### Sub Type 8 - Unknown
+- param1 is used
+- param2 is used
+- paramString is used
+### Sub Type 9 - Unknown
+- param1 is used
+- param2 is used
 
 ## Type 1011 - Inventory Manager
 ### Sub Type 1 - Unknown
@@ -73,4 +97,11 @@ Quick Ref:
 ### Sub Type 5 - Unknown
 - param1 is used
 - param2 is used
+- paramString is used
+
+## Type 1022 - Player Profile Manager (again)
+### Sub Type 3 - Unknown
+- param1 is used
+- param2 is used
+- param3 is used
 - paramString is used

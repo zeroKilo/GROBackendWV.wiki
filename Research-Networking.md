@@ -10,12 +10,17 @@
 * [Kerberos](https://github.com/zeroKilo/GRPBackendWV/wiki/Kerberos)
 * [Event Model IDs](https://github.com/zeroKilo/GRPBackendWV/wiki/Model-IDs)
 * [DBG Log Filter List](https://github.com/zeroKilo/GRPBackendWV/wiki/DBG-Log-Filter-List)
-* [Character Visual Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/Character-Visual-Structure)
 * [Property Modefiers](https://github.com/zeroKilo/GRPBackendWV/wiki/Property-Modefiers)
-* [Weapon Structure Definition](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Structure-Definition)
 * [Weapon Component Types](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types)
 * [Overlord News](https://github.com/zeroKilo/GRPBackendWV/wiki/Overlord-News)
 * [Service Protocol IDs](https://github.com/zeroKilo/GRPBackendWV/wiki/Service-Protocol-IDs)
+* [Notification Types](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types)
+
+## Writeups
+
+* [Character Visual Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/Character-Visual-Structure)
+* [Weapon Structure Definition](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Structure-Definition)
+
 
 ## Reversing Help
 

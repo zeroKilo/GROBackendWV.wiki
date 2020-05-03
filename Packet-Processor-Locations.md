@@ -38,6 +38,7 @@
 	R 1040E290 Process_OverlordNewsProtocol = 0x138A
 	R 1011F140 Process_DBGTelemetry =0x75
 	R 100B5360 Process_AMMDedicatedServer = 0x66
+	O 102233C0 Process_MatchMaking = 0x15
 	R=RDVDLL.dll O=ODSK.dll
 `
 

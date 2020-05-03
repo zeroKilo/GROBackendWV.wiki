@@ -2,6 +2,7 @@
 
 Quick Ref:
 * [Type 1002 - AMMMatchMaking](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1002---ammmatchmaking)
+* [Type 1011 - InventoryManager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1011---inventorymanager)
 
 
 ## Type 1002 - AMMMatchMaking
@@ -46,7 +47,6 @@ Quick Ref:
 - param1 is matchRequestID
 - param2 is used
 - paramString is used
-
 
 ## Type 1011 - InventoryManager
 

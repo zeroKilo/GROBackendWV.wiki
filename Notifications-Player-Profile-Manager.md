@@ -28,3 +28,8 @@
 ## 1005 : 9 - Unknown
 - param1 is used
 - param2 is used
+## 1022 : 3 - Unknown
+- param1 is used
+- param2 is used
+- param3 is used
+- paramString is used

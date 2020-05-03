@@ -1,5 +1,9 @@
 # Notification Types
 
+Quick Ref:
+* [Type 1002 - AMMMatchMaking](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Types#type-1002---ammmatchmaking)
+
+
 ## Type 1002 - AMMMatchMaking
 
 ### Sub Type 1 - RDV_E_AMM_NOTIFICATION_SESSIONTAPPED

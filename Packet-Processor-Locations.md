@@ -1,5 +1,7 @@
 # Location of Packet Processor for different Protocols
 
+## Response Processors
+
 `
 
 	R 102886E0 Process_LootService = 0x6A
@@ -35,6 +37,14 @@
 	R 1019D950 Process_FriendsService = 0x6C
 	R 1040E290 Process_OverlordNewsProtocol = 0x138A
 	R 1011F140 Process_DBGTelemetry =0x75
+	R 100B5360 Process_AMMDedicatedServer = 0x66
+	R=RDVDLL.dll O=ODSK.dll
+`
+
+## Request Processors
+
+`
+
 	O 1020DF40 Process_MessageDeliveryProtocol = 0x1B
 	O 10154EA0 Process_GlobalNotificationEvent = 0xE
 	O 10208FA0 Process_NATTraversalRelayProtocol = 0x3

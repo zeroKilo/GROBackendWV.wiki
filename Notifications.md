@@ -2,6 +2,21 @@
 
 [Notification Processor Locations](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Processor-Locations)
 
+Notifications are send from the backend to the game via a rmc request packet, the payload for such a packet is structured as following:
+* `DWORD Source`
+* `DWORD Type`
+* `DWORD Param1`
+* `DWORD Param2`
+* `char* ParamString`
+* `DWORD Param3`
+
+Note: `Type` is a combined field, the value is create as following: `type * 1000 + subtype`. 
+The string parameter is stored as following: 
+* `WORD size //including /0 terminator`
+* `CHAR[] string; //including /0 terminator`
+
+## Notification Handlers
+
 * [AMM Matchmaking](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-AMM-Manager)
 * [Player Profile Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Player-Profile-Manager)
 * [Inventory Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Inventory-Service)

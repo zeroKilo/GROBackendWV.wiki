@@ -23,7 +23,4 @@ The string parameter is stored as following:
 * [Inventory Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Inventory-Service)
 * [Party Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Party-Manager)
 * [Player Profile Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Player-Profile-Manager)
-
-
-
-
+* [Unlock Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Unlock-Manager)

@@ -30,3 +30,4 @@ The string parameter is stored as following:
 * [Reward Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Reward-Manager)
 * [Store Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Store-Manager)
 * [Unlock Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Unlock-Manager)
+* [Weapon Proficiency Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Weapon-Proficiency-Manager)

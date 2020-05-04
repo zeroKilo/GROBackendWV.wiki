@@ -18,6 +18,7 @@ The string parameter is stored as following:
 ## Notification Handlers
 
 * [Achievements Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Achievements-Manager)
+* [Avatar Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Avatar-Manager)
 * [AMM Matchmaking](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-AMM-Manager)
 * [Inbox Message Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Inbox-Message-Manager)
 * [Inventory Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Inventory-Service)

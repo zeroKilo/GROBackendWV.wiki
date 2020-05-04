@@ -21,6 +21,7 @@ The string parameter is stored as following:
 * [AMM Matchmaking](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-AMM-Manager)
 * [Inbox Message Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Inbox-Message-Manager)
 * [Inventory Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Inventory-Service)
+* [Ops Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Ops-Manager)
 * [Party Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Party-Manager)
 * [Player Profile Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Player-Profile-Manager)
 * [Store Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Store-Manager)

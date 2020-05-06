@@ -40,10 +40,9 @@ Example: `8D 00 00 00 14 02 00 00 00 32 00 70 72 75 64 70 ...`
 ## Example Packet Exchange (with DS connection)
 
 
-
-2020-05-06 18:21:41 : [05][UDP Dedicated Server] received : UDPPacket { SYN (   WS )}
-2020-05-06 18:21:41 : [10][UDP Dedicated Server] received : 11 11 60 00 00 00 00 00 00 00 00 00 00 00 00 00 82 
-2020-05-06 18:21:41 : [10][UDP Dedicated Server] received : UDPPacket {
+        2020-05-06 18:21:41 : [05][UDP Dedicated Server] received : UDPPacket { SYN (   WS )}
+        2020-05-06 18:21:41 : [10][UDP Dedicated Server] received : 11 11 60 00 00 00 00 00 00 00 00 00 00 00 00 00 82 
+        2020-05-06 18:21:41 : [10][UDP Dedicated Server] received : UDPPacket {
 	From         : VPort[port=01 type=DO]
 	To           : VPort[port=01 type=DO]
 	Flags        : [FLAG_NEED_ACK][FLAG_HAS_SIZE]
@@ -55,11 +54,11 @@ Example: `8D 00 00 00 14 02 00 00 00 32 00 70 72 75 64 70 ...`
 	Payload Size : 0x0000
 	PayLoad      : 
 	Checksum     : 0x82
-}
+        }
 
-2020-05-06 18:21:41 : [05][UDP Dedicated Server] send : UDPPacket { SYN (  A   )}
-2020-05-06 18:21:41 : [10][UDP Dedicated Server] send : 11 11 08 00 00 00 00 00 00 00 78 56 34 12 3E 
-2020-05-06 18:21:41 : [10][UDP Dedicated Server] send : UDPPacket {
+        2020-05-06 18:21:41 : [05][UDP Dedicated Server] send : UDPPacket { SYN (  A   )}
+        2020-05-06 18:21:41 : [10][UDP Dedicated Server] send : 11 11 08 00 00 00 00 00 00 00 78 56 34 12 3E 
+        2020-05-06 18:21:41 : [10][UDP Dedicated Server] send : UDPPacket {
 	From         : VPort[port=01 type=DO]
 	To           : VPort[port=01 type=DO]
 	Flags        : [FLAG_ACK]
@@ -70,11 +69,11 @@ Example: `8D 00 00 00 14 02 00 00 00 32 00 70 72 75 64 70 ...`
 	Conn. Sig.   : 0x12345678
 	PayLoad      : 
 	Checksum     : 0x3E
-}
-
-2020-05-06 18:21:41 : [05][UDP Dedicated Server] received : UDPPacket { CONNECT ( R WS )}
-2020-05-06 18:21:41 : [10][UDP Dedicated Server] received : 11 11 71 CB 78 56 34 12 01 00 01 00 28 7F 0C 00 02 78 9C E3 60 40 00 00 00 6C 00 09 39 
-2020-05-06 18:21:41 : [10][UDP Dedicated Server] received : UDPPacket {
+        }
+        
+        2020-05-06 18:21:41 : [05][UDP Dedicated Server] received : UDPPacket { CONNECT ( R WS )}
+        2020-05-06 18:21:41 : [10][UDP Dedicated Server] received : 11 11 71 CB 78 56 34 12 01 00 01 00 28 7F 0C 00 02 78 9C E3 60 40 00 00 00 6C 00 09 39 
+        2020-05-06 18:21:41 : [10][UDP Dedicated Server] received : UDPPacket {
 	From         : VPort[port=01 type=DO]
 	To           : VPort[port=01 type=DO]
 	Flags        : [FLAG_RELIABLE][FLAG_NEED_ACK][FLAG_HAS_SIZE]
@@ -86,11 +85,11 @@ Example: `8D 00 00 00 14 02 00 00 00 32 00 70 72 75 64 70 ...`
 	Payload Size : 0x000C
 	PayLoad      : 08 00 00 00 00 00 00 00 00 00 00 00 
 	Checksum     : 0x39
-}
+        }
 
-2020-05-06 18:21:41 : [05][UDP Dedicated Server] send : UDPPacket { CONNECT (  A   )}
-2020-05-06 18:21:41 : [10][UDP Dedicated Server] send : 11 11 09 CB 01 00 28 7F 01 00 78 56 34 12 B3 
-2020-05-06 18:21:42 : [10][UDP Dedicated Server] send : UDPPacket {
+        2020-05-06 18:21:41 : [05][UDP Dedicated Server] send : UDPPacket { CONNECT (  A   )}
+        2020-05-06 18:21:41 : [10][UDP Dedicated Server] send : 11 11 09 CB 01 00 28 7F 01 00 78 56 34 12 B3 
+        2020-05-06 18:21:42 : [10][UDP Dedicated Server] send : UDPPacket {
 	From         : VPort[port=01 type=DO]
 	To           : VPort[port=01 type=DO]
 	Flags        : [FLAG_ACK]
@@ -103,9 +102,9 @@ Example: `8D 00 00 00 14 02 00 00 00 32 00 70 72 75 64 70 ...`
 	Checksum     : 0xB3
 }
 
-2020-05-06 18:21:42 : [05][UDP Dedicated Server] received : UDPPacket { DATA ( R WS )}
-2020-05-06 18:21:42 : [10][UDP Dedicated Server] received : 11 11 72 CB 78 56 34 12 02 00 00 8D 00 03 78 9C 93 67 64 60 10 61 65 60 60 D0 67 28 28 2A 4D 29 B0 D2 4F 4C 49 29 4A 2D 2E B6 35 B4 34 D2 33 34 B3 D0 33 D4 33 B3 B0 2E C8 2F 2A B1 35 36 30 37 B1 0E 0A 73 F6 74 B1 35 B7 60 D0 C3 A5 01 A8 05 9B 7A 03 9C 16 58 18 61 D7 61 88 4B 87 A9 99 9E A1 01 56 2D 41 10 2D C5 48 7A 8C CC F5 0C 80 10 59 39 48 B1 A1 75 00 90 34 31 33 33 B0 2E CE 4C 01 72 8B 4B 8A 52 13 73 6D 8D AD 4B 2A 0B 52 6D 8D 10 66 26 00 00 C3 28 50 86 06 
-2020-05-06 18:21:42 : [10][UDP Dedicated Server] received : UDPPacket {
+        2020-05-06 18:21:42 : [05][UDP Dedicated Server] received : UDPPacket { DATA ( R WS )}
+        2020-05-06 18:21:42 : [10][UDP Dedicated Server] received : 11 11 72 CB 78 56 34 12 02 00 00 8D 00 03 78 9C 93 67 64 60 10 61 65 60 60 D0 67 28 28 2A 4D 29 B0 D2 4F 4C 49 29 4A 2D 2E B6 35 B4 34 D2 33 34 B3 D0 33 D4 33 B3 B0 2E C8 2F 2A B1 35 36 30 37 B1 0E 0A 73 F6 74 B1 35 B7 60 D0 C3 A5 01 A8 05 9B 7A 03 9C 16 58 18 61 D7 61 88 4B 87 A9 99 9E A1 01 56 2D 41 10 2D C5 48 7A 8C CC F5 0C 80 10 59 39 48 B1 A1 75 00 90 34 31 33 33 B0 2E CE 4C 01 72 8B 4B 8A 52 13 73 6D 8D AD 4B 2A 0B 52 6D 8D 10 66 26 00 00 C3 28 50 86 06 
+        2020-05-06 18:21:42 : [10][UDP Dedicated Server] received : UDPPacket {
 	From         : VPort[port=01 type=DO]
 	To           : VPort[port=01 type=DO]
 	Flags        : [FLAG_RELIABLE][FLAG_NEED_ACK][FLAG_HAS_SIZE]

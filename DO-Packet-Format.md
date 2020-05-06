@@ -34,7 +34,7 @@ Example: `8D 00 00 00 14 02 00 00 00 32 00 70 72 75 64 70 ...`
 * `02 00 00 00` the number of urls sent
 * `32 00`  next string's length
 * `70 72 75 64 70` beginning of a prudp url string
-* method 0x14 sends a list of prudp urls, so more size+string pairs can be appended
+* method 0x14 sends a list of [PRUDP](https://github.com/Kinnay/NintendoClients/wiki/PRUDP-Protocol#lite-format) urls, so more size+string pairs can be appended
 * 1-byte checksum at the end
 
 ## Example Packet Exchange (with DS connection)

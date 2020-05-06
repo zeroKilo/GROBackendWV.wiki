@@ -5,7 +5,9 @@ These packets are contained in the [DATA](https://github.com/zeroKilo/GRPBackend
 Example: `8D 00 00 00 14 02 00 00 00 32 00 70 72 75 64 70 ...`
 * `8D 00 00 00` the size of the remaining bytes (excluding the checksum)
 * `14` id of a called method:
+
 `
+
 public enum METHOD
         {
             JoinRequest = 0x0,
@@ -27,6 +29,7 @@ public enum METHOD
             EOS = 0xFF
         }
 `
+
 * `02 00 00 00` the number of urls sent
 * `32 00`  next string's length
 * `70 72 75 64 70` beginning of a prudp url string

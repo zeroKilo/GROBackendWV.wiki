@@ -27,7 +27,7 @@ Example: `8D 00 00 00 14 02 00 00 00 32 00 70 72 75 64 70 ...`
             GetParticipantsResponse = 0x15,
             NotHandledProtocol = 0xFE,
             EOS = 0xFF
-            }
+        }
 
 
 

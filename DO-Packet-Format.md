@@ -6,7 +6,7 @@ Example: `8D 00 00 00 14 02 00 00 00 32 00 70 72 75 64 70 ...`
 * `8D 00 00 00` the size of the remaining bytes (excluding the checksum)
 * `14` id of a called method:
 
-`
+
 
         public enum METHOD
         {
@@ -29,7 +29,7 @@ Example: `8D 00 00 00 14 02 00 00 00 32 00 70 72 75 64 70 ...`
             EOS = 0xFF
             }
 
-`
+
 
 * `02 00 00 00` the number of urls sent
 * `32 00`  next string's length

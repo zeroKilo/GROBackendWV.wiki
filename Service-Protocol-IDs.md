@@ -1,6 +1,6 @@
 
 	0x3     NATTraversalRelayProtocolClient
-        0x10    MatchMakingServiceClient
+   0x10    MatchMakingServiceClient
 	0xA     AuthenticationServiceClient
 	0x24    TelemetryServiceClient
 

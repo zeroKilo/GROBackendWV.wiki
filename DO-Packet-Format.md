@@ -8,7 +8,7 @@ Example: `8D 00 00 00 14 02 00 00 00 32 00 70 72 75 64 70 ...`
 
 `
 
-public enum METHOD
+        public enum METHOD
         {
             JoinRequest = 0x0,
             JoinResponse = 0x1,
@@ -27,7 +27,8 @@ public enum METHOD
             GetParticipantsResponse = 0x15,
             NotHandledProtocol = 0xFE,
             EOS = 0xFF
-        }
+            }
+
 `
 
 * `02 00 00 00` the number of urls sent

@@ -1,6 +1,6 @@
 # Location of Packet Processor for different Protocols
 
-## Response Processors
+## RMC Response Processors
 
 `
 
@@ -42,7 +42,7 @@
 	R=RDVDLL.dll O=ODSK.dll
 `
 
-## Request Processors
+## RMC Request Processors
 
 `
 
@@ -52,35 +52,6 @@
 	R=RDVDLL.dll O=ODSK.dll
 `
 
-## Call Stack
-`
+## DO Processor
 
-	//UDP Receive, QPacket type DATA
-	OSDK
-	-> ???
-	-> Quazal::PRUDPStream::ReceiveIncomingPacket
-	-> Quazal::PRUDPEndPoint::ServiceIncomingPacket
-	-> Quazal::PRUDPEndPoint::Dispatch
-	-> Quazal::PRUDPEndPoint::HandlerDispatch
-	-> Quazal::ClientStreamManager::Receive (job gets scheduled here)
-	...
-	//RMC Processing
-	YETI
-	-> ???
-	-> sub_84FD60
-	-> sub_84D990
-	-> sub_86C0D0
-	-> sub_6AB200
-	-> sub_6B56A0
-	OSDK
-	-> Quazal::Scheduler::DispatchAll
-	-> Quazal::Scheduler::Dispatch
-	-> Quazal::Scheduler::DispatchUnlocked
-	-> Quazal::Scheduler::DispatchImpl
-	-> Quazal::Scheduler::ProcessJob
-	-> Quazal::JobProcessProtocolMessage::Execute
-	-> Quazal::ClientProtocolRequestBroker::ProcessMessage
-	-> Quazal::ClientProtocolRequestBroker::ProcessMessageCore
-	-> Quazal::ClientProtocolRequestBroker::ProcessCallResponse
-	-> Quazal::ClientProtocol::ProcessResponse
-	-> (Packet Processor)`
+`-> Quazal::ObjDupProtocol::ParseSpecificMessage`

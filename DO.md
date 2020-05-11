@@ -2,3 +2,20 @@
 
 * [Packet Format](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Packet-Format)
 
+## Methods
+* 0x00 = JoinRequestMessage
+* 0x01 = JoinResponseMessage
+* 0x02 = UpdateMessage
+* 0x04 = DeleteMessage
+* 0x05 = ActionMessage
+* 0x08 = CallOutcomeMessage
+* 0x0A = RMCCallMessage
+* 0x0B = RMCResponseMessage
+* 0x0D = FetchRequestMessage
+* 0x0F = BundleMessage
+* 0x11 = MigrationMessage
+* 0x12 = CreateDuplicaMessage
+* 0x13 = CreateAndPromoteDuplicaMessage
+* 0x14 = GetParticipantsRequestMessage
+* 0x15 = GetParticipantsResponseMessage
+* 0xFF = EOSMessage

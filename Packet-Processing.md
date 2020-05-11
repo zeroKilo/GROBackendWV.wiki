@@ -51,8 +51,8 @@ from here one of 2 DATA handlers is called
 	-> Quazal::ClientProtocolRequestBroker::ProcessMessage
 	-> Quazal::ClientProtocolRequestBroker::ProcessMessageCore
 	-> Quazal::ClientProtocolRequestBroker::ProcessCallResponse
-	-> Quazal::ClientProtocol::ProcessResponse
-	->` [Packet Processor](https://github.com/zeroKilo/GRPBackendWV/wiki/Packet-Processor-Locations)
+	-> Quazal::ClientProtocol::ProcessResponse`
+-> [Packet Processor](https://github.com/zeroKilo/GRPBackendWV/wiki/Packet-Processor-Locations)
 ### DO
 `
 

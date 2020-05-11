@@ -19,6 +19,7 @@
 
 ## Writeups
 
+* [Packet Processing](https://github.com/zeroKilo/GRPBackendWV/wiki/Packet-Processing)
 * [Character Visual Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/Character-Visual-Structure)
 * [Weapon Structure Definition](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Structure-Definition)
 

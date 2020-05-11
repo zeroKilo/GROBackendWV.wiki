@@ -1,5 +1,10 @@
 # PRUDP/Quazal Packet/NetZ
 
+[Quazal](https://en.wikipedia.org/wiki/Quazal) was a canadian software developer that wrote the code for the networking parts
+
+[List of games using Quazal](https://github.com/zeroKilo/GRPBackendWV/wiki/List-of-games-using-Quazal)
+
+## Packet Research
 * [QPacket Format](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format)
 * [SYN Packet](https://github.com/zeroKilo/GRPBackendWV/wiki/SYN-Packet)
 * [CONNECT Packet](https://github.com/zeroKilo/GRPBackendWV/wiki/CONNECT-Packet)

@@ -1,5 +1,5 @@
 # DO Migration Message
-* `BYTE Method //0x11 for MigrationMessage`
+* `BYTE byType //0x11 for MigrationMessage`
 * `WORD callID`
 * `DWORD sourceStation`
 * `DWORD recipientStation`

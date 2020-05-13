@@ -18,6 +18,7 @@
     0x2E    IP2LocationAdminClient
     0x30    SkillRatingClient
     0x31    UplayWinClient
+    0x32    UnknownClient
     0x33    TitleStorageClient
     0x37    PlayerStatsClient
 

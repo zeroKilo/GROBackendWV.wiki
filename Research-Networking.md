@@ -1,9 +1,6 @@
 # Research about Networking
-
-## General Information
-
 * [General Overview](https://github.com/zeroKilo/GRPBackendWV/wiki/Overview)
-
+## General Information
 * [DBG Log Filter List](https://github.com/zeroKilo/GRPBackendWV/wiki/DBG-Log-Filter-List)
 * [DO](https://github.com/zeroKilo/GRPBackendWV/wiki/DO)
 * [Event Model IDs](https://github.com/zeroKilo/GRPBackendWV/wiki/Model-IDs)

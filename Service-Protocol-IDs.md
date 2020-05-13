@@ -3,23 +3,23 @@
 	0x3     NATTraversalRelayProtocolClient
     0x10    MatchMakingServiceClient
 	0xA     AuthenticationServiceClient
-        0xB     SecureConnectionClient
-        0x13    HealthClient
-        0x14    FriendsClient
-        0x18    PersistentStoreClient
-        0x1B    MessagingClient/MessageDeliveryServer
-        0x1D    UbiAccountManagementClient
-        0x23    PrivilegesClient
+    0xB     SecureConnectionClient
+    0x13    HealthClient
+    0x14    FriendsClient
+    0x18    PersistentStoreClient
+    0x1B    MessagingClient/MessageDeliveryServer
+    0x1D    UbiAccountManagementClient
+    0x23    PrivilegesClient
 	0x24    TelemetryServiceClient/TrackingClient
-        0x27    GeoLocalizationClient
-        0x2A    GameSessionClient
-        0x2C    SubAccountManagementClient
-        0x2D    IP2LocationClient
-        0x2E    IP2LocationAdminClient
-        0x30    SkillRatingClient
-        0x31    UplayWinClient
-        0x33    TitleStorageClient
-        0x37    PlayerStatsClient
+    0x27    GeoLocalizationClient
+    0x2A    GameSessionClient
+    0x2C    SubAccountManagementClient
+    0x2D    IP2LocationClient
+    0x2E    IP2LocationAdminClient
+    0x30    SkillRatingClient
+    0x31    UplayWinClient
+    0x33    TitleStorageClient
+    0x37    PlayerStatsClient
 
 	0x65    AMMGameClientClient
  	0x66    AMMDedicatedServerClient

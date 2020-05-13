@@ -4,7 +4,7 @@
 
 ## Methods
 * 0x00 = JoinRequestMessage
-* 0x01 = JoinResponseMessage
+* 0x01 = [JoinResponseMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Join-Response-Message)
 * 0x02 = UpdateMessage
 * 0x04 = DeleteMessage
 * 0x05 = ActionMessage

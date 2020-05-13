@@ -17,5 +17,5 @@
 * 0x12 = CreateDuplicaMessage
 * 0x13 = [CreateAndPromoteDuplicaMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Create-And-Promote-Duplica-Message)
 * 0x14 = GetParticipantsRequestMessage
-* 0x15 = GetParticipantsResponseMessage
+* 0x15 = [GetParticipantsResponseMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Get-Participants-Response-Message)
 * 0xFF = EOSMessage

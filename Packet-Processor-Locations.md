@@ -70,8 +70,7 @@
 
 	0003 = O 10208FA0 NATTraversalRelayProtocolClient
 	000E = O 10154EA0 GlobalNotificationEvent
-	001B = O 1020DF40 MessageDeliveryProtocol
-	R=RDVDLL.dll O=ODSK.dll
+	001B = O 1020DF40 MessageDeliveryProtocolClient
 	R=RDVDLL.dll O=ODSK.dll
 `
 

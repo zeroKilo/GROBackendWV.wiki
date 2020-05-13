@@ -4,51 +4,74 @@
 
 `
 
-	R 102886E0 Process_LootService = 0x6A
-	R 102EAB40 Process_LeaderboardService = 0x83
-	R 10336BF0 Process_InboxMessageService = 0x86
-	O 101B4AC0 Process_Telemetry =0x24
-	O 10147F40 Process_Authentication =0xA
-	R 1008B820 Process_ChatService =0x6E
-	R 10099EF0 Process_PartyService =0x70
-	R 101120B0 Process_AMMGame =0x65
-	R 10133B90 Process_ProgressionService =0x74
-	R 1014DD50 Process_PlayerProfileService =0x67
-	R 10188A90 Process_InventoryService =0x69
-	R 1024AE60 Process_LoadoutService =0x7B
-	R 10277F60 Process_UnlockService = 0x7D
-	R 102AC560 Process_RewardService = 0x76
-	R 10304FD0 Process_OpsProtocolService =0x80
-	R 103261B0 Process_ServerInfo =0x82
-	R 1033CC30 Process_ProfanityFilterService =0x87
-	R 1036D3D0 Process_AbilityService =0x89
-	R 10299610 Process_WeaponService = 0x6B
-	R 10242D00 Process_SkillsService = 0x7A
-	R 102D61D0 Process_MissionService = 0x6F
-	R 102BF650 Process_ArmorService = 0x68
-	R 101EF520 Process_StoreService =0x77
-	R 102A4900 Process_AvatarService = 0x7E
-	R 102F5160 Process_WeaponProficiencyService = 0x7F
-	R 1021E750 Process_AdvertisementsService = 0x79
-	R 101B9320 Process_AchievementsService = 0x73
-	R 1032E0D0 Process_PveArchetypeService = 0x85
-	R 1037D650 Process_SurveyService = 0x8B
-	R 1035C3B0 Process_StatisticsService =0x72
-	R 1019D950 Process_FriendsService = 0x6C
-	R 1040E290 Process_OverlordNewsProtocol = 0x138A
-	R 1011F140 Process_DBGTelemetry =0x75
-	R 100B5360 Process_AMMDedicatedServer = 0x66
-	O 102233C0 Process_MatchMaking = 0x15
-	R=RDVDLL.dll O=ODSK.dll
-`
+	000A = O 10147F40 AuthenticationServiceClient
+	000B =            SecureConnectionClient
+	0010 =            MatchMaking???
+	0013 =            HealthClient
+	0014 =            FriendsClient
+	0015 = O 102233C0 MatchMaking???
+	0018 =            PersistentStoreClient
+	001B =            MessagingClient/MessageDeliveryServer
+	001D =            UbiAccountManagementClient
+	0023 =            PrivilegesClient
+	0024 = O 101B4AC0 TelemetryServiceClient/TrackingClient
+	0027 =            GeoLocalizationClient
+	002A =            GameSessionClient
+	002C =            SubAccountManagementClient
+	002D =            IP2LocationClient
+	002E =            IP2LocationAdminClient
+	0030 =            SkillRatingClient
+	0031 =            UplayWinClient
+	0032 =            UnknownClient
+	0033 =            TitleStorageClient
+	0037 =            PlayerStatsClient
+	0065 = R 101120B0 AMMGameClientClient
+	0066 = R 100B5360 AMMDedicatedServerClient
+	0067 = R 1014DD50 PlayerProfileServiceClient
+	0068 = R 102BF650 ArmorServiceClient
+	0069 = R 10188A90 InventoryServiceClient
+	006A = R 102886E0 LootServiceClient
+	006B = R 10299610 WeaponServiceClient
+	006C = R 1019D950 FriendsServiceClient
+	006D =
+	006E = R 1008B820 ChatServiceClient
+	006F = R 102D61D0 MissionServiceClient
+	0070 = R 10099EF0 PartyServiceClient
+	0071 =
+	0072 = R 1035C3B0 StatisticsServiceClient
+	0073 = R 101B9320 AchievementsServiceClient
+	0074 = R 10133B90 ProgressionServiceClient
+	0075 = R 1011F140 DBGTelemetryClient
+	0076 = R 102AC560 RewardServiceClient
+	0077 = R 101EF520 StoreServiceClient
+	0078 =
+	0079 = R 1021E750 AdvertisementsServiceClient
+	007A = R 10242D00 SkillsServiceClient
+	007B = R 1024AE60 LoadoutServiceClient
+	007D = R 10277F60 UnlockServiceClient
+	007E = R 102A4900 AvatarServiceClient
+	007F = R 102F5160 WeaponProficiencyServiceClient
+	0080 = R 10304FD0 OpsProtocolServiceClient
+	0082 = R 103261B0 ServerInfoClient
+	0083 = R 102EAB40 LeaderboardServiceClient
+	0084 =
+	0085 = R 1032E0D0 PveArchetypeServiceClient
+	0086 = R 10336BF0 InboxMessageServiceClient
+	0087 = R 1033CC30 ProfanityFilterServiceClient
+	0089 = R 1036D3D0 AbilityServiceClient
+	008A =
+	008B = R 1037D650 SurveyServiceClient
+	138A = R 1040E290 OverlordNewsProtocolClient
+	R=RDVDLL.dll O=ODSK.dll`
 
 ## RMC Request Processors
 
 `
 
-	O 1020DF40 Process_MessageDeliveryProtocol = 0x1B
-	O 10154EA0 Process_GlobalNotificationEvent = 0xE
-	O 10208FA0 Process_NATTraversalRelayProtocol = 0x3
+	0003 = O 10208FA0 NATTraversalRelayProtocolClient
+	000E = O 10154EA0 GlobalNotificationEvent
+	001B = O 1020DF40 MessageDeliveryProtocol
+	R=RDVDLL.dll O=ODSK.dll
 	R=RDVDLL.dll O=ODSK.dll
 `
 

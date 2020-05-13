@@ -5,4 +5,5 @@ this is used for sending multiple DO messages at once
 then for each message inside:
 * `DWORD size`
 * `BYTE[size] message`
+
 at the end of the message DWORD 0 is expected, indicating the next message has no size

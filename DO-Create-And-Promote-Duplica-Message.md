@@ -1,6 +1,6 @@
 # DO Create And Promote Duplica Message
 ## Header
-* `BYTE Method //0x13 for CreateAndPromoteDuplicaMessage`
+* `BYTE byType //0x13 for CreateAndPromoteDuplicaMessage`
 * `WORD callID`
 * `DWORD clientStation`
 * `DWORD masterStation`

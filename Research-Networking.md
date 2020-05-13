@@ -14,7 +14,7 @@
 * [Property Modefiers](https://github.com/zeroKilo/GRPBackendWV/wiki/Property-Modefiers)
 * [Weapon Component Types](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types)
 * [Overlord News](https://github.com/zeroKilo/GRPBackendWV/wiki/Overlord-News)
-* [Service Protocol IDs](https://github.com/zeroKilo/GRPBackendWV/wiki/Service-Protocol-IDs)
+* [Packet Processor Locations](https://github.com/zeroKilo/GRPBackendWV/wiki/Packet-Processor-Locations)
 * [Notifications](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications)
 
 ## Writeups
@@ -27,6 +27,5 @@
 ## Reversing Help
 
 * [yeti.ini](https://github.com/zeroKilo/GRPBackendWV/wiki/Yeti.ini)
-* [Packet Processor Locations](https://github.com/zeroKilo/GRPBackendWV/wiki/Packet-Processor-Locations)
 * [Dump of RMC names](https://github.com/zeroKilo/GRPBackendWV/wiki/Dump-of-RMC-names)
 

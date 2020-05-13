@@ -16,6 +16,6 @@
 * 0x11 = [MigrationMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Migration-Message)
 * 0x12 = CreateDuplicaMessage
 * 0x13 = [CreateAndPromoteDuplicaMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Create-And-Promote-Duplica-Message)
-* 0x14 = GetParticipantsRequestMessage
+* 0x14 = [GetParticipantsRequestMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Get-Participants-Request-Message)
 * 0x15 = [GetParticipantsResponseMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Get-Participants-Response-Message)
 * 0xFF = EOSMessage

@@ -2,10 +2,11 @@
 
 ## General Information
 
+* [General Overview](https://github.com/zeroKilo/GRPBackendWV/wiki/Overview)
+
 * [DBG Log Filter List](https://github.com/zeroKilo/GRPBackendWV/wiki/DBG-Log-Filter-List)
 * [DO](https://github.com/zeroKilo/GRPBackendWV/wiki/DO)
 * [Event Model IDs](https://github.com/zeroKilo/GRPBackendWV/wiki/Model-IDs)
-* [General Overview](https://github.com/zeroKilo/GRPBackendWV/wiki/Overview)
 * [Kerberos](https://github.com/zeroKilo/GRPBackendWV/wiki/Kerberos)
 * [Notifications](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications)
 * [Overlord News](https://github.com/zeroKilo/GRPBackendWV/wiki/Overlord-News)

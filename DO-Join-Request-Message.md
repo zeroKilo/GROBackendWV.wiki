@@ -1,17 +1,17 @@
 # DO Join Request Message
 
-* `BYTE byType;							//0 for JoinRequestMessage`
-* `Quazal::ProcessAuthentication pAuth	//see below`
-* `Quazal::StationIdentification sInfo	//see below`
+* `BYTE byType; //0 for JoinRequestMessage`
+* `Quazal::ProcessAuthentication pAuth //see below`
+* `Quazal::StationIdentification sInfo //see below`
 
 ## Quazal::ProcessAuthentication
-* `BYTE  structVersion;			//should be 0x2`
-* `BYTE  libraryVersion;		//should be 0x2`
-* `BYTE  unknown;				//should be 0xA`
-* `DWORD quazalMajorVersion;	//should be 0x10004`
-* `DWORD quazalMajorVersion;	//should be 0x1CA2B`
-* `DWORD titleChecksum;			//should be 0x6BD`
-* `DWORD protocolFlags;			//should be 0x0`
+* `BYTE  structVersion; //should be 0x2`
+* `BYTE  libraryVersion; //should be 0x2`
+* `BYTE  unknown; //should be 0xA`
+* `DWORD quazalMajorVersion; //should be 0x10004`
+* `DWORD quazalMajorVersion; //should be 0x1CA2B`
+* `DWORD titleChecksum; //should be 0x6BD`
+* `DWORD protocolFlags; //should be 0x0`
 
 ## Quazal::StationIdentification`
 * `DWORD m_strIdentificationToken;`
@@ -19,7 +19,13 @@
 * `DWORD m_uiProcessType;`
 * `DWORD m_uiProductVersion;`
 
-## Example
+## Title Checksum Algorithm
+the checksum is simply the sum of all ascii chars in the game title
+
+example: "Ghost.Recon.Online" = `47 68 6F 73 74 2E 52 65 63 6F 6E 2E 4F 6E 6C 69 6E 65`, Sum = 0x6BD
+
+
+## Example Message
 
 `
 

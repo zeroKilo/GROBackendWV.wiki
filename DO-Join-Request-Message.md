@@ -1,8 +1,8 @@
 # DO Join Request Message
 
 * `BYTE byType; //0 for JoinRequestMessage`
-* `Quazal::ProcessAuthentication pAuth //see below`
-* `Quazal::StationIdentification sInfo //see below`
+* `Quazal::ProcessAuthentication pAuth; //see below`
+* `Quazal::StationIdentification sInfo; //see below`
 
 ## Quazal::ProcessAuthentication
 * `BYTE  structVersion; //should be 0x2`

@@ -3,7 +3,7 @@
 * [Packet Format](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Packet-Format)
 
 ## Methods
-* 0x00 = JoinRequestMessage
+* 0x00 = [JoinRequestMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Join-Request-Message)
 * 0x01 = [JoinResponseMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Join-Response-Message)
 * 0x02 = UpdateMessage
 * 0x04 = DeleteMessage

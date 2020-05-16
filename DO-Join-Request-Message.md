@@ -22,9 +22,10 @@
 ## Title Checksum Algorithm
 the checksum is simply the sum of all ascii chars in the game title
 
-example: "Ghost.Recon.Online" = `47 68 6F 73 74 2E 52 65 63 6F 6E 2E 4F 6E 6C 69 6E 65`, Sum = 0x6BD
-
-
+example: 
+1. String of game title = "Ghost.Recon.Online" 
+2. Hex bytes of string = `47 68 6F 73 74 2E 52 65 63 6F 6E 2E 4F 6E 6C 69 6E 65`
+3. Sum = 0x6BD
 ## Example Message
 
 `

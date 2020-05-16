@@ -9,7 +9,7 @@
 * `BYTE  libraryVersion; //should be 0x2`
 * `BYTE  unknown; //should be 0xA`
 * `DWORD quazalMajorVersion; //should be 0x10004`
-* `DWORD quazalMajorVersion; //should be 0x1CA2B`
+* `DWORD quazalMinorVersion; //should be 0x1CA2B`
 * `DWORD titleChecksum; //should be 0x6BD`
 * `DWORD protocolFlags; //should be 0x0`
 

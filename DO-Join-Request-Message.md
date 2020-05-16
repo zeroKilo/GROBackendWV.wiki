@@ -13,7 +13,7 @@
 * `DWORD titleChecksum; //should be 0x6BD`
 * `DWORD protocolFlags; //should be 0x0`
 
-## Quazal::StationIdentification`
+## Quazal::StationIdentification
 * `DWORD m_strIdentificationToken;`
 * `DWORD m_strProcessName;`
 * `DWORD m_uiProcessType;`

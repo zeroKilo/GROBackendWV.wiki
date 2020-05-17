@@ -10,7 +10,7 @@
     0011 =            SiegeClient
 	0013 =            HealthClient
  	0014 =            FriendsClient
-	0015 = O 102233C0 MatchMaking???
+	0015 = O 102233C0 MatchMakingBasicProtocol
 	0018 =            PersistentStoreClient
 	001B =            MessagingClient/MessageDeliveryServer
 	001D =            UbiAccountManagementClient
@@ -24,7 +24,7 @@
 	002E =            IP2LocationAdminClient
 	0030 =            SkillRatingClient
 	0031 =            UplayWinClient
-	0032 =            UnknownClient
+	0032 =            MatchMakingAdvancedProtocol
 	0033 =            TitleStorageClient
 	0037 =            PlayerStatsClient
     0054 =            SiegeAdminClient

@@ -16,7 +16,7 @@
 	001B = O 1020AF80 MessageDeliveryClient
          = O 1020DF40 MessageDeliveryServer
 	001D = O 10196ED0 UbiAccountManagementClient
-        001E = O 103ACF30 GeoLocalizationClient
+    001E = O 103ACF30 GeoLocalizationClient
     001F =            NewsClient
 	0023 = O 101F9320 PrivilegesClient
  	0024 = O 101B4AC0 TelemetryServiceClient/TrackingClient

@@ -4,21 +4,23 @@
 
 `
 
+        0003 = O 10208FA0 NATTraversalRelay
 	000A = O 10147F40 AuthenticationServiceClient
 	000B =            SecureConnectionClient
 	0010 =            MatchMaking???
     0011 =            SiegeClient
 	0013 =            HealthClient
- 	0014 =            FriendsClient
+ 	0014 = O 10228EF0 FriendsClient
 	0015 = O 102233C0 MatchMakingBasicProtocol
-	0018 =            PersistentStoreClient
+	0018 = O 101FBEB0 PersistentStoreClient
 	001B = O 1020AF80 MessageDeliveryClient
          = O 1020DF40 MessageDeliveryServer
-	001D =            UbiAccountManagementClient
+	001D = O 10196ED0 UbiAccountManagementClient
+        001E = O 103ACF30 GeoLocalizationClient
     001F =            NewsClient
-	0023 =            PrivilegesClient
+	0023 = O 101F9320 PrivilegesClient
  	0024 = O 101B4AC0 TelemetryServiceClient/TrackingClient
-	0027 =            GeoLocalizationClient
+	0027 =            LocalizationClient
 	002A =            GameSessionClient
 	002C =            SubAccountManagementClient
 	002D =            IP2LocationClient

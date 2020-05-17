@@ -7,8 +7,9 @@
 	000A = O 10147F40 AuthenticationServiceClient
 	000B =            SecureConnectionClient
 	0010 =            MatchMaking???
+        0011 =            SiegeClient
 	0013 =            HealthClient
-	0014 =            FriendsClient
+ 	0014 =            FriendsClient
 	0015 = O 102233C0 MatchMaking???
 	0018 =            PersistentStoreClient
 	001B =            MessagingClient/MessageDeliveryServer

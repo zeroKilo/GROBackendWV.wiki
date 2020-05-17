@@ -24,7 +24,7 @@
 	002E =            IP2LocationAdminClient
 	0030 =            SkillRatingClient
 	0031 =            UplayWinClient
-	0032 =            MatchMakingAdvancedProtocol
+	0032 = O 102233C0 MatchMakingAdvancedProtocol
 	0033 =            TitleStorageClient
 	0037 =            PlayerStatsClient
     0054 =            SiegeAdminClient

@@ -25,7 +25,7 @@
 	0032 =            UnknownClient
 	0033 =            TitleStorageClient
 	0037 =            PlayerStatsClient
-        0054 =            SiegeAdminClient
+       0054 =            SiegeAdminClient
  	0065 = R 101120B0 AMMGameClientClient
 	0066 = R 100B5360 AMMDedicatedServerClient
 	0067 = R 1014DD50 PlayerProfileServiceClient

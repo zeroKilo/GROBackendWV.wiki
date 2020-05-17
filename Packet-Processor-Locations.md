@@ -14,8 +14,9 @@
 	0018 =            PersistentStoreClient
 	001B =            MessagingClient/MessageDeliveryServer
 	001D =            UbiAccountManagementClient
+    001F =            NewsClient
 	0023 =            PrivilegesClient
-	0024 = O 101B4AC0 TelemetryServiceClient/TrackingClient
+ 	0024 = O 101B4AC0 TelemetryServiceClient/TrackingClient
 	0027 =            GeoLocalizationClient
 	002A =            GameSessionClient
 	002C =            SubAccountManagementClient

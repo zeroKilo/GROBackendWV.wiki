@@ -4,7 +4,7 @@
 
 `
 
-        0003 = O 10208FA0 NATTraversalRelay
+    0003 = O 10208FA0 NATTraversalRelay
 	000A = O 10147F40 AuthenticationServiceClient
 	000B =            SecureConnectionClient
 	0010 =            MatchMaking???

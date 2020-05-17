@@ -12,7 +12,8 @@
  	0014 =            FriendsClient
 	0015 = O 102233C0 MatchMakingBasicProtocol
 	0018 =            PersistentStoreClient
-	001B =            MessagingClient/MessageDeliveryServer
+	001B = O 1020AF80 MessageDeliveryClient
+               O 1020DF40 MessageDeliveryServer
 	001D =            UbiAccountManagementClient
     001F =            NewsClient
 	0023 =            PrivilegesClient

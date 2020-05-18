@@ -1,5 +1,6 @@
 # DO - Duplicated Object
 
+* [Classes](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Classes)
 * [Packet Format](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Packet-Format)
 
 ## Methods

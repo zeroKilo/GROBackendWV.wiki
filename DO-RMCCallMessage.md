@@ -5,5 +5,4 @@
 * `DWORD sourceID`
 * `DWORD targetObject //of DOC class`
 * `WORD DOC_methodID`
-* `WORD unknown //likely a checksum`
-* `00 00 00 00 00 00 //in request`
+* `double elapsedTime`

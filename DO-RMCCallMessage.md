@@ -2,8 +2,7 @@
 * `DWORD DOClassID //decimal`
 * `BYTE DO_method`
 * `WORD callID`
-* `WORD flags`
-* `WORD unknown //in request it's 0`
+* `DWORD flags`
 * `DWORD sourceID`
 * `DWORD targetObject //of DOC class`
 * `WORD DOC_methodID`

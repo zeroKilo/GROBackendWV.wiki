@@ -7,5 +7,5 @@
 * `DWORD sourceID`
 * `DWORD targetObject //of DOC class`
 * `WORD DOC_methodID`
-* `WORD unknown //liekly a checksum`
+* `WORD unknown //likely a checksum`
 * `00 00 00 00 00 00 //in request`

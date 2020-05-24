@@ -1,6 +1,6 @@
 # DO RMCCall Message
 * `DWORD DOClassID //decimal`
-* `BYTE DO method`
+* `BYTE DO_method`
 * `WORD callID`
 * `WORD flags`
 * `WORD unknown //in request it's 0`

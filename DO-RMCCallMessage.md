@@ -1,5 +1,5 @@
 # DO RMCCall Message
-* `BYTE DO_method`
+* `BYTE byType`
 * `WORD callID`
 * `DWORD flags`
 * `DWORD sourceID`

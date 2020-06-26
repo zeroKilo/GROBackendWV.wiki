@@ -21,6 +21,10 @@
 * [Packet Processing](https://github.com/zeroKilo/GRPBackendWV/wiki/Packet-Processing)
 * [Weapon Structure Definition](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Structure-Definition)
 
+## Enumerations
+
+* [Player State](https://github.com/zeroKilo/GRPBackendWV/wiki/Playerstate-Enumeration)
+
 
 ## Reversing Help
 

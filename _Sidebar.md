@@ -2,5 +2,5 @@
 * [Research Networking](https://github.com/zeroKilo/GRPBackendWV/wiki/Research-Networking)
 * [Q Packets](https://github.com/zeroKilo/GRPBackendWV/wiki/PRUDP-Quazal-NetZ)
 * [DO Packets](https://github.com/zeroKilo/GRPBackendWV/wiki/DO)
-* [DO RMC Calls](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-RMC-Call)
+* [DO RMC Calls](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-RMC-Calls)
 * [RMC Packets](https://github.com/zeroKilo/GRPBackendWV/wiki/RMC)

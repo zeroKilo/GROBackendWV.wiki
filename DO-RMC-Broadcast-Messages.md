@@ -1,6 +1,6 @@
 # DO RMC Broadcast Messages
 
-these packets are send via DO RMC Call "Broadcast Message"
+these packets are send via DO RMC Call "Process Message"
 
 ## Packet Format
 

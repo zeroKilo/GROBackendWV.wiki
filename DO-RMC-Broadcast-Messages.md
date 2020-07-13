@@ -21,9 +21,24 @@ taken apart:
 
 [see NET_cl_Client::ProcessReceivedGenericMessage](https://pastebin.com/4sLsA3gr)
 
-## Param Types
+## Param Types 
 
 [see NET_cl_Client::OnBroadcastMessage](https://pastebin.com/keg3T6PE)
+
+List at 148A580 in yeti:
+
+* Info Request
+* Client Info
+* Client Disconnect
+* Server Info
+* Init Data
+* Update Data
+* Update Reliable Data
+* Ping
+* Pong
+* Delete
+* BroadCast Msg
+* Owner changer
 
 ## Registered Message IDs
 

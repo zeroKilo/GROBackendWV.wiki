@@ -5,6 +5,7 @@ these packets are send via DO RMC Call "Process Message"
 ## Packet Format
 
 example: `0F 00 0D 00 0A 02 9C 00 00 00 00 03 00 12 34 56 78 00 00 00 00`
+
 taken apart:
 `
 

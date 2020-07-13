@@ -52,7 +52,7 @@ List at 148A580 in yeti:
 * 3 poParam (object pointer)
 * 4 pvParam (vector pointer)
 * 5 structParam
-* 6 stringParam, pzParam
+* 6 stringParam, pzParam (stringParam message can contain up to 10 string pointers)
 
 ## Registered Message IDs
 

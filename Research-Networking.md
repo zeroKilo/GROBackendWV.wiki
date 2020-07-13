@@ -1,19 +1,25 @@
 # Research about Networking
+
 * [General Overview](https://github.com/zeroKilo/GRPBackendWV/wiki/Overview)
+
 ## General Information
+
 * [DBG Log Filter List](https://github.com/zeroKilo/GRPBackendWV/wiki/DBG-Log-Filter-List)
-* [DO](https://github.com/zeroKilo/GRPBackendWV/wiki/DO)
 * [Event Model IDs](https://github.com/zeroKilo/GRPBackendWV/wiki/Model-IDs)
 * [Kerberos](https://github.com/zeroKilo/GRPBackendWV/wiki/Kerberos)
 * [Notifications](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications)
 * [Overlord News](https://github.com/zeroKilo/GRPBackendWV/wiki/Overlord-News)
+* [Property Modefiers](https://github.com/zeroKilo/GRPBackendWV/wiki/Property-Modefiers)
+* [Startup Commands](https://github.com/zeroKilo/GRPBackendWV/wiki/Startup-Commands)
+* [Weapon Component Types](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types)
+
+## Packet Protocol Research
+
+* [DO](https://github.com/zeroKilo/GRPBackendWV/wiki/DO)
+* [RMC](https://github.com/zeroKilo/GRPBackendWV/wiki/RMC)
 * [PRUDP/Quazal/NetZ](https://github.com/zeroKilo/GRPBackendWV/wiki/PRUDP-Quazal-NetZ)
 * [Packet Processor Locations](https://github.com/zeroKilo/GRPBackendWV/wiki/Packet-Processor-Locations)
-* [Property Modefiers](https://github.com/zeroKilo/GRPBackendWV/wiki/Property-Modefiers)
-* [RMC](https://github.com/zeroKilo/GRPBackendWV/wiki/RMC)
-* [Startup Commands](https://github.com/zeroKilo/GRPBackendWV/wiki/Startup-Commands)
 * [TCP Webrequest](https://github.com/zeroKilo/GRPBackendWV/wiki/TCP-Webrequests)
-* [Weapon Component Types](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types)
 
 ## Writeups
 

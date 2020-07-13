@@ -16,6 +16,7 @@
 ## Packet Protocol Research
 
 * [DO](https://github.com/zeroKilo/GRPBackendWV/wiki/DO)
+* [DO RMC Calls](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-RMC-Calls)
 * [RMC](https://github.com/zeroKilo/GRPBackendWV/wiki/RMC)
 * [PRUDP/Quazal/NetZ](https://github.com/zeroKilo/GRPBackendWV/wiki/PRUDP-Quazal-NetZ)
 * [Packet Processor Locations](https://github.com/zeroKilo/GRPBackendWV/wiki/Packet-Processor-Locations)

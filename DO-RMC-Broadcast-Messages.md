@@ -21,9 +21,6 @@ taken apart:
 
 [see NET_cl_Client::ProcessReceivedGenericMessage](https://pastebin.com/4sLsA3gr)
 
-## Param Types 
-
-[see NET_cl_Client::OnBroadcastMessage](https://pastebin.com/keg3T6PE)
 
 List at 148A580 in yeti:
 
@@ -39,6 +36,10 @@ List at 148A580 in yeti:
 * Delete
 * BroadCast Msg
 * Owner changer
+
+## Param Types 
+
+[see NET_cl_Client::OnBroadcastMessage](https://pastebin.com/keg3T6PE)
 
 ## Registered Message IDs
 

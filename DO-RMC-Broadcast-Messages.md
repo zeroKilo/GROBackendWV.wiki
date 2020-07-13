@@ -2,6 +2,28 @@
 
 these packets are send via DO RMC Call "Broadcast Message"
 
+## Packet Format
+
+example: `0F 00 0D 00 0A 02 9C 00 00 00 00 03 00 12 34 56 78 00 00 00 00`
+taken apart:
+`
+
+	0F 00           //size outer buffer
+	+0D 00          //size inner buffer
+	++0A            //type of message
+	++02 9C         //message id
+	+++00           //param type 0
+	+++00 00 00 03  //dword param 0
+	+++00           //param type 0
+	+++12 34 56 78  //dword param 1`
+## Message Type
+
+[see NET_cl_Client::ProcessReceivedGenericMessage](https://pastebin.com/4sLsA3gr)
+
+## Param Types
+
+[see NET_cl_Client::OnBroadcastMessage](https://pastebin.com/keg3T6PE)
+
 ## Registered Message IDs
 
 * 0x0024

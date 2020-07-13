@@ -3,4 +3,5 @@
 * [Q Packets](https://github.com/zeroKilo/GRPBackendWV/wiki/PRUDP-Quazal-NetZ)
 * [DO Packets](https://github.com/zeroKilo/GRPBackendWV/wiki/DO)
 * [DO RMC Calls](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-RMC-Calls)
+* [DO RMC BM](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-RMC-Broadcast-Messages)
 * [RMC Packets](https://github.com/zeroKilo/GRPBackendWV/wiki/RMC)

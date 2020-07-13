@@ -33,5 +33,5 @@ these calls are done over DO packets with the method [RMC Call](https://github.c
 * ID 27 = RetrieveURLs
 * ID 28 = SynchronizeTermination
 * ID 29 = SignalAsFaulty
-* ID 30 = ProcessMessage
+* ID 30 = [ProcessMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-RMC-Broadcast-Messages)
 * ID 31 = RouteMessage

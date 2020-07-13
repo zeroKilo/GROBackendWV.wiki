@@ -24,18 +24,20 @@ taken apart:
 
 List at 148A580 in yeti:
 
-* Info Request
-* Client Info
-* Client Disconnect
-* Server Info
-* Init Data
-* Update Data
-* Update Reliable Data
-* Ping
-* Pong
-* Delete
-* BroadCast Msg
-* Owner changer
+* 0x0 Info Request
+* 0x1 Client Info
+* 0x2 Client Disconnect
+* 0x3 Server Info
+* 0x4 Init Data
+* 0x5 Update Data
+* 0x6 Update Reliable Data
+* 0x7 Ping
+* 0x8 Pong
+* 0x9 Delete
+* 0xA BroadCast Msg
+* 0xB Owner changer
+* 0x1E DOC ProcessMessage
+* 0x1F DOC RouteMessage
 
 ## Param Types 
 

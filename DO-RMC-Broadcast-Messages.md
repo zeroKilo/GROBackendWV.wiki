@@ -68,7 +68,7 @@ List at 148A580 in yeti:
 * 0x026D
 * 0x026E
 * 0x0271 //MSG_ID_Net_Obj_Create
-* 0x0272 //MSG_Id_Net_Obj_Destroy
+* 0x0272 //MSG_ID_Net_Obj_Destroy
 * 0x0273 //MSG_ID_ObjMan_RemoveStationEntities
 * 0x0274 //MSG_ID_ObjMan_RemoveStationPlayers
 * 0x0275

@@ -56,8 +56,8 @@ List at 148A580 in yeti:
 
 * 0x0024
 * 0x0096
-* 0x0098 //cEntityManager::SendReplicatedData
-* 0x0099 //cEntityManager::ReceiveReplicatedData
+* 0x0098 //MSG_ID_EntMan_SendReplicatedData
+* 0x0099 //MSG_ID_EntMan_ReceiveReplicatedData
 * 0x00A3 //MSG_ID_Net_AskForSynchronize
 * 0x00A7
 * 0x0226
@@ -67,10 +67,10 @@ List at 148A580 in yeti:
 * 0x0269
 * 0x026D
 * 0x026E
-* 0x0271 //InitEntityAndReplicate??? "Received object creation message from server"
+* 0x0271 //MSG_ID_Net_Obj_Create
 * 0x0272 //MSG_Id_Net_Obj_Destroy
-* 0x0273 //cObjectManager::RemoveStationEntities
-* 0x0274 //cObjectManager::RemoveStationPlayers
+* 0x0273 //MSG_ID_ObjMan_RemoveStationEntities
+* 0x0274 //MSG_ID_ObjMan_RemoveStationPlayers
 * 0x0275
 * 0x0276
 * 0x0277

@@ -1,8 +1,8 @@
 This packet is sent to the secure server, it is currently unknown what it does.
 
-* [Request Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/AMM-GameClient-Method7#request-packet-structure)
-* [Response Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/AMM-GameClient-Method7#response-packet-structure)
-* [Example Packet Exchange](https://github.com/zeroKilo/GRPBackendWV/wiki/AMM-GameClient-Method7#example-packet-exchange)
+* [Request Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/AMM-GameClient-Method7#request-packet-structure)
+* [Response Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/AMM-GameClient-Method7#response-packet-structure)
+* [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/AMM-GameClient-Method7#example-packet-exchange)
 
 ## Request Packet Structure
 `

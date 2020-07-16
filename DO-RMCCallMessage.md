@@ -1,6 +1,6 @@
 # DO RMCCall Message
 
-(this method is used to enable [DO RMC Calls](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-RMC-Calls))
+(this method is used to enable [DO RMC Calls](https://github.com/zeroKilo/GROBackendWV/wiki/DO-RMC-Calls))
 
 * `BYTE byType`
 * `WORD callID`

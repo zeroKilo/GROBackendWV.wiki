@@ -1,8 +1,8 @@
 # Inventory Method 1
 
-* [Request Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/Inventory-Method1#request-packet-structure)
-* [Response Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/Inventory-Method1#response-packet-structure)
-* [Example Packet Exchange](https://github.com/zeroKilo/GRPBackendWV/wiki/Inventory-Method1#example-packet-exchange)
+* [Request Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/Inventory-Method1#request-packet-structure)
+* [Response Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/Inventory-Method1#response-packet-structure)
+* [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/Inventory-Method1#example-packet-exchange)
 
 ## Request Packet Structure
 `

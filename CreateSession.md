@@ -1,8 +1,8 @@
-This packet is sent to the secure server after [RegisterEx](https://github.com/zeroKilo/GRPBackendWV/wiki/RegisterEx) and contains some sort of token
+This packet is sent to the secure server after [RegisterEx](https://github.com/zeroKilo/GROBackendWV/wiki/RegisterEx) and contains some sort of token
 
-* [Request Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/CreateSession#request-packet-structure)
-* [Response Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/CreateSession#response-packet-structure)
-* [Example Packet Exchange](https://github.com/zeroKilo/GRPBackendWV/wiki/CreateSession#example-packet-exchange)
+* [Request Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/CreateSession#request-packet-structure)
+* [Response Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/CreateSession#response-packet-structure)
+* [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/CreateSession#example-packet-exchange)
 
 ## Request Packet Structure
 `

@@ -46,7 +46,7 @@ sofar 2 types of Request has been observed:
 
 ## Response
 
-[see code](https://github.com/zeroKilo/GRPBackendWV/blob/master/GRPBackendWV/RMC/OverlordNewsProtocol/Response/RMCPacketResponseOverlordNewsProtocol_Method1.cs)
+[see code](https://github.com/zeroKilo/GROBackendWV/blob/master/GROBackendWV/RMC/OverlordNewsProtocol/Response/RMCPacketResponseOverlordNewsProtocol_Method1.cs)
 
 ### Possible News Type Values
 

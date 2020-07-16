@@ -1,6 +1,6 @@
 # Notifications
 
-[Notification Processor Locations](https://github.com/zeroKilo/GRPBackendWV/wiki/Notification-Processor-Locations)
+[Notification Processor Locations](https://github.com/zeroKilo/GROBackendWV/wiki/Notification-Processor-Locations)
 
 Notifications are send from the backend to the game via a rmc request packet, the payload for such a packet is structured as following:
 * `DWORD Source`
@@ -17,17 +17,17 @@ The string parameter is stored as following:
 
 ## Notification Handlers
 
-* [Achievements Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Achievements-Manager)
-* [Avatar Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Avatar-Manager)
-* [AMM Matchmaking](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-AMM-Manager)
-* [Friends Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Friends-Manager)
-* [Inbox Message Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Inbox-Message-Manager)
-* [Inventory Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Inventory-Service)
-* [Mission Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Mission-Manager)
-* [Ops Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Ops-Manager)
-* [Party Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Party-Manager)
-* [Player Profile Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Player-Profile-Manager)
-* [Reward Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Reward-Manager)
-* [Store Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Store-Manager)
-* [Unlock Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Unlock-Manager)
-* [Weapon Proficiency Manager](https://github.com/zeroKilo/GRPBackendWV/wiki/Notifications-Weapon-Proficiency-Manager)
+* [Achievements Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Achievements-Manager)
+* [Avatar Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Avatar-Manager)
+* [AMM Matchmaking](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-AMM-Manager)
+* [Friends Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Friends-Manager)
+* [Inbox Message Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Inbox-Message-Manager)
+* [Inventory Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Inventory-Service)
+* [Mission Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Mission-Manager)
+* [Ops Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Ops-Manager)
+* [Party Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Party-Manager)
+* [Player Profile Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Player-Profile-Manager)
+* [Reward Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Reward-Manager)
+* [Store Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Store-Manager)
+* [Unlock Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Unlock-Manager)
+* [Weapon Proficiency Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Weapon-Proficiency-Manager)

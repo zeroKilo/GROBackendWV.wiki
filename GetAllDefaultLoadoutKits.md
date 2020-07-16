@@ -1,8 +1,8 @@
 # GetAllDefaultLoadoutKits
 
-* [Request Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/GetAllDefaultLoadoutKits#request-packet-structure)
-* [Response Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/GetAllDefaultLoadoutKits#response-packet-structure)
-* [Example Packet Exchange](https://github.com/zeroKilo/GRPBackendWV/wiki/GetAllDefaultLoadoutKits#example-packet-exchange)
+* [Request Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/GetAllDefaultLoadoutKits#request-packet-structure)
+* [Response Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/GetAllDefaultLoadoutKits#response-packet-structure)
+* [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/GetAllDefaultLoadoutKits#example-packet-exchange)
 
 ## Request Packet Structure
 `

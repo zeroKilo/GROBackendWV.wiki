@@ -1,8 +1,8 @@
 # GetTemplateArmor
 
-* [Request Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/RegisterEx#request-packet-structure)
-* [Response Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/RegisterEx#response-packet-structure)
-* [Example Packet Exchange](https://github.com/zeroKilo/GRPBackendWV/wiki/RegisterEx#example-packet-exchange)
+* [Request Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/RegisterEx#request-packet-structure)
+* [Response Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/RegisterEx#response-packet-structure)
+* [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/RegisterEx#example-packet-exchange)
 
 ## Request Packet Structure
 `

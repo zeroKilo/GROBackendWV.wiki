@@ -1,6 +1,6 @@
 # Packet Processing
 
-In the lowest layer, packets are received via UDP. From there they are first processed by their [streamtype](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format#vport-structure)
+In the lowest layer, packets are received via UDP. From there they are first processed by their [streamtype](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format#vport-structure)
 
 ## Stream Handlers
 
@@ -52,7 +52,7 @@ from here one of 2 DATA handlers is called
 	-> Quazal::ClientProtocolRequestBroker::ProcessMessageCore
 	-> Quazal::ClientProtocolRequestBroker::ProcessCallResponse
 	-> Quazal::ClientProtocol::ProcessResponse`
--> [Packet Processor](https://github.com/zeroKilo/GRPBackendWV/wiki/Packet-Processor-Locations)
+-> [Packet Processor](https://github.com/zeroKilo/GROBackendWV/wiki/Packet-Processor-Locations)
 ### DO
 `
 

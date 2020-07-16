@@ -1,22 +1,22 @@
 # DO - Duplicated Object
 
-* [Classes](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Classes)
-* [Packet Format](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Packet-Format)
+* [Classes](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Classes)
+* [Packet Format](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Packet-Format)
 
 ## Methods
-* 0x00 = [JoinRequestMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Join-Request-Message)
-* 0x01 = [JoinResponseMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Join-Response-Message)
+* 0x00 = [JoinRequestMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Join-Request-Message)
+* 0x01 = [JoinResponseMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Join-Response-Message)
 * 0x02 = UpdateMessage
 * 0x04 = DeleteMessage
 * 0x05 = ActionMessage
 * 0x08 = CallOutcomeMessage
-* 0x0A = [RMCCallMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-RMCCallMessage)
+* 0x0A = [RMCCallMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-RMCCallMessage)
 * 0x0B = RMCResponseMessage
 * 0x0D = FetchRequestMessage
-* 0x0F = [BundleMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Bundle-Message)
-* 0x11 = [MigrationMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Migration-Message)
+* 0x0F = [BundleMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Bundle-Message)
+* 0x11 = [MigrationMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Migration-Message)
 * 0x12 = CreateDuplicaMessage
-* 0x13 = [CreateAndPromoteDuplicaMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Create-And-Promote-Duplica-Message)
-* 0x14 = [GetParticipantsRequestMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Get-Participants-Request-Message)
-* 0x15 = [GetParticipantsResponseMessage](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-Get-Participants-Response-Message)
+* 0x13 = [CreateAndPromoteDuplicaMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Create-And-Promote-Duplica-Message)
+* 0x14 = [GetParticipantsRequestMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Get-Participants-Request-Message)
+* 0x15 = [GetParticipantsResponseMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Get-Participants-Response-Message)
 * 0xFF = EOSMessage

@@ -1,9 +1,9 @@
 # GetProfileData
 This packet loads your profile data and character data.
 
-* [Request Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/GetProfileData#request-packet-structure)
-* [Response Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/GetProfileData#response-packet-structure)
-* [Example Packet Exchange](https://github.com/zeroKilo/GRPBackendWV/wiki/GetProfileData#example-packet-exchange)
+* [Request Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/GetProfileData#request-packet-structure)
+* [Response Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/GetProfileData#response-packet-structure)
+* [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/GetProfileData#example-packet-exchange)
 
 ## Request Packet Structure
 `

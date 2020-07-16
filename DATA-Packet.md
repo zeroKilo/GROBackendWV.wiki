@@ -1,5 +1,5 @@
 # DATA Packet
-this is the most used type of packets, because their payload contains [RMC](https://github.com/zeroKilo/GRPBackendWV/wiki/RMC) or [DO](https://github.com/zeroKilo/GRPBackendWV/wiki/DO) packets. the payload is [encrypted](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Encryption) and contains the data in [compressed](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Compression) form. (In example log the payload field shows it already decrypted and decompressed)
+this is the most used type of packets, because their payload contains [RMC](https://github.com/zeroKilo/GROBackendWV/wiki/RMC) or [DO](https://github.com/zeroKilo/GROBackendWV/wiki/DO) packets. the payload is [encrypted](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Encryption) and contains the data in [compressed](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Compression) form. (In example log the payload field shows it already decrypted and decompressed)
 
 ## Example Packet Exchange
 

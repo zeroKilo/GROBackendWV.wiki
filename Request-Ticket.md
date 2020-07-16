@@ -1,8 +1,8 @@
 # Request Ticket
 this packet is send after the login to request a kerberos ticket for login to the secure server
-* [Request Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/Request-Ticket#request-packet-structure)
-* [Response Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/Request-Ticket#response-packet-structure)
-* [Example Packet Exchange](https://github.com/zeroKilo/GRPBackendWV/wiki/Request-Ticket#example-packet-exchange)
+* [Request Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/Request-Ticket#request-packet-structure)
+* [Response Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/Request-Ticket#response-packet-structure)
+* [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/Request-Ticket#example-packet-exchange)
 
 ## Request Packet Structure
 `
@@ -16,7 +16,7 @@ the source PID is the users PID and the target PID is the PID of the server the 
         public uint resultCode = 0x10001;
         public byte[] ticketBuffer;
         public KerberosTicket ticket;`
-the resultCode should be 0x10001 for success and the ticketbuffer should contain the same [kerberos ticket](https://github.com/zeroKilo/GRPBackendWV/wiki/DATA-Packet) data as the login packet
+the resultCode should be 0x10001 for success and the ticketbuffer should contain the same [kerberos ticket](https://github.com/zeroKilo/GROBackendWV/wiki/DATA-Packet) data as the login packet
 
 
 ## Example Packet Exchange

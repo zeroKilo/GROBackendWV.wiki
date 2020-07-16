@@ -13,14 +13,14 @@
 
 ## BoneStructure Parameter
 
-Is a bitfield. For now, all bone structure parameters are set to 255 except the [ForeGripAndBarrel](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) where it's set to 8. By default all the components' parent is weapon's [Body Component](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types), except for:
+Is a bitfield. For now, all bone structure parameters are set to 255 except the [ForeGripAndBarrel](https://github.com/zeroKilo/GROBackendWV/wiki/Weapon-Component-Types) where it's set to 8. By default all the components' parent is weapon's [Body Component](https://github.com/zeroKilo/GROBackendWV/wiki/Weapon-Component-Types), except for:
 
-1. [Barrel](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
-2. [BarrelAttach](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
-3. [Flashlight](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
-4. [Laser Pointer](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
-5. [Stock Attach](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) - parent: Stock
-6. [FG Bottom Attach](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
+1. [Barrel](https://github.com/zeroKilo/GROBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
+2. [BarrelAttach](https://github.com/zeroKilo/GROBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
+3. [Flashlight](https://github.com/zeroKilo/GROBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
+4. [Laser Pointer](https://github.com/zeroKilo/GROBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
+5. [Stock Attach](https://github.com/zeroKilo/GROBackendWV/wiki/Weapon-Component-Types) - parent: Stock
+6. [FG Bottom Attach](https://github.com/zeroKilo/GROBackendWV/wiki/Weapon-Component-Types) - parent: ForeGrip
 
 ### Weapon Body
 
@@ -37,13 +37,13 @@ Is a bitfield. For now, all bone structure parameters are set to 255 except the 
 ### ForeGrip and Barrel
 
 1. TCL should contain 1 item with key of weapon and as value the key of 1 component
-2. this component should have type = 20 to refer to the [GripAndBarrel Component](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types)
+2. this component should have type = 20 to refer to the [GripAndBarrel Component](https://github.com/zeroKilo/GROBackendWV/wiki/Weapon-Component-Types)
 3. from the components the modefierlistid is used to select a modefierlist
-4. 2 [skill modefiers](https://github.com/zeroKilo/GRPBackendWV/wiki/Property-Modefiers) should exist there with modtype 2 and proptype 105 (WCPT_Package_RDVForeGripID_I) & 106 (WCPT_Package_RDVBarrelID_I)
+4. 2 [skill modefiers](https://github.com/zeroKilo/GROBackendWV/wiki/Property-Modefiers) should exist there with modtype 2 and proptype 105 (WCPT_Package_RDVForeGripID_I) & 106 (WCPT_Package_RDVBarrelID_I)
 5. their methodvalue selects components again by mapkey
 6. these components should have type 5 (WCMT_ForeGrip) & 6 (WCMT_Barrel)
 7. from these components the key member is used to load the GAOs
-8. parent component for barrel: [ForeGrip Component](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types)
+8. parent component for barrel: [ForeGrip Component](https://github.com/zeroKilo/GROBackendWV/wiki/Weapon-Component-Types)
 
 ### Scope
 
@@ -68,7 +68,7 @@ Is a bitfield. For now, all bone structure parameters are set to 255 except the 
 1. TCL should contain 1 item with key of weapon and as value the key of 1 component
 2. this component should have type = 12
 3. from this components the key member is used to load the GAO
-4. parent component: [Fore Grip Component](https://github.com/zeroKilo/GRPBackendWV/wiki/Weapon-Component-Types)
+4. parent component: [Fore Grip Component](https://github.com/zeroKilo/GROBackendWV/wiki/Weapon-Component-Types)
 
 ## Possible Asset Keys
 

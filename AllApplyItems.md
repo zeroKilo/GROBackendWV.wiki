@@ -1,8 +1,8 @@
 # AllApplyItems
 
-* [Request Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/AllApplyItems#request-packet-structure)
-* [Response Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/AllApplyItems#response-packet-structure)
-* [Example Packet Exchange](https://github.com/zeroKilo/GRPBackendWV/wiki/AllApplyItems#example-packet-exchange)
+* [Request Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/AllApplyItems#request-packet-structure)
+* [Response Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/AllApplyItems#response-packet-structure)
+* [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/AllApplyItems#example-packet-exchange)
 
 ## Request Packet Structure
 `

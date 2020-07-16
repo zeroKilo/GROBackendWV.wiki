@@ -1,8 +1,8 @@
 # RegisterEx
-this packet is the first send to the secure server and contains all local adapter IPs that client could bind to, including online IP, so the server can traverse NAT if needed. otherwise it works like the [login packet](https://github.com/zeroKilo/GRPBackendWV/wiki/Login-with-Custom-Data) from authentication protocol
-* [Request Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/RegisterEx#request-packet-structure)
-* [Response Packet Structure](https://github.com/zeroKilo/GRPBackendWV/wiki/RegisterEx#response-packet-structure)
-* [Example Packet Exchange](https://github.com/zeroKilo/GRPBackendWV/wiki/RegisterEx#example-packet-exchange)
+this packet is the first send to the secure server and contains all local adapter IPs that client could bind to, including online IP, so the server can traverse NAT if needed. otherwise it works like the [login packet](https://github.com/zeroKilo/GROBackendWV/wiki/Login-with-Custom-Data) from authentication protocol
+* [Request Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/RegisterEx#request-packet-structure)
+* [Response Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/RegisterEx#response-packet-structure)
+* [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/RegisterEx#example-packet-exchange)
 
 ## Request Packet Structure
 `

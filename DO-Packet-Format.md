@@ -1,5 +1,5 @@
 # DO Packet Format
-These packets are contained in the [DATA](https://github.com/zeroKilo/GRPBackendWV/wiki/DATA-Packet) [QPackets](https://github.com/zeroKilo/GRPBackendWV/wiki/QPacket-Format) for dedicated game server. It's used to send client network interface data and manage session.
+These packets are contained in the [DATA](https://github.com/zeroKilo/GROBackendWV/wiki/DATA-Packet) [QPackets](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format) for dedicated game server. It's used to send client network interface data and manage session.
 
 ## Decoding / Encoding
 Example: `8D 00 00 00 14 02 00 00 00 32 00 70 72 75 64 70 ...`

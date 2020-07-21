@@ -84,7 +84,7 @@ List at 148A580 in yeti:
 * 0x02A2
 * 0x02BB
 * 0x0324
-* 0x0325 //MSG_ID_AMMCompleteEvent
+* 0x0325 //MSG_ID_ClientAMMComplete
 * 0x0328
 * 0x0329 //MSG_ID_MotionSpeed
 * 0x0384

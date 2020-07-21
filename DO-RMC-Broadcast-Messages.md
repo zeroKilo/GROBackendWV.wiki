@@ -95,5 +95,5 @@ List at 148A580 in yeti:
 * 0x0389
 * 0x038B
 * 0x038E
-* 0x038F //MSG_ID_ProcessTelemetryClientEvents
+* 0x038F //MSG_ID_DNAMan_ProcessTelemetryClientEvents
 * 0x0390

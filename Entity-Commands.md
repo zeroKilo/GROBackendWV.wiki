@@ -1,16 +1,22 @@
 
 # Memory Layout
 
-`
+
 struct Command
+
 {
+
 _DWORD pVMT;
+
 _DWORD dword4;
+
 _DWORD cmdID;
+
 _DWORD targetID;
+
 Data optionalData;
+
 };
-`
 
 # Command List
 

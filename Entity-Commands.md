@@ -3,7 +3,6 @@
 
 `
 struct Command
-
 {
 
   _DWORD pVMT;
@@ -15,7 +14,6 @@ struct Command
   _DWORD targetID;
 
   Data optionalData;
-
 };
 `
 

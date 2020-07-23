@@ -1,4 +1,4 @@
-# ID List
+# Command List
 
 0x00	Invalid
 
@@ -126,4 +126,12 @@
 
 0x3E	Count
 
+#Target List
 
+0x00 All
+
+0x01 Server
+
+0x02 Master
+
+0x03 Count

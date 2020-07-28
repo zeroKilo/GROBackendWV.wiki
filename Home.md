@@ -6,6 +6,8 @@ Maintainers:
 
 >Warranty Voider
 
+>Mimak
+
 >Life Coder
 
 # **Contents**

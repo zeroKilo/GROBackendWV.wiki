@@ -2,7 +2,7 @@
 
 For modType, see [property modifier lists](https://github.com/zeroKilo/GROBackendWV/wiki/Property-Modifier-Lists)
 
-	modType propType Name
+	L  P   LName PName     D
 	00 00 "CHPMT_HitPoints_F"
 	00 01 "CHPMT_Energy_F"
 	00 02 "CHPMT_HealthRegenBase_F"
@@ -347,3 +347,9 @@ For modType, see [property modifier lists](https://github.com/zeroKilo/GROBacken
 	15 09 "CombatProperty_SniperShotgunRangeModifer_F"
 	15 0A "CombatProperty_CaptureDurationModifer_F"
 	15 0B "CombatProperty_FallDamageModifier_F"
+
+        L - modifier list's ID
+        P - property's ID
+        LName - modifier list's name
+        PName - property's name
+        D - data type symbol

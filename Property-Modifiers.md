@@ -1,6 +1,6 @@
 # Property Modifiers
 
-See [property modifier lists types](https://github.com/zeroKilo/GROBackendWV/wiki/Property-Modifier-Lists)
+For modType, see [property modifier lists](https://github.com/zeroKilo/GROBackendWV/wiki/Property-Modifier-Lists)
 
 	modType propType Name
 	00 00 "CHPMT_HitPoints_F"

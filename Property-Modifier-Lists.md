@@ -1,7 +1,7 @@
 See [property modifiers list](https://github.com/zeroKilo/GROBackendWV/wiki/Property-Modifiers) for all used properties.
 
-`
-0x00 CHPMT - CH Property Multiplier Type (energy/hit points, body part multipliers)
+
+`0x00 CHPMT - CH Property Multiplier Type (energy/hit points, body part multipliers)
 
 0x01 CLPMT - CL Property Multiplier Type (hit points multipliers)
 
@@ -43,5 +43,4 @@ See [property modifiers list](https://github.com/zeroKilo/GROBackendWV/wiki/Prop
 
 0x14 eEnergySupplierModifiable - eEnergySupplierModifiable_EnergyRegenRate_F
 
-0x15 CombatProperty - various combat modifiers
-`
+0x15 CombatProperty - various combat modifiers`

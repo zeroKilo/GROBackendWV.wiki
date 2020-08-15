@@ -2,9 +2,9 @@
 
 0x01 unknown
 
-0x02 weapon modifiers
+0x02 Weapon modifiers
 
-0x03 base ability modifiers
+0x03 Base ability modifiers
 
 0x04 Oracle scan ability modifiers
 
@@ -22,9 +22,9 @@
 
 0x0B not found
 
-0x0C armor modifiers
+0x0C Armor modifiers
 
-0x0D grenade modifiers
+0x0D Grenade modifiers
 
 0x0E unknown
 

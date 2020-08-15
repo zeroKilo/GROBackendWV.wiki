@@ -16,12 +16,12 @@ See [property modifiers list](https://github.com/zeroKilo/GROBackendWV/wiki/Prop
 	0x0B unused
 	0x0C APT - Armor Property Type
 	0x0D EPT - Explosive Property Type
-	0x0E ePassiveAbilityModifiable - passive ability modifiers
+	0x0E ePassiveAbilityModifiable - passive ability properties
 	0x0F eHardenModifiable - eHardenModifiable_ArmorBoostRate_F
 	0x10 eHealthRegenModifiable - eHealthRegenModifiable_RegenRate_F
 	0x11 eMoveDetectionModifiable - eMoveDetectionModifiable_Radius_F
 	0x12 eShootDetectionModifiable - eShootDetectionModifiable_Radius_F
 	0x13 eAmmoSupplierModifiable - ammo regen modifiers
 	0x14 eEnergySupplierModifiable - eEnergySupplierModifiable_EnergyRegenRate_F
-	0x15 CombatProperty - various combat modifiers
+	0x15 CombatProperty - various combat properties
 

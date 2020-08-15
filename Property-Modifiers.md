@@ -2,7 +2,7 @@
 
 `
 
-	modType propType Name
+	[modType](https://github.com/zeroKilo/GROBackendWV/wiki/Property-Modifier-Lists) propType Name
 	00 00 "CHPMT_HitPoints_F"
 	00 01 "CHPMT_Energy_F"
 	00 02 "CHPMT_HealthRegenBase_F"

@@ -61,3 +61,14 @@
 	0x6 Enter360
 	0x7 Exit360
 	0x8 Count
+
+# Move modes
+
+	0 = eMoveModeStop
+	1 = eMoveModeFree
+	2 = eMoveModeCover
+	3 = eMoveModeGoToPosition
+	4 = eMoveModeCross
+	5 = eMoveModeAnimControl
+	6 = eMoveModeSlide
+	7 = eMoveModeTeleport

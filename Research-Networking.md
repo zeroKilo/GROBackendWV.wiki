@@ -9,7 +9,7 @@
 * [Kerberos](https://github.com/zeroKilo/GROBackendWV/wiki/Kerberos)
 * [Notifications](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications)
 * [Overlord News](https://github.com/zeroKilo/GROBackendWV/wiki/Overlord-News)
-* [Property Modefiers](https://github.com/zeroKilo/GROBackendWV/wiki/Property-Modefiers)
+* [Property Modifiers](https://github.com/zeroKilo/GROBackendWV/wiki/Property-Modifiers)
 * [Startup Commands](https://github.com/zeroKilo/GROBackendWV/wiki/Startup-Commands)
 * [Weapon Component Types](https://github.com/zeroKilo/GROBackendWV/wiki/Weapon-Component-Types)
 

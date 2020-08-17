@@ -104,7 +104,7 @@ Data optionalData;
 
 0x29	GestureAnimIdx
 
-0x2A	GestureAnimIdxStanceIdx
+0x2A	GestureAnimIdxStanceIdx - sets player's stance (prone/crouch/standing)
 
 0x2B	Cover
 

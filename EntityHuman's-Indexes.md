@@ -72,3 +72,67 @@
 	5 = eMoveModeAnimControl
 	6 = eMoveModeSlide
 	7 = eMoveModeTeleport
+
+# Actions
+
+	0
+	1
+	2
+	3 cActionBlitzRush2
+	4 cActionKikooRoll
+	5 cActionFire
+	6 cActionMelee
+	7
+	8 cActionCoverPeekUp
+	9
+	10
+	11 cActionFall
+	12
+	13 cActionDynamicJump
+	14 cActionHighDynamicJump
+	15 cActionStaticJump
+	16 cActionEnterCoverPC
+	17 cActionExitCoverPC
+	18 cActionSlide
+	19
+	20
+	21 cActionThrowGrenadePC
+	22
+	23
+	24
+	25
+	26
+	27 cActionBlitzRush
+	28 cActionPositionBlitzShield
+	29 Blitz-related
+	30 cActionKO
+	31
+	32
+	33
+	34 ADS-related
+	35 ADS-related
+	36 cActionSwapSide
+	37 
+
+# Orders
+
+	0x00 IronSightIn
+	0x01 ignored
+	0x02 unknown
+	0x03 Switch Guns
+	0x04 Add SOrder
+	0x05 KO
+	0x06 RaiseFromKO
+	0x07 KikooRoll
+	0x08 GrenadeThrowLow
+	0x09 GrenadeThrowHigh
+	0x0A Bump
+	0x0B ignored
+	0x0C TakeOutBlitzShieldFromGun
+	0x0D PutBackBlitzShieldToGun
+	0x0E unknown
+	0x0F unknown
+	0x10 ADS/unknown
+	0x11 Order_ToFullSlide
+	0x12 Order_Slide
+	0x13 SlideToRosace

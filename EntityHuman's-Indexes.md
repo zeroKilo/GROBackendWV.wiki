@@ -77,7 +77,7 @@
 
 	0
 	1
-	2
+	2 cActionCoverToggleSide
 	3 cActionBlitzRush2
 	4 cActionKikooRoll
 	5 cActionFire
@@ -86,7 +86,7 @@
 	8 cActionCoverPeekUp
 	9
 	10
-	11 cActionFall
+	11 cActionFall/cActionJumpClimb
 	12
 	13 cActionDynamicJump
 	14 cActionHighDynamicJump
@@ -107,8 +107,8 @@
 	29 Blitz-related
 	30 cActionKO
 	31
-	32
-	33
+	32 cActionCoverStance
+	33 cActionCoverEnterExit360
 	34 ADS-related
 	35 ADS-related
 	36 cActionSwapSide

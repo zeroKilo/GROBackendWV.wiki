@@ -108,8 +108,8 @@
 	31
 	32 cActionCoverStance
 	33 cActionCoverEnterExit360
-	34 cActionStartupADS
-	35 ADS-related
+	34 cActionOnOffADS
+	35 cActionUsingADS
 	36 cActionSwapSide
 	37 
 

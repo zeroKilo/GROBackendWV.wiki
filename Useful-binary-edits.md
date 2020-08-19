@@ -18,3 +18,7 @@
 ## Add more output to logs
 * replace `05 60 F1 69 10 60 90 47 10 C7 05 70 F1 69 10 01 00 00 00`
 * with `05 60 F1 69 10 60 90 47 10 C7 05 70 F1 69 10 FF FF FF FF`
+
+# AICLASS_PCClient_R.dll useful binary edits
+
+* [Debug Screens]()

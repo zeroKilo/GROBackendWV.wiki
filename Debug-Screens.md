@@ -10,3 +10,5 @@ these are leftover from the production of the game and if [reactivated](https://
 ![](https://i.imgur.com/oVkxIiw.png)
 ## Debug Screen 4
 ![](https://i.imgur.com/4i2Kj6n.png)
+## Debug Screen 5
+![](https://i.imgur.com/Bj3g61A.png)

@@ -21,4 +21,4 @@
 
 # AICLASS_PCClient_R.dll useful binary edits
 
-* [Debug Screens]()
+* [Debug Screens](https://github.com/zeroKilo/GROBackendWV/wiki/Debug-Screens)

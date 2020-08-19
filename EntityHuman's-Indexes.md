@@ -136,3 +136,11 @@
 	0x12 Order_Slide
 	0x13 SlideToRosace
 	0x14 HangIdle
+
+# Action states
+
+	1 Base Move
+	2 Dead
+	3 Cover
+	4 Fall To Dead
+	5 Game Over

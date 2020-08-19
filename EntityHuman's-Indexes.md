@@ -50,7 +50,7 @@
 	0x2 ToggleAmmoBoost
 	0x3 Count
 
-# Cover Command flags
+# Cover Command flags (0x2B)
 
 	0x0 SideSwap
 	0x1 ToggleSide
@@ -61,6 +61,12 @@
 	0x6 Enter360
 	0x7 Exit360
 	0x8 Count
+
+# FireAction Command IDs (0x36)
+
+	0x0 EnableReload
+	0x1 CancelReload
+	0x2 ToggleAmmoBoost
 
 # Move modes
 

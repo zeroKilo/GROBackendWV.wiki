@@ -43,12 +43,11 @@
 	0xE AllBody
 	0xF Count
 
-# Fire Actions
+# FireAction Command flags (0x36)
 
 	0x0 EnableReload
 	0x1 CancelReload
 	0x2 ToggleAmmoBoost
-	0x3 Count
 
 # Cover Command flags (0x2B)
 
@@ -61,12 +60,6 @@
 	0x6 Enter360
 	0x7 Exit360
 	0x8 Count
-
-# FireAction Command IDs (0x36)
-
-	0x0 EnableReload
-	0x1 CancelReload
-	0x2 ToggleAmmoBoost
 
 # Move modes
 
@@ -115,7 +108,7 @@
 	31
 	32 cActionCoverStance
 	33 cActionCoverEnterExit360
-	34 ADS-related
+	34 cActionStartupADS
 	35 ADS-related
 	36 cActionSwapSide
 	37 

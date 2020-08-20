@@ -60,7 +60,7 @@ List at 148A580 in yeti:
 * 0x0099 //MSG_ID_EntMan_ReceiveReplicatedData
 * 0x00A3 //MSG_ID_Net_AskForSynchronize
 * 0x00A7
-* 0x0226
+* 0x0226 //MSG_ID_EntPl_ProcessAnimEvent
 * 0x025A
 * 0x0266 //MSG_ID_NetMan_CB_Connection
 * 0x0268

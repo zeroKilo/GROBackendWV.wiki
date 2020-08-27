@@ -103,7 +103,7 @@
 	26
 	27 cActionBlitzRush
 	28 cActionPositionBlitzShield
-	29 Blitz-related
+	29 cActionCarryBlitzShield
 	30 cActionKO
 	31
 	32 cActionCoverStance

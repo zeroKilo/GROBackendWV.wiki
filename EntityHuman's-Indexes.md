@@ -74,18 +74,18 @@
 
 # Actions
 
-	0
-	1
+	0 cActionWalkPC
+	1 cActionCoverWalkPC
 	2 cActionCoverToggleSide
-	3 cActionBlitzRush2
-	4 cActionKikooRoll
+	3 cActionRush
+	4 cActionRollPC
 	5 cActionFire
 	6 cActionMelee
-	7
-	8 cActionCoverPeekUp
-	9
+	7 cActionCoverPeekSidePC
+	8 cActionCoverPeekUpPC
+	9 cActionSelectWeaponPC
 	10
-	11 cActionFall/cActionJumpClimb
+	11 cActionFall/cActionProneFalling
 	12
 	13 cActionDynamicJump
 	14 cActionHighDynamicJump
@@ -97,7 +97,7 @@
 	20
 	21 cActionThrowGrenadePC
 	22
-	23
+	23 cActionChangeStance
 	24
 	25
 	26
@@ -108,8 +108,8 @@
 	31
 	32 cActionCoverStance
 	33 cActionCoverEnterExit360
-	34 cActionOnOffADS
-	35 cActionUsingADS
+	34 cActionStartStopADS
+	35 cActionUsingADSPC
 	36 cActionSwapSide
 	37 
 

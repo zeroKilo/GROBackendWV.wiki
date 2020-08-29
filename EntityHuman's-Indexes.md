@@ -143,3 +143,21 @@
 	3 Cover
 	4 Fall To Dead
 	5 Game Over
+
+# ADS Modes
+
+	0x0 Walk
+	0x1 Crouch
+	0x2 Prone
+	0x3 ProneMove
+	0x4 Cover
+	0x5 CoverCrouch
+	0x6 CoverProne
+	0x7 CoverCrouchPeekUp
+	0x8 CoverPronePeekUp
+	0x9 CoverPeek
+	0xA CoverCrouchPeek
+	0xB CoverPronePeek
+	0xC CoverPeekAround
+	0xD CoverCrouchPeekAround
+	0xE CoverPronePeekAround

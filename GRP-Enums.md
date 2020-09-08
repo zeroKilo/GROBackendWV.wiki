@@ -1,5 +1,7 @@
 # Gestures
 
+Add +1 for real value in the binary:
+
 	0x01 Gesture_ReloadDefault
 	0x02 Gesture_ReloadEmptyDefault
 	0x03 Gesture_ReloadStart

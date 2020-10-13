@@ -2,16 +2,16 @@ From sub_100C5A60 in AI.dll:
 
 `
 
-0 - ammo supplies
+	0 - ammo supplies
 
-1 - energy regen
+	1 - energy regen
 
-2 - shooting detection
+	2 - shooting detection
 
-3 - harden (armor boost)
+	3 - harden (armor boost)
 
-4 - health regen
+	4 - health regen
 
-5 - movement detection
+	5 - movement detection
 
 `

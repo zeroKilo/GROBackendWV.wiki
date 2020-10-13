@@ -1,6 +1,5 @@
 From sub_100C5A60 in AI.dll:
 
-`
 
 	0 - ammo supplies
 
@@ -13,5 +12,3 @@ From sub_100C5A60 in AI.dll:
 	4 - health regen
 
 	5 - movement detection
-
-`

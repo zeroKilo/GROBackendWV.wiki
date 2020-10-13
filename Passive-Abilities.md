@@ -1,4 +1,4 @@
-From sub_100C5A60 in AI.dll:
+From sub_100C5A60/sub_101C7C90 in AI.dll:
 
 
 	0 - ammo supplies

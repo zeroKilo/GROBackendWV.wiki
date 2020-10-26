@@ -80,8 +80,8 @@ List at 148A580 in yeti:
 * 0x028F
 * 0x0296
 * 0x029C //MSG_ID_NetRule_Synchronize
-* 0x02A1
-* 0x02A2
+* 0x02A1 //MSG_ID_StatDistributor_OnReceive
+* 0x02A2 //MSG_ID_StatDistributor_OnForceReceive
 * 0x02BB
 * 0x0324
 * 0x0325 //MSG_ID_Event_ClientAMMComplete

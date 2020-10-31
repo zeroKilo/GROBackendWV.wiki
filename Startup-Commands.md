@@ -16,7 +16,7 @@ Command line parameters that are processed by Yeti engine. Some parameters (netw
 ## /DisableAsserts
 ## /AssertAsserts
 ## /ForceDefaultSandbox=
-Use default sandbox as initial configuration source (not recommended, [Yeti.ini](https://github.com/zeroKilo/GROBackendWV/wiki/Yeti.ini))
+Use default sandbox as initial configuration source (not recommended, compare with [Yeti.ini](https://github.com/zeroKilo/GROBackendWV/wiki/Yeti.ini))
 ## /Sandbox=
 ## /BloombergQuiet
 ## /FullCrashDump

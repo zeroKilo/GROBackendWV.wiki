@@ -1,6 +1,6 @@
 # Yeti.ini
 
-This file sets initial engine and network configuration parameters for yeti.exe, including the application mode. Some parameters can be set either from yeti.ini or the [command line](https://github.com/zeroKilo/GROBackendWV/wiki/Startup-Commands). To take proper effect, parameters should be assigned under the proper class ([param_class_name]).
+This file sets initial engine and network configuration parameters for yeti.exe, including the application mode. Some parameters can be set either from yeti.ini or the [command line](https://github.com/zeroKilo/GROBackendWV/wiki/Startup-Commands). To take proper effect, parameters should be assigned under the proper class ([param_section_name]).
 
 Regular client mode configuration:
 

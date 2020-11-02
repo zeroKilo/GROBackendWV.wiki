@@ -84,7 +84,7 @@ MODE: Start the game in dedicated server mode (server menu, instant session join
 ## /stress
 MODE: Start the game in network stress client mode (stress client menu).
 ## /benchmark
-MODE: Start the game in benchmark mode (benchmark menu, uncapped fps).
+MODE: Start the game in benchmark mode (benchmark menu, uncapped fps). To enable, use `/benchmark`.
 ## /D3D9ST
 Don't use static shaders (?).
 ## /forceShader %d

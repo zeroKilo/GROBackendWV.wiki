@@ -105,7 +105,7 @@ OBLIGATORY: Use AI.dll (full name `/CustomDLL=AICLASS_PCClient_R`) as the game l
 ## /LoadAIDLL
 ## /ExitOnFail %d
 ## /networklog
-Enable NetZ logging.
+Enable BM traffic logging - use `/networklog=true`.
 ## /NSLIp %s
 Set NSL service's IP address. 
 ## /NSLPort %d

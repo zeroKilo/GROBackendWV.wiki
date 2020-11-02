@@ -24,20 +24,20 @@ taken apart:
 
 List at 148A580 in yeti:
 
-* 0x0 Info Request
-* 0x1 Client Info
-* 0x2 Client Disconnect
-* 0x3 Server Info
-* 0x4 Init Data
-* 0x5 Update Data
-* 0x6 Update Reliable Data
-* 0x7 Ping
-* 0x8 Pong
-* 0x9 Delete
+* 0x0 Info Request (unused)
+* 0x1 Client Info (unused)
+* 0x2 Client Disconnect - NET_cl_Manager::PushEvent: Disconnection of
+* 0x3 Server Info (unused)
+* 0x4 Init Data (unused)
+* 0x5 Update Data (unused)
+* 0x6 Update Reliable Data (unused)
+* 0x7 Ping (unused)
+* 0x8 Pong (unused)
+* 0x9 Delete (unused)
 * 0xA BroadCast Msg
 * 0xB Owner changer
 * 0x1E DOC ProcessMessage
-* 0x1F DOC RouteMessage
+* 0x1F DOC RouteMessage - used to load punkbuster DLL for client/server
 
 ## Param Types 
 

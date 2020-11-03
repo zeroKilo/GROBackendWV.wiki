@@ -134,3 +134,5 @@ Set [Duplicated Objects'](https://github.com/zeroKilo/GROBackendWV/wiki/DO) upda
 Disable Bloomberg logs.
 ## /language %d
 Set game's oasis .inf file with ID.
+## /instanceid=%d
+Set engine instance ID.

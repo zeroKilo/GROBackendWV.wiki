@@ -71,7 +71,13 @@ Max FPS cap, default value is 60, set to 0 to uncap.
 ### OSDK Second Refresh
 
 ### Network Topology
-Topology IDs can be 0-2.
+Topology IDs can be:
+
+0 - Client-Server
+
+1 - Hybrid
+
+2 - Unknown
 
 ### Client Port
 Aka Well-Known (WK) port, default 3074.

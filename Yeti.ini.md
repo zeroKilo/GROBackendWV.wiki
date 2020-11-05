@@ -125,7 +125,7 @@ Sets the amount of output for rdvdll into logfile:
 
 
 ### OnlineConfigServiceUrl
-Ubi's online configuration sharing service URL, set to localhost (127.0.0.1).
+Ubi's online configuration sharing service URL, set to localhost (127.0.0.1). Original: `uat-onlineconfigservice.ubi.com`.
 
 ### OnlineConfigKey
 Set to `23ad683803a0457cabce83f905811dbc`, please dont change.
@@ -135,6 +135,9 @@ Set to `8dtRv2oj`, please dont change.
 
 ### Sandbox
 Alternative source of initial configuration, default sandbox can be set with `/ForceDefaultSandbox=1`in [command line](https://github.com/zeroKilo/GROBackendWV/wiki/Startup-Commands).
+
+### HealthCheckExpiry
+Default is 50000.
 
 ## [Network]
 

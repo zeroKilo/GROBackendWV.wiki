@@ -9,6 +9,10 @@
 * replace 2 instances of `68 08 00 08 00`
 * with `68 00 00 08 00`
 
+## Allow post-client server creation
+* at 0x6AFD5E
+* replace `74` with `75`
+
 # ODSK.dll useful binary edits
 
 ## Remove ALSR to have same offsets in IDA and Debugger

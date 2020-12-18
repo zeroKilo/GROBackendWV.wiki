@@ -74,7 +74,7 @@ List at 148A580 in yeti:
 * 0x0275 //MSG_ID_GFXToolsMan_HookUnkObj1
 * 0x0276 //MSG_ID_GFXToolsMan_HookUnkObj2
 * 0x0277 //MSG_ID_GameMode_Unk
-* 0x0278 //MSG_ID_NetMan_ZenScriptAction
+* 0x0278 //MSG_ID_Zen_SetCapturePoint
 * 0x027B //MSG_ID_NetMan_ServerSpawnAdversarial/ForceChangeRound
 * 0x027F //MSG_ID_NetRule_OnGameEnd
 * 0x028F //MSG_ID_VoiceMan_AddVoice

@@ -15,3 +15,4 @@
 * 0x71 = [Registration Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Registration-Service-Methods)
 * 0x73 = [Achievements Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Achievements-Service-Methods)
 * 0x77 = [Store Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Store-Service-Methods)
+* 0x79 = [Advertisement Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Advertisement-Service-Methods)

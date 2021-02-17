@@ -5,7 +5,7 @@
 * 0x24 = [Telemetry Methods](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Telemetry-Methods)
 * 0x65 = [AMM GameClient Methods](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---AMM-GameClient-Methods)
 * 0x67 = [Player Profile Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Player-Profile-Service-Methods)
-* 0x68 = [Amor Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Armor-Service-Methods)
+* 0x68 = [Armor Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Armor-Service-Methods)
 * 0x69 = [Inventory Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Inventory-Service-Methods)
 * 0x6A = [Loot Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Loot-Service-Methods)
 * 0x6B = [Weapon Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Weapon-Service-Methods)

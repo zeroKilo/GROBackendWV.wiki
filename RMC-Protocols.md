@@ -12,3 +12,4 @@
 * 0x6C = [Friends Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Friends-Service-Methods)
 * 0x6E = [Chat Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Chat-Service-Methods)
 * 0x6F = [Mission Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Mission-Service-Methods)
+* 0x73 = [Achievements Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Achievements-Service-Methods)

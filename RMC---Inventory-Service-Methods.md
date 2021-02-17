@@ -1,7 +1,10 @@
 # Inventory Service Methods
 
-* 0x1 = [Unknown](https://github.com/zeroKilo/GROBackendWV/wiki/Inventory-Method1)
-* 0x4 = [AllApplyItems](https://github.com/zeroKilo/GROBackendWV/wiki/AllApplyItems) (cached)
+* 0x1 = [CallGetTemplateItem](https://github.com/zeroKilo/GROBackendWV/wiki/Inventory-Method1)
+* 0x2 = CallGetAllBoosts (cached)
+* 0x3 = CallGetAllConsumables (cached)
+* 0x4 = [CallAllApplyItems](https://github.com/zeroKilo/GROBackendWV/wiki/AllApplyItems) (cached)
+* 0x5 = unused
 * 0x6 = CallGetUserInventoryByBagType
 * 0x7 = CallGetUserInventoryByInventoryIds
 * 0x8 = CallEquipLoadout
@@ -12,4 +15,7 @@
 * 0xD = CallApplyItem
 * 0xE = CallExpireItems
 * 0xF = CallRetrieveInventoryFromMailBag
-* 0x10 = [GetAllDefaultLoadoutKits](https://github.com/zeroKilo/GROBackendWV/wiki/GetAllDefaultLoadoutKits) (cached)
+* 0x10 = [CallGetAllDefaultLoadoutKits](https://github.com/zeroKilo/GROBackendWV/wiki/GetAllDefaultLoadoutKits) (cached)
+* 0x11 = CallEquipPlayerWithLoadoutKit
+* 0x12 = unused
+* 0x13 = unused

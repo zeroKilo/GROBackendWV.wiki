@@ -18,3 +18,4 @@
 * 0x79 = [Advertisement Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Advertisement-Service-Methods)
 * 0x7A = [Skills Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Skills-Service-Methods)
 * 0x7B = [Loadout Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Loadout-Service-Methods)
+* 0x7C = [Tracking Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Tracking-Service-Methods)

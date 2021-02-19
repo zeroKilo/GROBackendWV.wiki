@@ -66,9 +66,9 @@ Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the d
  - 73498
  - 73499
  - 73500
+ - 73501
+ - 73502
  - 73503
  - 73504
  - 73505
- - 73501
- - 73502
  - 73506

@@ -24,7 +24,7 @@ System news use ProtoPredicateGameNews predicate in the request:
     00 00 00 00 // news message count range from
     40 00 00 00 // news message count range to
 
-### Get Persona News
+### Get Persona News (news predicate 3)
 
 Persona news uses PredicatePrincipalsNews in the request:
 
@@ -40,7 +40,7 @@ Persona news uses PredicatePrincipalsNews in the request:
     00 00 00 00 // news message count range from
     40 00 00 00 // news message count range to
 
-### Get Friends News
+### Get Friends News (news predicate 5)
 
 Friends news are requested with PredicatePrincipalsNews as well, the difference between Persona News request is that it can request multiple friends' news, so you can have more than one pid in the request:
 

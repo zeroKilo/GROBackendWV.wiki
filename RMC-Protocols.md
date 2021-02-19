@@ -35,7 +35,7 @@
 * 0x8B = [Survey Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Survey-Service-Methods)
 * 0x1388 = Leaderboard Protocol Service
 * 0x1389 = [RPNE Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-RPNE-Protocol-Service-Methods)
-* 0x138A = Overlord News Protocol Service
+* 0x138A = [Overlord News Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-News-Protocol-Service-Methods)
 * 0x138B = [Overlord Core Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Core-Protocol-Service-Methods)
 * 0x138C = [Extra Content Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Extra-Content-Protocol-Service-Methods)
 * 0x138D = Overlord Friends Protocol Service

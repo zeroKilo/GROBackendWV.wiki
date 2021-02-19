@@ -4,45 +4,58 @@ not much is known about these yet, only that its responsible for the news splash
 
 ## Request
 
-sofar 2 types of Request has been observed:
+All the requests are sent using [method 1 (GetNews) of Overlord News Protocol](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-News-Protocol-Service-Methods)
 
-`
+### Get System News (news predicate 1)
 
-	Offset(h) 00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
-	
-	00000000  19 00 50 72 6F 74 6F 50 72 65 64 69 63 61 74 65  ..ProtoPredicate
-	00000010  50 72 69 6E 63 69 70 61 6C 73 00 0C 00 00 00 08  Principals......
-	00000020  00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 80  ...............€
-	00000030  00 00 00                                         ...
+System news use ProtoPredicateGameNews predicate in the request:
 
+    8A 13 // Overlord News Protocol
+    52 00 00 00 // seq id
+    01 00 00 00 // method id
+    17 00 //string size
+    50 72 6F 74 6F 50 72 65 64 69 63 61 74 65 47 61 6D 65 4E 65 77 73 00 // "ProtoPredicateGameNews"
+    22 00 00 00 // ProtoPredicateGameNews outer size
+    1E 00 00 00 // ProtoPredicateGameNews inner size
+    15 00 // string size
+    47 65 6E 65 72 61 6C 20 4C 69 76 65 20 43 68 61 6E 6E 65 6C 00 // "General Live Channel"
+    05 00 // string size
+    4C 69 76 65 00 // "Live"
+    00 00 00 00 // news message count range from
+    40 00 00 00 // news message count range to
 
-	Offset(h) 00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
-	
-	00000000  19 00 50 72 6F 74 6F 50 72 65 64 69 63 61 74 65  ..ProtoPredicate
-	00000010  50 72 69 6E 63 69 70 61 6C 73 00 0C 00 00 00 08  Principals......
-	00000020  00 00 00 01 00 00 00 34 12 00 00 00 00 00 00 40  .......4.......@
-	00000030  00 00 00                                         ...`
+### Get Persona News
 
-- so it starts with a string (size is the 2 bytes before) `ProtoPredicatePrincipals`
-- it seems to have a sub payload, so next comes its size as DWORD (12 here)
-- inside the playerID is observed (0x1234)
-- after that 2 more unknown DWORDs
+Persona news uses PredicatePrincipalsNews in the request:
 
-`
+    8A 13 // 0x138A - Overlord News Protocol
+    53 00 00 00 // seq id
+    01 00 00 00  // method id
+    19 00 // string size
+    50 72 6F 74 6F 50 72 65 64 69 63 61 74 65 50 72 69 6E 63 69 70 61 6C 73 00 // "ProtoPredicatePrincipals"
+    0C 00 00 00 // ProtoPredicatePrincipals outer size
+    08 00 00 00 // ProtoPredicatePrincipals inner size
+    01 00 00 00 // ProtoPredicatePrincipals number of pids
+    34 12 00 00 // ProtoPredicatePrincipals pid
+    00 00 00 00 // news message count range from
+    40 00 00 00 // news message count range to
 
-	Offset(h) 00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
-	
-	00000000  17 00 50 72 6F 74 6F 50 72 65 64 69 63 61 74 65  ..ProtoPredicate
-	00000010  47 61 6D 65 4E 65 77 73 00 22 00 00 00 1E 00 00  GameNews."......
-	00000020  00 15 00 47 65 6E 65 72 61 6C 20 4C 69 76 65 20  ...General Live 
-	00000030  43 68 61 6E 6E 65 6C 00 05 00 4C 69 76 65 00 00  Channel...Live..
-	00000040  00 00 00 40 00 00 00                             ...@...`
+### Get Friends News
 
-- this also starts with a string (size is the 2 bytes before) `ProtoPredicateGameNews`
-- it seems to have a sub payload too, so next comes its size as DWORD (34 here)
-- and another DWORD with the size of the rest of the payload
-- after that 2 strings: `General Live Channel` and `Live`
-- after that 2 more unknown DWORDs
+Friends news are requested with PredicatePrincipalsNews as well, the difference between Persona News request is that it can request multiple friends' news, so you can have more than one pid in the request:
+
+    8A 13 // 0x138A - Overlord News Protocol
+    54 00 00 00 // seq id
+    01 00 00 00 // method id
+    19 00 // string size
+    50 72 6F 74 6F 50 72 65 64 69 63 61 74 65 50 72 69 6E 63 69 70 61 6C 73 00 // "ProtoPredicatePrincipals"
+    10 00 00 00 // ProtoPredicatePrincipals outer size
+    0C 00 00 00 // ProtoPredicatePrincipals inner size
+    02 00 00 00 // ProtoPredicatePrincipals number of friend pids
+    00 00 00 00 // ProtoPredicatePrincipals pid 1
+    35 12 00 00 // ProtoPredicatePrincipals pid 2
+    00 00 00 00 // news message count range from
+    80 00 00 00 // news message count range to
 
 ## Response
 

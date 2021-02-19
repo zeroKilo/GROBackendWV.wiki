@@ -64,8 +64,11 @@ Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the d
 ### Possible System News Type Values
 
  - good question
+ - 73498
 
 ### Possible Persona News Type Values
+
+All are set with friend news oasis ids:
 
  - 73855
  - 73856
@@ -75,7 +78,6 @@ Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the d
 
 ### Possible Friend News Type Values
 
- - 73498
  - 73499
  - 73500
  - 73501

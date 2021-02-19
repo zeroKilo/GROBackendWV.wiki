@@ -8,7 +8,7 @@ All the requests are sent using [method 1 (GetNews) of Overlord News Protocol](h
 
 ### Get System News (news predicate 1)
 
-System news use Quazal::ProtoPredicateGameNews predicate in the request:
+System news use `Quazal::ProtoPredicateGameNews` predicate in the request:
 
     8A 13 // Overlord News Protocol
     52 00 00 00 // seq id
@@ -26,7 +26,7 @@ System news use Quazal::ProtoPredicateGameNews predicate in the request:
 
 ### Get Persona News (news predicate 3)
 
-Persona news uses Quazal::PredicatePrincipalsNews in the request:
+Persona news uses `Quazal::PredicatePrincipalsNews` in the request:
 
     8A 13 // 0x138A - Overlord News Protocol
     53 00 00 00 // seq id
@@ -42,7 +42,7 @@ Persona news uses Quazal::PredicatePrincipalsNews in the request:
 
 ### Get Friends News (news predicate 5)
 
-Friends news are requested with Quazal::PredicatePrincipalsNews as well, the difference between Persona News request is that it can request multiple friends' news, so you can have more than one pid in the request:
+Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the difference between Persona News request is that it can request multiple friends' news, so you can have more than one pid in the request:
 
     8A 13 // 0x138A - Overlord News Protocol
     54 00 00 00 // seq id

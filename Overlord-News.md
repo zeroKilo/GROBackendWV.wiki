@@ -61,7 +61,7 @@ Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the d
 
 [see code](https://github.com/zeroKilo/GROBackendWV/blob/master/GROBackendWV/RMC/OverlordNewsProtocol/Response/RMCPacketResponseOverlordNewsProtocol_Method1.cs)
 
-### Possible News Type Values
+### Possible Friend News Type Values
 
  - 73498
  - 73499

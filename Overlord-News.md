@@ -67,6 +67,8 @@ Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the d
 
 ### Possible Persona News Type Values
 
+ - 73855
+ - 73856
  - 73861
  - 73862
  - 73863

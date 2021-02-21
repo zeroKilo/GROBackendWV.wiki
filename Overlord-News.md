@@ -59,6 +59,8 @@ Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the d
 
 ## Response
 
+`Quazal::NewsMessage`'s body string is XML data, the satisfying format is not yet known.
+
 [see code](https://github.com/zeroKilo/GROBackendWV/blob/master/GROBackendWV/RMC/OverlordNewsProtocol/Response/RMCPacketResponseOverlordNewsProtocol_Method1.cs)
 
 ### Possible System News Type Values

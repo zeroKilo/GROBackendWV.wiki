@@ -73,7 +73,7 @@ Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the d
         time="insert a 32-bit timestamp here"
         <!--Optional attributes dependent on a specific message>
     />
-    <!--Optional further messages>
+    <!--Optional further messages-->
 <news/>
 ```
 

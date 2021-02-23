@@ -71,7 +71,7 @@ Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the d
         oasis="73498"
         pid="4660"
         time="insert a 32-bit timestamp here"
-        <!--Optional attributes dependent on a specific message>
+        <!--Optional attributes dependent on a specific message-->
     />
     <!--Optional further messages-->
 <news/>

@@ -1,6 +1,6 @@
 # Overlord News
 
-Overlord News Service Protocol is used to send news messages that end up in the news feed.
+[Overlord News Service Protocol](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-News-Protocol-Service-Methods) is used to send news messages that end up in the news feed.
 
 ## Request
 

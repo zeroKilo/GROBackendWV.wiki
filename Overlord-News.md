@@ -59,7 +59,23 @@ Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the d
 
 ## Response
 
-`Quazal::NewsMessage`'s body string is XML data, the satisfying format is not yet known.
+`Quazal::NewsMessage`'s body string is in an XML data format, where the data is passed as attributes. The processing should take care of XML syntax elements like whitespace characters, comments, DOCTYPE tag etc., not tested yet though. A basic format is illustrated below:
+
+```xml
+<news> 
+    <message 
+        unknownattr="unknownvalue"
+        unknownattr2="unknownvalue"
+        type="73498"
+        icon="11"
+        oasis="73502"
+        pid="4660"
+        time="insert a 32-bit timestamp here"
+        <!--Optional attributes dependent on a specific message>
+    />
+    <!--Optional further messages>
+<news/>
+```
 
 [see code](https://github.com/zeroKilo/GROBackendWV/blob/master/GROBackendWV/RMC/OverlordNewsProtocol/Response/RMCPacketResponseOverlordNewsProtocol_Method1.cs)
 

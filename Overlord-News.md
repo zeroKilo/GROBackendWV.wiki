@@ -78,7 +78,7 @@ Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the d
 ```
 Note that "type" attribute is factually used by the game as Oasis ID. The unknown attributes are necessary.
 
-[see code](https://github.com/zeroKilo/GROBackendWV/blob/master/GROBackendWV/RMC/OverlordNewsProtocol/Response/RMCPacketResponseOverlordNewsProtocol_GetNews.cs)
+[see code](https://github.com/zeroKilo/GROBackendWV/blob/master/QuazalWV/RMC/OverlordNewsProtocolService/Response/RMCPacketResponseOverlordNewsProtocol_GetNews.cs)
 
 ### Possible System News Type Values
 

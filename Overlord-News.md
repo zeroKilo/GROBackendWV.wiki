@@ -1,6 +1,6 @@
 # Overlord News
 
-little more is known about these yet, only that its responsible for the news splash screen and what is sent in requests. 
+Overlord News Service Protocol is used to send news messages that end up in the news feed.
 
 ## Request
 
@@ -64,11 +64,11 @@ Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the d
 ```xml
 <news> 
     <message 
-        unknownattr="unknownvalue"
-        unknownattr2="unknownvalue"
+        unkattr="unknownvalue"
+        unkattrii="unknownvalue"
         type="73498"
         icon="11"
-        oasis="73502"
+        oasis="73498"
         pid="4660"
         time="insert a 32-bit timestamp here"
         <!--Optional attributes dependent on a specific message>
@@ -76,6 +76,7 @@ Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the d
     <!--Optional further messages-->
 <news/>
 ```
+Note that "type" attribute is factually used by the game as Oasis ID. The unknown attributes are necessary.
 
 [see code](https://github.com/zeroKilo/GROBackendWV/blob/master/GROBackendWV/RMC/OverlordNewsProtocol/Response/RMCPacketResponseOverlordNewsProtocol_GetNews.cs)
 

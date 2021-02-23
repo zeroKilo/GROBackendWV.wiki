@@ -77,7 +77,7 @@ Friends news are requested with `Quazal::PredicatePrincipalsNews` as well, the d
 <news/>
 ```
 
-[see code](https://github.com/zeroKilo/GROBackendWV/blob/master/GROBackendWV/RMC/OverlordNewsProtocol/Response/RMCPacketResponseOverlordNewsProtocol_Method1.cs)
+[see code](https://github.com/zeroKilo/GROBackendWV/blob/master/GROBackendWV/RMC/OverlordNewsProtocol/Response/RMCPacketResponseOverlordNewsProtocol_GetNews.cs)
 
 ### Possible System News Type Values
 

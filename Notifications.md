@@ -2,7 +2,7 @@
 
 [Notification Processor Locations (ProcessNotificationEvents functions)](https://github.com/zeroKilo/GROBackendWV/wiki/Notification-Processor-Locations)
 
-Notifications are send from the backend to the game via a rmc request packet, the payload for such a packet is structured as following:
+Notifications are send from the backend to the game via a rmc request packet. `ProcessNotificationEvents` functions send events to trigger models' interfaces. The payload for such a packet is structured as following:
 * `DWORD Source`
 * `DWORD Type`
 * `DWORD Param1`

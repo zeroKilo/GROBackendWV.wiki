@@ -1,6 +1,6 @@
 # Notifications
 
-[Notification Processor Locations](https://github.com/zeroKilo/GROBackendWV/wiki/Notification-Processor-Locations)
+[Notification Processor Locations (ProcessNotificationEvents functions)](https://github.com/zeroKilo/GROBackendWV/wiki/Notification-Processor-Locations)
 
 Notifications are send from the backend to the game via a rmc request packet, the payload for such a packet is structured as following:
 * `DWORD Source`

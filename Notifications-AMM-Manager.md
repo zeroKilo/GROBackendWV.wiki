@@ -3,7 +3,7 @@
 ## 1002 : 1 - RDV_E_AMM_NOTIFICATION_SESSIONTAPPED
 - param1 is session id
 - param2 is unused
-- paramString is gametype, given as integer
+- paramString is gametype, given as integer (current playlist ID)
 ## 1002 : 2 - RDV_E_AMM_EVENT_SESSION_FOUND
 - param1 is matchRequestID
 - param2 is sessionID

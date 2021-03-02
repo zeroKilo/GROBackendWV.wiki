@@ -1,8 +1,8 @@
 # Notifications AMM Manager
 `Type : Subtype`
 ## 1002 : 1 - RDV_E_AMM_NOTIFICATION_SESSIONTAPPED
-- param1 is used
-- param2 is used
+- param1 is session id
+- param2 is unused
 - paramString is gametype, given as integer
 ## 1002 : 2 - RDV_E_AMM_EVENT_SESSION_FOUND
 - param1 is matchRequestID

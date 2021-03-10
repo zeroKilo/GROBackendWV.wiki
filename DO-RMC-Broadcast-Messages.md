@@ -54,7 +54,7 @@ List at 148A580 in yeti:
 
 ## Registered Message IDs
 
-* 0x0024
+* 0x0024 //MSG_ID_EntPl_InitEntityDone
 * [0x0096 //MSG_ID_EntityCmd](https://github.com/zeroKilo/GROBackendWV/wiki/Entity-Commands)
 * 0x0098 //MSG_ID_EntMan_SendReplicatedData
 * 0x0099 //MSG_ID_EntMan_ReceiveReplicatedData

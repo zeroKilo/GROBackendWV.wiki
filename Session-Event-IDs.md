@@ -6,7 +6,7 @@
 
 3	e_LoadGame
 
-4
+4	AMM Search/Join Session/Match Start Timeout
 
 5
 

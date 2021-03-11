@@ -20,7 +20,7 @@
 
 10	eREL_JoinSessionDenied
 
-11
+11      RdvDisconnect
 
 12	e_AMMEvent_Searching
 

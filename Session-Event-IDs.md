@@ -18,7 +18,7 @@
 
 9	e_LostConnectionToServer
 
-10	eREL_JoinSessionDenied
+10	eREL_JoinSessionDenied / NET_k_EVENT_CONNECTIONFAILED
 
 11      RdvDisconnect
 

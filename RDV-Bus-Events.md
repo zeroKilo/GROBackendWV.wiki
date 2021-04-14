@@ -165,6 +165,10 @@ Menu UI events are processed by `RDV_cl_RDVUIModel::OnBusEvent`, updates are cal
 * `AI_HomePage::OnBusEvent`
 * `AI_RoomList::OnBusEvent`
 * `AI_ChatPanel::OnBusEvent`
+* `AI_HudChatPanel::OnBusEvent`
+* `AI_InGameScore::OnBusEvent`
+* `AI_InGameAchievement::OnBusEvent`
+* `AI_Login::OnBusEvent`
 
 * `cUIVivoxManager::OnBusEvent`
 * `AI_GameSessionModel::OnBusEvent`
@@ -184,8 +188,6 @@ Menu UI events are processed by `RDV_cl_RDVUIModel::OnBusEvent`, updates are cal
 * `AI_NetworkManager::OnBusEvent`
 * `cPlayerHUD::OnBusEvent`
 * `AI_StressClientManager::OnBusEvent`
-* `AI_HudChatPanel::OnBusEvent`
-* `AI_InGameScore::OnBusEvent`
 
 # Model IDs
 
@@ -256,5 +258,3 @@ These are processed by `::OnBusEvent` and other processors:
 	3D = ClientErrorManager
 	3E = UnknownModel3E
 	3F = NewsModel
-
-# 

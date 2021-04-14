@@ -183,6 +183,7 @@ Menu UI events are processed by `RDV_cl_RDVUIModel::OnBusEvent`, updates are cal
 * `AI_UICoreManager::OnBusEvent`
 * `AI_NetworkManager::OnBusEvent`
 * `cPlayerHUD::OnBusEvent`
+* `AI_StressClientManager::OnBusEvent`
 # Model IDs
 
 These are processed by `::OnBusEvent` and other processors:

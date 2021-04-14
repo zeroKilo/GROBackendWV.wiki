@@ -1,6 +1,6 @@
 # RDV Bus Events
 
-Bus events are used to update RDV models and AI managers. On a event dispatch, a cascade of processors is called in a loop, where the event's modelID is checked for applicability and then can be further processed:
+Bus events are used to update RDV models and AI managers. On a event dispatch, a cascade of processors is called in a loop, where the event's model ID is checked for applicability and then can be further processed:
 
 The typical use case is:
 1. After receiving RMC response, an `RDV_cl_ManagerEvent` is created and queued by a manager for dispatcher (`RDV_cl_Manager::SendBusEvent` and `RDV_cl_EventDispatcher::AddEvent`).

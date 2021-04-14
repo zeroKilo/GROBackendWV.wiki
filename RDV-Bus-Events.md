@@ -184,6 +184,9 @@ Menu UI events are processed by `RDV_cl_RDVUIModel::OnBusEvent`, updates are cal
 * `AI_NetworkManager::OnBusEvent`
 * `cPlayerHUD::OnBusEvent`
 * `AI_StressClientManager::OnBusEvent`
+* `AI_HudChatPanel::OnBusEvent`
+* `AI_InGameScore::OnBusEvent`
+
 # Model IDs
 
 These are processed by `::OnBusEvent` and other processors:

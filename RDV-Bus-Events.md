@@ -170,6 +170,7 @@ Menu UI events are processed by `RDV_cl_RDVUIModel::OnBusEvent`, updates are cal
 * `AI_InGameAchievement::OnBusEvent`
 * `AI_Login::OnBusEvent`
 * `AI_StorePage::OnBusEvent`
+* `AI_InventoryPage::OnBusEvent`
 
 * `cUIVivoxManager::OnBusEvent`
 * `AI_GameSessionModel::OnBusEvent`

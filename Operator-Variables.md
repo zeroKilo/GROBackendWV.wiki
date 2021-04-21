@@ -16,6 +16,8 @@
      20 cRDVStatisticsManager::AssignOpVariables Assault var 5
      21 cRDVStatisticsManager::AssignOpVariables Assault var 6
 
+     35 nade-related
+
      35 AI_ChatPanel::AI_ChatPanel var 1
      36 AI_ChatPanel::AI_ChatPanel var 2
      37 AI_ChatPanel::AI_ChatPanel var 3
@@ -32,7 +34,7 @@
      54 AI_PostGameSummary::AI_PostGameSummary var 1
      55 AI_ProfileWidget::OpenSupportURL var 0
      56 AI_ProfileWidget::OpenSupportURL var 3
-     57 AI_ProfileWidget::OpenSupportURL var 2
+     57 AI_ProfileWidget::OpenSupportURL string supportPageURLWithoutLocale
      58 AI_ProfileWidget::OpenSupportURL var 1
 
      67 AI_cDNAManager::SetOperatorVariables var 3

@@ -16,7 +16,7 @@
      20 cRDVStatisticsManager::AssignOpVariables Assault var 5
      21 cRDVStatisticsManager::AssignOpVariables Assault var 6
 
-     35 nade-related
+     29 nade-related
 
      35 AI_ChatPanel::AI_ChatPanel var 1
      36 AI_ChatPanel::AI_ChatPanel var 2

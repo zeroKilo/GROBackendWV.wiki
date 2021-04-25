@@ -1,0 +1,30 @@
+# List
+     0x8 kEventMouseMove
+     0x10 kEventMouseDown
+	 0x20 kEventMouseUp
+	 0x40 kEventKeyDownEvent
+	 0x80 kEventKeyUpEvent
+     0x8000 kEventMouseDragOver / kEventFirstNavigationEvent
+     0x8FFF kEventLastNavigationEvent
+     0xF000 kEventTimerTick
+     0xF001 kEventURLStreamOpened
+     0xF002 kEventURLStreamCheckFinalURL
+     0xF003 kEventURLStreamWrite
+     0xF006 kEventURLStreamClosed
+     0xF007 kEventURLStreamDestroyed
+     0xF008 kEventSocketConnected
+     0xF009 kEventSocketReceived
+     0xF00A kEventSocketClosed
+     0xF00B kEventXMLParseRequest
+     0xF00C kEventGotoFrame
+     0xF00D kEventPlay
+     0xF00E kEventSharedObjectOnStatus
+     0xF00F kEventVideoObjectOnStatus
+     0xF010 kEventOnStageResize
+     0xF011 kExtendedEvent
+     0xF013 kFireGenericDelayedEvent
+     0x10000 kEventMouseDragOut
+	 0x20000 kEventKeyPressEvent
+	 0x100000 kEventMouseDrag
+     0x200000 kEventDelayedSelection
+     0x300000 kEventMouseWheel

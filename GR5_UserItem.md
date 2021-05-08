@@ -1,5 +1,5 @@
 # Database associations
-User items must have coresponding [template item](https://github.com/zeroKilo/GROBackendWV/wiki/GR5_TemplateItem), keys are `userItem.ItemID` and `tempItem.id`, as well as an SKU item, joined on `itemid` for both.
+User items must have coresponding [template item](https://github.com/zeroKilo/GROBackendWV/wiki/GR5_TemplateItem), keys are `userItem.ItemID` and `tempItem.id`, as well as an inventory slot, joined on `inventoryid` for both.
 
 # Fields
 

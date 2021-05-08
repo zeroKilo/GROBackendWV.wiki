@@ -46,7 +46,7 @@ Template items are not customizable.
     3 
     4 
     5 
-    6 
-    7 
+    6 expiring
+    7 expiring
     8 
-    9 stackable 2
+    9 expiring, stackable

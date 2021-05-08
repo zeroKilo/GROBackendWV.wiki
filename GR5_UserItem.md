@@ -7,7 +7,7 @@ User items must have coresponding [template item](https://github.com/zeroKilo/GR
 * **inventoryid**
 * **pid** (player/principal id)
 * **itemtype** (see list below)
-* **itemid** (FK, see [Database associations](https://github.com/zeroKilo/GROBackendWV/wiki/GRO-Database))
+* **itemid** (FK, see [Database associations](https://github.com/zeroKilo/GROBackendWV/wiki/GR5_UserItem#database-associations))
 * **oasisname** (oasis id of the name)
 * **igcprice**
 * **cashprice**

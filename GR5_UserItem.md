@@ -21,7 +21,7 @@ Item type is the foreign key for SKU and template items:
     3 armor insert
     4 component
     5 avatar
-    6 
+    6 boost
     7
     8 armor item
     9 apply item

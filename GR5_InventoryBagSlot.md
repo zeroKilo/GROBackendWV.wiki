@@ -4,10 +4,10 @@ Inventory bag slots are associated with user items, keys are `slot.inventoryid` 
 
 # Fields
 * **InventoryID** (FK, see [GR5_UserItem](https://github.com/zeroKilo/GROBackendWV/wiki/GR5_UserItem))
-* **SlotID** (see mapping)
+* **SlotID** (see below)
 * **Durability**
 
-# Slot id mapping
+# Slot ids
 
     1 Main weapon 
     2 Pistol

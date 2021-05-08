@@ -51,3 +51,5 @@ From `GR5_TemplateItem::ProcessDurabilityType`:
     7 (expiring)
     8 statistic
     9 (expiring, stackable)
+
+Types 6, 7 and 9 are assigned as non-permanent (`GR5_TemplateItem::bIsPermanent`).

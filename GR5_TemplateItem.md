@@ -38,3 +38,7 @@ Template items are not customizable.
     11 ability
     12 ability upgrade
     13 passive ability
+
+# Durability types
+
+    1 stackable

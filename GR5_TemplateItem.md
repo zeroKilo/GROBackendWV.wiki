@@ -32,7 +32,7 @@ Template items are not customizable.
     5 avatar
     6
     7 consumable
-    8
+    8 armor item
     9
     10 armor tier
     11 ability

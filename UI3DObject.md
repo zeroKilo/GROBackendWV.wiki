@@ -1,5 +1,5 @@
 # About
-These are internal object which control menu-displayed 3D objects. They have their own 'Category' identifier, depending on corresponding user item type.
+These are internal object which control menu-displayed 3D objects. They have their own 'Category' identifier, depending on corresponding user item type; the ids are needed to get objects from `AI_UIItemMap`.
 
 # Categories
 

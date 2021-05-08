@@ -42,3 +42,11 @@ Template items are not customizable.
 # Durability types
 
     1 stackable
+    2 
+    3 
+    4 
+    5 
+    6 
+    7 
+    8 
+    9 stackable 2

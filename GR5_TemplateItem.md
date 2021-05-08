@@ -3,6 +3,7 @@
 Template items are associated with [user items](https://github.com/zeroKilo/GROBackendWV/wiki/GR5_UserItem) and can reference specific items which contain bigfile asset keys, like `GR5_ArmorInsert`, `GR5_ArmorTier`and `GR5_PassiveAbility`; associations are:
 * `userItem.ItemID` and `tempItem.ItemID`
 * `tempItem.ItemID` and `specItem.Id`
+
 Template items are not customizable.
 
 # Fields

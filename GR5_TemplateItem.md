@@ -40,6 +40,7 @@ Template items are not customizable.
     13 passive ability
 
 # Durability types
+From `GR5_TemplateItem::ProcessDurabilityType`:
 
     1 quantity
     2 matches

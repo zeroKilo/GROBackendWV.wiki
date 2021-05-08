@@ -41,12 +41,12 @@ Template items are not customizable.
 
 # Durability types
 
-    1 stackable
-    2 
-    3 
-    4 
-    5 
-    6 expiring
-    7 expiring
-    8 
-    9 expiring, stackable
+    1 quantity
+    2 matches
+    3 victories
+    4 defeats
+    5 uses
+    6 playing time
+    7 (expiring)
+    8 statistic
+    9 (expiring, stackable)

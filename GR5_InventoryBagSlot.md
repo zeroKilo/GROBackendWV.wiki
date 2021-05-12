@@ -1,6 +1,9 @@
 # Database associations
 
-Inventory bag slots are associated with user items, keys are `slot.inventoryid` and `userItem.inventoryid`.
+Inventory bag slots are associated with inventory bags and user items, associations are:
+* `bag.bagtype` and `bagSlot.bagid`
+* `slot.inventoryid` and `userItem.inventoryid`
+
 
 # GR5 object
 * `InventoryID` (FK, see [GR5_UserItem](https://github.com/zeroKilo/GROBackendWV/wiki/GR5_UserItem))

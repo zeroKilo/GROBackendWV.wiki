@@ -1,16 +1,18 @@
 # Database associations
-User items must have coresponding [template item](https://github.com/zeroKilo/GROBackendWV/wiki/GR5_TemplateItem), keys are `userItem.ItemID` and `tempItem.id`, as well as an inventory slot, joined on `inventoryid` for both.
+User items must have coresponding [template item](https://github.com/zeroKilo/GROBackendWV/wiki/GR5_TemplateItem), associations are:
+* `userItem.itemid` and `tempItem.id`
+* `userItem.inventoryid` and `bagSlot.inventoryid` 
 
 # Fields
 
-* **id** (PK)
-* **inventoryid**
-* **pid** (player/principal id)
-* **itemtype** (see list below)
-* **itemid** (FK, see [Database associations](https://github.com/zeroKilo/GROBackendWV/wiki/GR5_UserItem#database-associations))
-* **oasisname** (oasis id of the name)
-* **igcprice**
-* **cashprice**
+* `id` (PK)
+* `inventoryid`
+* `pid` (player/principal id)
+* `itemtype` (see list below)
+* `itemid` (FK, see [Database associations](https://github.com/zeroKilo/GROBackendWV/wiki/GR5_UserItem#database-associations))
+* `oasisname` (oasis id of the name)
+* `igcprice`
+* `cashprice`
 
 # Item types
 

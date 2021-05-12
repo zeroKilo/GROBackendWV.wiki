@@ -6,22 +6,22 @@ Template items are associated with [user items](https://github.com/zeroKilo/GROB
 
 Template items are not customizable.
 
-# Fields
+# GR5 object
 
-* **m_ItemID**
-* **m_ItemType** (see below)
-* **m_ItemName**
-* **m_DurabilityType**
-* **m_IsInInventory**
-* **m_IsSellable**
-* **m_IsLootable**
-* **m_IsRewardable**
-* **m_IsUnlockable**
-* **m_MaxItemInSlot**
-* **m_GearScore**
-* **m_IGCValue**
-* **m_OasisName**
-* **m_OasisDesc**
+* `m_ItemID`
+* `m_ItemType` (see below)
+* `m_ItemName`
+* `m_DurabilityType`
+* `m_IsInInventory`
+* `m_IsSellable`
+* `m_IsLootable`
+* `m_IsRewardable`
+* `m_IsUnlockable`
+* `m_MaxItemInSlot`
+* `m_GearScore`
+* `m_IGCValue`
+* `m_OasisName`
+* `m_OasisDesc`
 
 # Item types
 

@@ -3,7 +3,7 @@ User items must have coresponding [template item](https://github.com/zeroKilo/GR
 * `userItem.itemid` and `tempItem.id`
 * `userItem.inventoryid` and `bagSlot.inventoryid` 
 
-# Fields
+# Database columns
 
 * `id` (PK)
 * `inventoryid`

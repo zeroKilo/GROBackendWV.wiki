@@ -75,7 +75,28 @@ Entities inherit from one another. As mentioned above, the most important are `A
 
 # Class IDs
 
-Entities have internal IDs reffered to as 'class'. They are used to create entity handles so entity class can be identified by handle as shown below (from `cObjectManager::BroadcastMessage`):
+Entities have internal IDs reffered to as 'class'. They are used to create entity handles:
+
+```cpp
+_DWORD *__cdecl AI_EntityPlayerAbstract::ds_GetDSHandle(_DWORD *handle, AI_EntityPlayerAbstract *entity)
+{
+  cEntityManager *entMan; // eax
+  int maxHandle; // esi
+
+  *handle = 0;
+  if ( cEntityManager::Instance )
+  {
+    entMan = cEntityManager::Get();
+    maxHandle = entMan->nextNewHandle;
+    entMan->nextNewHandle = maxHandle + 1;
+    handle = (maxHandle + ((entity->pVMT->AI_EntityPlayerAbstract::GetEntityClassId)() << 24));// get 31 for entityPlayer or 33 for abstract; 33 << 24 = 0x21000000
+    hEntity::GetHandle(handle, &handle);
+  }
+  return handle;
+}
+```
+
+Therefore, entity class can be identified by handle as shown below (from `cObjectManager::BroadcastMessage`):
 
 ```cpp
 entity = ((*ptr_DLLEngine.vmt)->ptr_yeti_sub_416F00__CreateEntityObject)(obj, "AI_Entity");

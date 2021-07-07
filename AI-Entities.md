@@ -128,3 +128,9 @@ The IDs are:
 * 11 - `AI_EntityHuman`
 * 31 - `AI_EntityPlayer`
 * 33 - `AI_EntityPlayerAbstract`
+
+# Other objects
+There are other objects that inherit from `AI_Entity`:
+
+* `AI_DynObject`
+* `AI_EntityDedicatedSpy`

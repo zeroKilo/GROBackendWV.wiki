@@ -176,7 +176,7 @@ bool __cdecl cEntityManager::ValidHandle(unsigned int handle)
 Serialization flags is a working name for 0x30 entity uint that holds flags indicating entity's network role, which is core for proper replication and duplicated objects handling. First 6 bits are used:
 * Bit 1
     * set: master entity (local player)
-    * unset: duplica entity
+    * unset: duplica/replica entity
 * Bit 2
     * set: server entity
     * unset: client entity

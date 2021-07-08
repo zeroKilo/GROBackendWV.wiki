@@ -2,20 +2,20 @@
 
 In AI.dll, entities are all the objects that can be created via network. The most important are `AI_EntityPlayer` - player object, and `AI_EntityPlayerAbstract` - player abstraction object.
 
-All the `AI_EntityPlayer` objects must have corresponding abstract player object.
+All the `AI_EntityPlayer` objects must have corresponding abstract player objects.
 
 `AI_EntityPlayerAbstract` is also used as a highest-level server instance, created on the server, then serialized, sent and updated to all the player clients (see `cObjectManager::InitEntityAndReplicate`). There each local copy of the server's abstract player entity controls local events like explosions, ability usage etc.
 
 # Inheritance
 
-Entities inherit from one another. As mentioned above, the most important are `AI_EntityPlayer` and `AI_EntityPlayerAbstract`. If entity receives replicated data, the fields are listed as a sublist. The inheritance paths are (every lower class extends the upper):
+Entities inherit from one another. As mentioned above, the most important are `AI_EntityPlayer` and `AI_EntityPlayerAbstract`. If an entity receives replicated data, the fields are listed as a sublist. The inheritance paths are (every lower class extends the upper):
 
 ## AI_EntityPlayer
 
 * `AI_BaseGAO` - base class with core game object (GAO) fields, not considered an entity
 * `AI_Entity` - base entity class, has its own handle and serialization flags
-* `AI_Concrete`- extension for some other entity objects, not really important
-* `AI_Dynamic` - adds health object and base player fields like team and soldier class IDs
+* `AI_EntityConcrete`- extension for some other entity objects, not really important
+* `AI_EntityDynamic` - adds health object and base player fields like team and soldier class IDs
 * `AI_EntityPawn` - adds physics handling and a part of player's inventory management
      * `m_ReplicatedPosition` (3D float vector)
      * `m_ReplicatedAngle` (2D float vector)
@@ -75,7 +75,21 @@ Entities inherit from one another. As mentioned above, the most important are `A
 
 # Class IDs
 
-Entities have internal IDs reffered to as 'class'. They are used to create entity handles:
+Entities have internal IDs referred to as 'class'. They are used to create entity handles. 
+The IDs are:
+
+* 1 - `AI_Entity`
+* 2 - `AI_EntityService`
+* 3 - `AI_EntityConcrete`
+* 4 - `AI_EntityDynamic`
+* 10 - `AI_EntityPawn`
+* 11 - `AI_EntityHuman`
+* 31 - `AI_EntityPlayer`
+* 33 - `AI_EntityPlayerAbstract`
+
+# Handles
+
+Entity handles allow referencing a particular entity. Here's how server entity handle is generated:
 
 ```cpp
 _DWORD *__cdecl AI_EntityPlayerAbstract::ds_GetDSHandle(_DWORD *handle, AI_EntityPlayerAbstract *entity)
@@ -96,7 +110,7 @@ _DWORD *__cdecl AI_EntityPlayerAbstract::ds_GetDSHandle(_DWORD *handle, AI_Entit
 }
 ```
 
-Therefore, entity class can be identified by handle as shown below (from `cObjectManager::BroadcastMessage`):
+Since [entity class IDs](https://github.com/zeroKilo/GROBackendWV/wiki/AI-Entities#class-ids) are used to generate a handle, it allows entity class identification as shown below (from `cObjectManager::BroadcastMessage`):
 
 ```cpp
 entity = ((*ptr_DLLEngine.vmt)->ptr_yeti_sub_416F00__CreateEntityObject)(obj, "AI_Entity");
@@ -118,16 +132,44 @@ entity = ((*ptr_DLLEngine.vmt)->ptr_yeti_sub_416F00__CreateEntityObject)(obj, "A
           AI_EntityPlayer::CallInitEntityAbstractOrPlayer(entity, st7_0, 0);// init deserialized entity
         }
 ```
-The IDs are:
 
-* 1 - `AI_Entity`
-* 2 - `AI_EntityService`
-* 3 - `AI_EntityConcrete`
-* 4 - `AI_EntityDynamic`
-* 10 - `AI_EntityPawn`
-* 11 - `AI_EntityHuman`
-* 31 - `AI_EntityPlayer`
-* 33 - `AI_EntityPlayerAbstract`
+Typical handle validation looks like this:
+```cpp
+bool __cdecl cEntityManager::ValidHandle(unsigned int handle)
+{
+  unsigned int handleRsh; // esi
+  bool isValid; // bl
+
+  if ( !cEntityManager::Instance || !AI_NetworkManager::Instance )
+    return 1;
+  if ( handle )
+  {
+    handleRsh = handle >> 24;
+    if ( AI_NetworkManager::IsServer() )
+    {
+      if ( (handle & 0xFFFFFF) < cEntityManager::Get()->nextNewHandle && handleRsh < 102 )
+        return 1;
+      isValid = 0;
+    }
+    else                                        // client
+    {
+      isValid = handleRsh < 102;
+      if ( handleRsh < 102 )
+        return isValid;
+    }
+    dword_102E8610 = rev_SendErrorMessage(
+                       dword_102E8610 != 1,
+                       "..\\SRC\\Entity\\cEntityManager.cpp",
+                       "cEntityManager::ValidHandle",
+                       212,
+                       "cEntityManager::ValidHandle invalid handle. Please crash");
+    if ( dword_102E8610 == 3 )
+      __debugbreak();
+    return isValid;
+  }
+  return 1;
+}
+```
 
 # Other objects
 There are other objects that inherit from `AI_Entity`:

@@ -184,8 +184,8 @@ Serialization flags is a working name for 0x30 entity uint that holds flags indi
     * set: unknown
     * unset: unknown
 * Bit 8
-    * set: unknown
-    * unset: unknown
+    * set: entity is initialized
+    * unset: entity is not initialized
 * Bit 16
     * set: not seen used
     * unset: not seen used

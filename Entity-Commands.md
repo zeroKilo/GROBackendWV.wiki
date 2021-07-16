@@ -1,4 +1,3 @@
-
 # Memory Layout
 
 
@@ -17,6 +16,38 @@ _DWORD targetID;
 Data optionalData;
 
 };
+
+# Networking
+
+## Format
+Entity commands are sent inside of [broadcast messages](https://github.com/zeroKilo/GROBackendWV/wiki/DO-RMC-Broadcast-Messages). They are first converted into a BitBuffer structure, which is then serialized into BM parameters and sent.
+
+BitBuffer-to-BM-params conversion looks like this:
+```cpp
+const char *__cdecl BitBuffer::WriteToBM(BitBuffer *this, int msgId, unsigned __int8 a3)
+{
+  // [COLLAPSED LOCAL DECLARATIONS. PRESS KEYPAD CTRL-"+" TO EXPAND]
+
+  AIDLL::BM_ResetNetPushQueue(msgId, a3);
+  begin = this->bufferBitSize;
+  shift = this->bufferBitSize >> 3;
+  if ( begin & 7 )
+    ++shift;
+  result = AIDLL::BM_PushNetParamI8(msgId, a3, 8 * shift - begin);// write buffer size
+  if ( this->bufferByteSize )
+    buff = this->buffer;
+  else
+    buff = 0;
+  for ( ; shift; --shift )                      // write buffer
+    result = AIDLL::BM_PushNetParamI8(msgId, a3, *buff++);
+  return result;
+}
+```
+## Broadcast messages
+Broadcast messages that store entity commands are:
+* 0x96 (standard entity commands)
+* 0xA7 (setting sequence casts)
+* 0x226 (some animation events for `AI_EntityPlayer`/`AI_EntityHuman`)
 
 # Command List
 

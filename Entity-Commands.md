@@ -155,3 +155,56 @@ Data optionalData;
 0x02 Master
 
 0x03 Count
+
+# Processing
+Only master or server entities can process commands. `targetId` defines who can process a command (from `AI_Entity::ProcessCmdFromBuffer`):
+```cpp
+targetId = cmd->targetID;
+    v6 = 0;
+    v41 = -1;
+    if ( !targetId )                            // targetId 0 - All
+    {
+      (this->pVMT->AI_EntityPlayer::ProcessCmd)(cmd);// target 0 processes cmds everytime
+      v11 = cmd->pVMT->Command::WriteToBitBuffer;
+      v39 = v35;
+      v11(cmd, &bitBuff3);
+      v9 = v35;
+      bTarget0 = 1;
+LABEL_18:
+      v6 = v9 - v39;
+      goto LABEL_19;
+    }
+    targetMinus1 = targetId - 1;
+    if ( !targetMinus1 )                        // targetId 1 - Server
+    {
+      if ( this->serializationFlags & 2 )       // server
+      {
+        (this->pVMT->AI_EntityPlayer::ProcessCmd)(cmd);// target 1 server processes server cmds
+      }
+      else                                      // client
+      {
+        v10 = cmd->pVMT->Command::WriteToBitBuffer;
+        v39 = v27;
+        v10(cmd, &bitBuff1);
+        v6 = v27 - v39;
+        v41 = AI_NetworkManager::Get()->serverId;
+        bClient = 1;
+      }
+      goto LABEL_19;
+    }
+    if ( targetMinus1 == 1 )                    // targetId 2 - Master
+    {
+      if ( this->serializationFlags & 1 )       // master
+      {
+        (this->pVMT->AI_EntityPlayer::ProcessCmd)(cmd);// target 2 master processes master cmds
+        goto LABEL_19;
+      }
+      v8 = cmd->pVMT->Command::WriteToBitBuffer;// replica
+      v39 = v31;
+      v8(cmd, &bitBuff2);
+      v9 = v31;
+      v41 = this->playerStationID;
+      bReplica = 1;
+      goto LABEL_18;
+    }
+```

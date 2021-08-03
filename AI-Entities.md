@@ -190,8 +190,8 @@ Serialization flags is a working name for 0x30 entity uint that holds flags indi
     * set: not seen used
     * unset: not seen used
 * Bit 32
-    * set: unknown
-    * unset: unknown
+    * set: call Brain event handler
+    * unset: set Brain flag
 
 # Other objects
 There are other objects that inherit from `AI_Entity`:

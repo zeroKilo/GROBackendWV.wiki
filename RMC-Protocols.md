@@ -2,6 +2,7 @@
 
 * 0xA = [Authentication Methods](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Authentication-Methods)
 * 0xB = [Secure Connection Methods](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Secure-Connection-Methods)
+* 0x15 = MatchMaking Service (processor to be re-found)
 * 0x1F = News Service (ubi_osdk binary)
 * 0x24 = [Telemetry Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Telemetry-Methods)
 * 0x65 = [AMM Game Client Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---AMM-GameClient-Methods)

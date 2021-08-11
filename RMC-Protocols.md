@@ -87,20 +87,22 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 
 # GRP
 
+* 0x3 = NAT Traversal Service
 * 0xA = Authentication Service
 * 0xB - Secure Connection Service
+* 0xE = Backend Services Service
 * 0x10 = **Simple Authentication Service** (GRP-only)
-* 0x14 = Friends Service (ubi_osdk binary)
-* 0x15 = Match Making Service (ubi_osdk binary)
-* 0x17 = Messaging  Service (ubi_osdk binary)
-* 0x19 = Account Management Service (ubi_osdk binary)
-* 0x1B = Message Delivery Service (ubi_osdk binary)
-* 0x1D = Ubi Account Management Service (ubi_osdk binary)
+* 0x14 = Friends Service
+* 0x15 = Match Making Service
+* 0x17 = Messaging  Service
+* 0x19 = Account Management Service 
+* 0x1B = Message Delivery Service
+* 0x1D = Ubi Account Management Service
 * 0x24 = [Telemetry Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Telemetry-Methods)
-* 0x2D - IP2Location Service (ubi_osdk binary)
-* 0x30 - Skill Rating Service (ubi_osdk binary)
-* 0x32 = Match Making Extended Service (ubi_osdk binary)
-* 0x33 = Title Storage Service (ubi_osdk binary)
+* 0x2D - IP2Location Service
+* 0x30 - Skill Rating Service
+* 0x32 = Match Making Extended Service
+* 0x33 = Title Storage Service
 * 0x65 = AMM Game Client Service
 * 0x66 = AMM Dedicated Server Service
 * 0x67 = Player Profile Service

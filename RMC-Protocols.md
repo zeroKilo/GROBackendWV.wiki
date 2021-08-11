@@ -89,7 +89,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 
 * 0x3 = NAT Traversal Service
 * 0xA = Authentication Service
-* 0xB - Secure Connection Service
+* 0xB = Secure Connection Service
 * 0xE = Backend Services Service
 * 0x10 = **Simple Authentication Service** (GRP-only)
 * 0x14 = Friends Service
@@ -99,8 +99,8 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x1B = Message Delivery Service
 * 0x1D = Ubi Account Management Service
 * 0x24 = [Telemetry Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Telemetry-Methods)
-* 0x2D - IP2Location Service
-* 0x30 - Skill Rating Service
+* 0x2D = IP2Location Service
+* 0x30 = Skill Rating Service
 * 0x32 = Match Making Extended Service
 * 0x33 = Title Storage Service
 * 0x65 = AMM Game Client Service

@@ -1,4 +1,10 @@
-# RMC Protocols
+RMC protocol IDs from different _Ghost Recon_ binaries:
+
+* `Ghost Recon Online (GRO)`
+* `Ghost Recon Phantoms (GRP)`
+* `Ghost Recon Future Soldier (GRFS)`
+
+# GRO
 
 * 0x1 = Remote Log Device Server Service (ubi_osdk binary)
 * 0x3 = NAT Traversal Service (ubi_osdk binary)
@@ -13,7 +19,147 @@
 * 0x17 = Messaging  Service (ubi_osdk binary)
 * 0x18 = Persistent Store Service (ubi_osdk binary)
 * 0x19 = Account Management Service (ubi_osdk binary)
-* 0x1A = Events Tracking Service (GRFS binary)
+* 0x1A = `not used`
+* 0x1B = Message Delivery Server Service (ubi_osdk binary)
+* 0x1C = Client Settings Service (ubi_osdk binary)
+* 0x1D = Ubi Account Management Service (ubi_osdk binary)
+* 0x1E = Geo Localization Service (ubi_osdk binary)
+* 0x1F = News Service (ubi_osdk binary)
+* 0x21 = Ubi News Service (GRFS binary)
+* 0x23 = Privileges Service (ubi_osdk binary)
+* 0x24 = [Telemetry Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Telemetry-Methods)
+* 0x27 = Localization Service (ubi_osdk binary)
+* 0x2A = Game Session Service (ubi_osdk binary)
+* 0x2C = Sub Account Management Service (ubi_osdk binary)
+* 0x2D = IP2Location Service (ubi_osdk binary)
+* 0x2E = IP2Location Admin Service (ubi_osdk binary)
+* 0x2F = Ubi Frineds Service (ubi_osdk binary)
+* 0x30 = Skill Rating Service (ubi_osdk binary)
+* 0x31 = Uplay Win Service (ubi_osdk binary)
+* 0x32 = Match Making Extended Service (ubi_osdk binary)
+* 0x33 = Title Storage Service (ubi_osdk binary)
+* 0x35 = User Storage Service (ubi_osdk binary)
+* 0x37 = Player Stats Service (ubi_osdk binary)
+* 0x54 = Siege Admin Service (ubi_osdk binary)
+* 0x56 = Search Friends Service (GRFS binary)
+* 0x57 = Friend Messages Extension Service (GRFS binary)
+* 0x65 = [AMM Game Client Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---AMM-GameClient-Methods)
+* 0x66 = [AMM Dedicated Server Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-AMM-Dedicated-Server-Service-Methods)
+* 0x67 = [Player Profile Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Player-Profile-Service-Methods)
+* 0x68 = [Armor Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Armor-Service-Methods)
+* 0x69 = [Inventory Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Inventory-Service-Methods)
+* 0x6A = [Loot Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Loot-Service-Methods)
+* 0x6B = [Weapon Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Weapon-Service-Methods)
+* 0x6C = [Friends Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Friends-Service-Methods)
+* 0x6E = [Chat Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Chat-Service-Methods)
+* 0x6F = [Mission Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Mission-Service-Methods)
+* 0x71 = [Registration Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Registration-Service-Methods)
+* 0x72 = [Statistics Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Statistics-Service-Methods)
+* 0x73 = [Achievements Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Achievements-Service-Methods)
+* 0x74 = [Progression Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Progression-Service-Methods)
+* 0x75 = [AMM DBG Telemetry Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-AMM-DBG-Telemetry-Service)
+* 0x76 = [Reward Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Reward-Service-Methods)
+* 0x77 = [Store Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Store-Service-Methods)
+* 0x79 = [Advertisement Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Advertisement-Service-Methods)
+* 0x7A = [Skills Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Skills-Service-Methods)
+* 0x7B = [Loadout Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Loadout-Service-Methods)
+* 0x7C = [Tracking Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Tracking-Service-Methods)
+* 0x7D = [Unlock Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Unlock-Service-Methods)
+* 0x7E = [Avatar Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Avatar-Service-Methods)
+* 0x7F = [Weapon Proficiency Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Weapon-Proficiency-Service-Methods)
+* 0x80 = [Ops Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Ops-Protocol-Service-Methods)
+* 0x81 = [Profiler Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Profiler-Service-Methods)
+* 0x82 = [Server Info Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Server-Info-Service-Methods)
+* 0x83 = [Leaderboard Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Leaderboard-Service-Methods)
+* 0x85 = [PvE Archetype Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-PvE-Archetype-Service-Methods)
+* 0x86 = [Inbox Message Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inbox-Message-Service-Methods)
+* 0x87 = [Profanity Filter Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Profanity-Filter-Service-Methods)
+* 0x89 = [Ability Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Ability-Service-Methods)
+* 0x8B = [Survey Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Survey-Service-Methods)
+* 0x1388 = Leaderboard Protocol Service
+* 0x1389 = [RPNE Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-RPNE-Protocol-Service-Methods)
+* 0x138A = [Overlord News Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-News-Protocol-Service-Methods)
+* 0x138B = [Overlord Core Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Core-Protocol-Service-Methods)
+* 0x138C = [Extra Content Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Extra-Content-Protocol-Service-Methods)
+* 0x138D = Overlord Friends Protocol Service
+* 0x138E = [Overlord Awards Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Awards-Protocol-Service-Methods)
+* 0x138F = [Overlord Challenge Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Challenge-Protocol-Service-Methods)
+* 0x1390 = Overlord Dare Protocol Service
+
+# GRP
+
+* 0xA = Authentication Service
+* 0xB - Secure Connection Service
+* 0x10 = **Simple Authentication Service** (GRP-only)
+* 0x14 = Friends Service (ubi_osdk binary)
+* 0x15 = Match Making Service (ubi_osdk binary)
+* 0x17 = Messaging  Service (ubi_osdk binary)
+* 0x19 = Account Management Service (ubi_osdk binary)
+* 0x1B = Message Delivery Service (ubi_osdk binary)
+* 0x1D = Ubi Account Management Service (ubi_osdk binary)
+* 0x24 = [Telemetry Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Telemetry-Methods)
+* 0x2D - IP2Location Service (ubi_osdk binary)
+* 0x30 - Skill Rating Service (ubi_osdk binary)
+* 0x32 = Match Making Extended Service (ubi_osdk binary)
+* 0x33 = Title Storage Service (ubi_osdk binary)
+* 0x65 = AMM Game Client Service
+* 0x66 = AMM Dedicated Server Service
+* 0x67 = Player Profile Service
+* 0x68 = Armor Service
+* 0x69 = Inventory Service
+* 0x6A = Loot Service
+* 0x6B = Weapon Service
+* 0x6C = Friends Service
+* 0x6E = Chat Service
+* 0x6F = Mission Service
+* 0x70 = Party Service
+* 0x71 = Registration Service
+* 0x72 = Statistics Service
+* 0x73 = Achievements Service
+* 0x74 = Progression Service
+* 0x75 = DBG Telemetry Service
+* 0x76 = Reward Service
+* 0x77 = Store Service
+* 0x79 = Advertisements Service
+* 0x7A = Skills Service
+* 0x7B = Loadout Service
+* 0x7C = Tracking Service
+* 0x7D = Unlock Service
+* 0x7E = Avatar Service
+* 0x7F = Weapon Proficiency Service
+* 0x80 = Ops Protocol Service
+* 0x81 = Profiler Service
+* 0x82 = Server Info Service
+* 0x83 = Leaderboard Service
+* 0x85 = PVE Archetype Service
+* 0x86 = Inbox Message Service
+* 0x87 = Profanity Filter Service
+* 0x88 = Inspect Player Service
+* 0x89 = Ability Service
+* 0x8B = Survey Service
+* 0x8C = **Clan Service** (GRP-only)
+* 0x8D = **Custom Match Service** (GRP-only)
+* 0x8E = **Referrals Service** (GRP-only)
+* 0x8F = **Boat Man Service** (GRP-only)
+* 0x90 = **Camo Service** (GRP-only)
+* 0x138A = [Overlord News Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-News-Protocol-Service-Methods)
+
+# GRFS
+
+* 0x1 = Remote Log Device Server Service (ubi_osdk binary)
+* 0x3 = NAT Traversal Service (ubi_osdk binary)
+* 0xA = [Authentication Methods (Kerberos Ticket Granting Protocol)](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Authentication-Methods)
+* 0xB = [Secure Connection Methods](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Secure-Connection-Methods)
+* 0xE = Backend Services Service (ubi_osdk binary)
+* 0x11 = Siege Service (ubi_osdk binary)
+* 0x12 = Health Service (ubi_osdk binary)
+* 0x13 = Monitoring Service (ubi_osdk binary)
+* 0x14 = Friends Service (ubi_osdk binary)
+* 0x15 = Match Making Service (ubi_osdk binary)
+* 0x17 = Messaging  Service (ubi_osdk binary)
+* 0x18 = Persistent Store Service (ubi_osdk binary)
+* 0x19 = Account Management Service (ubi_osdk binary)
+* 0x1A = `not used`
 * 0x1B = Message Delivery Server Service (ubi_osdk binary)
 * 0x1C = Client Settings Service (ubi_osdk binary)
 * 0x1D = Ubi Account Management Service (ubi_osdk binary)

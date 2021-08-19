@@ -5,21 +5,18 @@ This packet is sent to the secure server after [RegisterEx](https://github.com/z
 * [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/CreateSession#example-packet-exchange)
 
 ## Request Packet Structure
-`
 
         public string unk1;
         public string unk2;
         public string unk3;
-        public uint unk4;`
+        public uint unk4;
 
 ## Response Packet Structure
-`
 
         public uint unk1;
-        public List<string> unk2 = new List<string>();`
+        public List<string> unk2 = new List<string>();
 
 ## Example Packet Exchange
-`
 
 	13/11/2019 13:50:29 : [UDP Main] received : 3F 31 32 ED 78 56 34 12 05 00 00 0D FF D8 88 71 9F 4C 08 27 A8 45 E5 0B 8E 65 70 27 96 D4 2C 5F 8E 72 3E 9F 2F 81 02 AE 38 41 9A 76 7C 8F 40 D7 B5 87 
 	13/11/2019 13:50:29 : [UDP Main] received : UDPPacket {
@@ -75,4 +72,4 @@ This packet is sent to the secure server after [RegisterEx](https://github.com/z
 	}
 
 	13/11/2019 13:50:29 : [RMC] Response Data Content : 
-	[RMCPacketResponseTelemetry_Method1]`
+	[RMCPacketResponseTelemetry_Method1]

@@ -1,8 +1,6 @@
 # Notification Processor Locations
 
-in RDV.dll
-
-`
+Located in RDV.dll:
 
 	100013F7 Empty
 	10002EDC Empty

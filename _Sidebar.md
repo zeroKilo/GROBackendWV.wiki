@@ -5,3 +5,4 @@
 * [DO RMC Calls](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-RMC-Calls)
 * [DO RMC BM](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-RMC-Broadcast-Messages)
 * [RMC Packets](https://github.com/zeroKilo/GRPBackendWV/wiki/RMC)
+* [Research Game Content](https://github.com/zeroKilo/GROBackendWV/wiki/Research-Game-Content)

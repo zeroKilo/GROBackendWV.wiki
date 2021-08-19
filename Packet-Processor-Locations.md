@@ -5,7 +5,7 @@
 
 	000A = O 10147F40 AuthenticationServiceClient
 	000B = O 10142730 SecureConnectionClient
-	0010 =            MatchMaking???
+	0010 =            MatchMakingClient
     0011 = O 101E4A20 SiegeClient
     0012 = O 1012D2F0 HealthClient
 	0013 = O 1013F560 MonitoringClient

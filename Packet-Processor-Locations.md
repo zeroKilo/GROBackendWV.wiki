@@ -2,7 +2,6 @@
 
 ## RMC Response Processors
 
-`
 
 	000A = O 10147F40 AuthenticationServiceClient
 	000B = O 10142730 SecureConnectionClient
@@ -80,7 +79,6 @@
 
 ## RMC Request Processors
 
-`
 
 	0003 = O 10208FA0 NATTraversalRelayProtocolClient
 	000E = O 10154EA0 GlobalNotificationEvent
@@ -89,4 +87,4 @@
 
 ## DO Processor
 
-`-> Quazal::ObjDupProtocol::ParseSpecificMessage`
+`O -> Quazal::ObjDupProtocol::ParseSpecificMessage`

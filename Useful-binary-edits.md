@@ -1,4 +1,4 @@
-# Yeti_Release.exe useful binary edits
+# Yeti_Release.exe
 
 ## Load Language files unencrypted
 * [download and replace with decrypted language files](https://drive.google.com/open?id=1txamRnBINJ46KQZ4kXEHAqHW25XmGxGX)
@@ -13,7 +13,7 @@
 * at 0x6AFD5E
 * replace `74` with `75`
 
-# ODSK.dll useful binary edits
+# ODSK.dll
 
 ## Remove ALSR to have same offsets in IDA and Debugger
 * Option 1 : [Use ALSR Remover Tool](https://github.com/zeroKilo/ALSRemover)
@@ -23,6 +23,6 @@
 * replace `05 60 F1 69 10 60 90 47 10 C7 05 70 F1 69 10 01 00 00 00`
 * with `05 60 F1 69 10 60 90 47 10 C7 05 70 F1 69 10 FF FF FF FF`
 
-# AICLASS_PCClient_R.dll useful binary edits
+# AICLASS_PCClient_R.dll
 
 * [Debug Screens](https://github.com/zeroKilo/GROBackendWV/wiki/Debug-Screens)

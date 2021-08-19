@@ -1,3 +1,8 @@
+# Other Ghost Recon games using Quazal
+
+- Ghost Recon Phantoms
+- Ghost Recon Future Soldier
+
 # List of games using Quazal
 (according to their website on webarchive.org)
 - MX vs. ATV Reflex (PS3/X360/PC - THQ/Rainbow Studios - 2009/2010)

@@ -1,6 +1,11 @@
 # Research about Networking
 
+The game uses `Quazal`'s SDK (`ubi_osdk.dll` file) as the core of its networking.
+
+The main Quazal's legacy products included are NetZ, Rendez Vous and Duplicated Objects solution.
+
 * [General Overview](https://github.com/zeroKilo/GROBackendWV/wiki/Overview)
+* [Other games using Quazal](https://github.com/zeroKilo/GROBackendWV/wiki/List-of-games-using-Quazal)
 
 ## General Information
 

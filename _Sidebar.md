@@ -6,11 +6,11 @@
 # Protocols
 * [Quazal PRUDP](https://github.com/zeroKilo/GRPBackendWV/wiki/PRUDP-Quazal-NetZ)
 
-## Backend Protocols:
+### Backend Protocols:
 * [RMC Packets](https://github.com/zeroKilo/GRPBackendWV/wiki/RMC)
 * [Notifications](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications)
 
-## DS Protocols:
+### DS Protocols:
 * [DO Packets](https://github.com/zeroKilo/GRPBackendWV/wiki/DO)
 * [DO RMC Calls](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-RMC-Calls)
 * [DO RMC BM](https://github.com/zeroKilo/GRPBackendWV/wiki/DO-RMC-Broadcast-Messages)

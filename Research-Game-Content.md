@@ -20,17 +20,20 @@ The game stores its static content files compressed in `bigfile.big`. **Big** th
 ## Configuration
 
 * [Command Line configuration](https://github.com/zeroKilo/GROBackendWV/wiki/Startup-Commands)
-* [Yeti.ini](https://github.com/zeroKilo/GROBackendWV/wiki/Yeti.ini)
 * [In-game debugging](https://github.com/zeroKilo/GROBackendWV/wiki/Debug-Screens)
+* [Yeti.ini](https://github.com/zeroKilo/GROBackendWV/wiki/Yeti.ini)
 
 ## AI.dll Enums
 
+* [AI Entity objects](https://github.com/zeroKilo/GROBackendWV/wiki/AI-Entities)
 * [Character visuals](https://github.com/zeroKilo/GROBackendWV/wiki/Character-Visual-Structure)
 * [Debug Log Filters](https://github.com/zeroKilo/GROBackendWV/wiki/DBG-Log-Filter-List)
 * [Entity Human](https://github.com/zeroKilo/GROBackendWV/wiki/EntityHuman's-Indexes)
 * [Gestures](https://github.com/zeroKilo/GROBackendWV/wiki/Gesture-IDs)
-* [Weapons](https://github.com/zeroKilo/GROBackendWV/wiki/Weapons)
+* [Operator Variables](https://github.com/zeroKilo/GROBackendWV/wiki/Operator-Variables)
+* [Passive abilities](https://github.com/zeroKilo/GROBackendWV/wiki/Passive-Abilities)
 * [Property Modifiers](https://github.com/zeroKilo/GROBackendWV/wiki/Property-Modifiers)
+* [Weapons](https://github.com/zeroKilo/GROBackendWV/wiki/Weapons)
 
 ## Compare Reversing
 * [GRP Enums](https://github.com/zeroKilo/GROBackendWV/wiki/GRP-Enums)

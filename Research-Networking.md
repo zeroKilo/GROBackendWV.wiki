@@ -1,6 +1,6 @@
 # Research about Networking
 
-The game uses `Quazal`'s SDK (`ubi_osdk.dll` file) as the core of its networking.
+The game uses _Quazal_'s SDK (`ubi_osdk.dll` file) as the core of its networking.
 
 The main Quazal's legacy products included are NetZ, Rendez Vous and Duplicated Objects solution.
 

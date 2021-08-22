@@ -8,6 +8,7 @@
 
 `Host: onlineconfigservice.ubi.com`
 
+`Port: 10264`
 
 ## Example Reply
 

@@ -28,22 +28,40 @@
 
 `Date: Fri, 01 Nov 2019 14:04:13 GMT`
 
-`[{"Name":"SandboxUrl","Values":["prudp:\/address=127.0.0.1;port=21030"]},`
 
-`{"Name":"SandboxUrlWS","Values":["127.0.0.1:21030"]},`
-
-`{"Name":"uplay_DownloadServiceUrl","Values":`
-
-`["127.0.0.1\/UplayServices\/UplayFacade\/DownloadServicesRESTXML.svc\/REST\/XML\/?url="]},`
-
-`{"Name":"uplay_DynContentBaseUrl","Values":["127.0.0.1\/u\/Uplay\/"]},`
-
-`{"Name":"uplay_DynContentSecureBaseUrl","Values":["127.0.0.1\/"]},`
-
-`{"Name":"uplay_LinkappBaseUrl","Values":["127.0.0.1\/u\/Uplay\/Packages\/linkapp\/1.1\/"]},`
-
-`{"Name":"uplay_PackageBaseUrl","Values":["127.0.0.1\/u\/Uplay\/Packages\/1.0.1\/"]},`
-
-`{"Name":"uplay_WebServiceBaseUrl","Values":`
-
-`["127.0.0.1\/UplayServices\/UplayFacade\/ProfileServicesFacadeRESTXML.svc\/REST\/"]}]`
+```javascript
+[
+    {
+       "Name":"SandboxUrl",
+       "Values": ["prudp:\/address=127.0.0.1; port=21030"]
+    },
+    {
+       "Name":"SandboxUrlWS",
+       "Values":["127.0.0.1:21030"]
+    },
+    {
+       "Name":"uplay_DownloadServiceUrl",
+       "Values": ["127.0.0.1\/UplayServices\/UplayFacade\/DownloadServicesRESTXML.svc\/REST\/XML\/?url="]
+    },
+    {
+       "Name":"uplay_DynContentBaseUrl",
+       "Values":["127.0.0.1\/u\/Uplay\/"]
+    },
+    {
+       "Name":"uplay_DynContentSecureBaseUrl",
+       "Values":["127.0.0.1\/"]
+    },
+    { 
+       "Name":"uplay_LinkappBaseUrl",
+       "Values":["127.0.0.1\/u\/Uplay\/Packages\/linkapp\/1.1\/"]
+    },
+    { 
+       "Name":"uplay_PackageBaseUrl",
+       "Values":["127.0.0.1\/u\/Uplay\/Packages\/1.0.1\/"]
+    },
+    {
+       "Name":"uplay_WebServiceBaseUrl",
+       "Values": ["127.0.0.1\/UplayServices\/UplayFacade\/ProfileServicesFacadeRESTXML.svc\/REST\/"]
+    }
+]
+```

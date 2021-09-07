@@ -72,14 +72,29 @@ VPort is a single byte that is split in upper nibble and lower nibble, the lower
 
 This byte contains again 2 information. The upper 5 bits contain the flags and the lower 3 bits contain the packet type.
 
-Possible Types:
+Research on other version of Quazal SDK proved that PRUDP packet types changed over years. Here are compared available types for 25 To Life (January 2006) and GRO (August 2012) Quazal versions.
+
+#### 25TL PRUDP QPacket Types (2006)
 * [SYN](https://github.com/zeroKilo/GROBackendWV/wiki/SYN-Packet) = 0
 * [CONNECT](https://github.com/zeroKilo/GROBackendWV/wiki/CONNECT-Packet) = 1
 * [DATA](https://github.com/zeroKilo/GROBackendWV/wiki/DATA-Packet) = 2
 * [DISCONNECT](https://github.com/zeroKilo/GROBackendWV/wiki/DISCONNECT-Packet) = 3
 * [PING](https://github.com/zeroKilo/GROBackendWV/wiki/PING-Packet) = 4
+* USER = 5
+* ACK = 6
+* RESET = 7
 
-Possible Flags:
+#### GRO PRUDP QPacket Types (2012)
+* [SYN](https://github.com/zeroKilo/GROBackendWV/wiki/SYN-Packet) = 0
+* [CONNECT](https://github.com/zeroKilo/GROBackendWV/wiki/CONNECT-Packet) = 1
+* [DATA](https://github.com/zeroKilo/GROBackendWV/wiki/DATA-Packet) = 2
+* [DISCONNECT](https://github.com/zeroKilo/GROBackendWV/wiki/DISCONNECT-Packet) = 3
+* [PING](https://github.com/zeroKilo/GROBackendWV/wiki/PING-Packet) = 4
+* USER = 5
+* ROUTE = 6
+* RAW = 7
+
+#### Other PRUDP flags
 * FLAG_ACK = 1
 * FLAG_RELIABLE = 2
 * FLAG_NEED_ACK = 4

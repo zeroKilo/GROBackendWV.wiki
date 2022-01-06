@@ -9,6 +9,7 @@ The main _Quazal_'s legacy products included are NetZ, Rendez Vous and Duplicate
 
 ## General Information
 
+* [Namespace Items](https://github.com/zeroKilo/GROBackendWV/wiki/Quazal-Namespace-Items) - Namespace Parser tool (former Dare Parser)
 * [Startup Commands](https://github.com/zeroKilo/GROBackendWV/wiki/Startup-Commands)
 * [Kerberos](https://github.com/zeroKilo/GROBackendWV/wiki/Kerberos)
 * [Event Model IDs](https://github.com/zeroKilo/GROBackendWV/wiki/Model-IDs)

@@ -1,5 +1,5 @@
 # Overview 
-Namespace items supply full namespace information on the compiled elements for all the types of elements listed below.
+Namespace items supply all the RTTI available for all the types of elements listed below.
 
 The type information can be parsed from a tree-like structure from any Quazal game's binary using Namespace Parser tool (formerly Dare Parser).
 

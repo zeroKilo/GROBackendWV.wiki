@@ -161,7 +161,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x24 = Telemetry/Tracking Service
 * 0x27 = Localization Service
 * 0x2A = Game Session Service
-* 0x2F = Ubi Frineds Service
+* 0x2F = Ubi Friends Service
 * 0x33 = Title Storage Service
 * 0x56 = **Search Friends Service** (GRFS-only)
 * 0x57 = **Friend Messages Extension Service** (GRFS-only)

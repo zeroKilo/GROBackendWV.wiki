@@ -7,7 +7,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 # GRO
 
 * 0x1 = Remote Log Device Server Service (ubi_osdk binary)
-* 0x3 = NAT Traversal Service and NAT Traversal Relay Service (ubi_osdk binary)
+* 0x3 = NAT Traversal Service/NAT Traversal Relay Service (ubi_osdk binary)
 * 0xA = [Authentication Methods (Kerberos Ticket Granting Protocol)](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Authentication-Methods)
 * 0xB = [Secure Connection Methods](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Secure-Connection-Methods)
 * 0xE = Backend Services Service (ubi_osdk binary)
@@ -87,7 +87,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 
 # GRP
 
-* 0x3 = NAT Traversal Service
+* 0x3 = NAT Traversal Service/NAT Traversal Relay Service
 * 0xA = Authentication Service
 * 0xB = Secure Connection Service
 * 0xE = Backend Services Service
@@ -147,7 +147,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 
 # GRFS
 
-* 0x3 = NAT Traversal Service
+* 0x3 = NAT Traversal Service/NAT Traversal Relay Service
 * 0xA = Authentication Service
 * 0xB = Secure Connection Service
 * 0xE = Backend Services Service

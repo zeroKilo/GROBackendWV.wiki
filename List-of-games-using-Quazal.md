@@ -4,7 +4,11 @@
 - Ghost Recon Future Soldier
 
 # List of games using Quazal
-(according to their website on webarchive.org)
+Below are the titles known to use Quazal SDK (according to Quazal's website on webarchive.org and additional research).
+
+Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games released later or platforms might not be included here.
+- Assassin's Creed Brotherhood (PC - Ubisoft - 2011)
+- Assassin's Creed II (PC - Ubisoft - 2010)
 - MX vs. ATV Reflex (PS3/X360/PC - THQ/Rainbow Studios - 2009/2010)
 - James Cameron's Avatar - The Game (PS3/X360/PC - Ubisoft - 2009)
 - Operation Flashpoint: Dragon Rising (X360, PS3, Win32 - Codemasters - 2009)

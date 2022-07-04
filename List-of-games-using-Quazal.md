@@ -11,7 +11,7 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 
 - [Assassin's Creed Unity](https://en.wikipedia.org/wiki/Assassin%27s_Creed_Unity) (PC - Ubisoft - 2014)
 - [Assassin's Creed Rogue](https://en.wikipedia.org/wiki/Assassin%27s_Creed_Rogue) (PC - Ubisoft - 2014)
-- [Assassin's Creed IV: Freedom Cry](https://en.wikipedia.org/wiki/Assassin%27s_Creed_IV:_Black_Flag) (PC - Ubisoft - 2014)
+- [Assassin's Creed IV: Freedom Cry](https://en.wikipedia.org/wiki/Assassin%27s_Creed_Freedom_Cry) (PC - Ubisoft - 2014)
 - [Assassin's Creed IV: Black Flag](https://en.wikipedia.org/wiki/Assassin%27s_Creed_IV:_Black_Flag) (PC - Ubisoft - 2013)
 - [Assassin's Creed III: Liberation](https://en.wikipedia.org/wiki/Assassin%27s_Creed_III:_Liberation) (PC - Ubisoft - 2012)
 - [Assassin's Creed III](https://en.wikipedia.org/wiki/Assassin%27s_Creed_III) (PC - Ubisoft - 2012)

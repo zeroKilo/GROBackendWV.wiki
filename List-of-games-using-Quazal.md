@@ -52,7 +52,7 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 - Making History (PC - Muzzylane - 2002)
 
 # Game engines using Quazal
-The version presumably using Quazal's protocols are [Scimitar and Ubisoft Anvil)](https://en.wikipedia.org/wiki/Ubisoft_Anvil) but it hasnt been confirmed so far.
+The version presumably using Quazal's protocols are [Scimitar and Ubisoft Anvil](https://en.wikipedia.org/wiki/Ubisoft_Anvil) but it hasnt been confirmed so far.
 - Yeti (Ubisoft - 2006)
 - Anvil (Ubisoft - 2009)
 - Anvil Next (Ubisoft - 2012)

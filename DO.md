@@ -1,5 +1,7 @@
 # DO - Duplicated Object
 
+DO protocol generally stays the same (minor changes in message IDs between old and new games possible) across all Quazal-built games.
+
 * [Classes](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Classes)
 * [Packet Format](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Packet-Format)
 

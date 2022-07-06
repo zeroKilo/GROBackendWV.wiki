@@ -4,6 +4,8 @@ these calls are done over DO packets with the method [RMC Call](https://github.c
 
 ## Registered Methods
 
+Some basic methods like `RootDO`'s `AddDuplicaLocation` are defined by osdk library and shared across games, other like `AskForSettingPlayerParameters` are engine- or game-specific.
+
 * ID 01 = AddDuplicaLocation
 * ID 02 = DeleteDuplica
 * ID 03 = RemoveFromCachedDuplicationSet

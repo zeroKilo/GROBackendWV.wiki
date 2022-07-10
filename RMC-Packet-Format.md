@@ -1,7 +1,6 @@
 # RMC Packet Format
 these packets are contained in the [DATA](https://github.com/zeroKilo/GROBackendWV/wiki/DATA-Packet) [QPackets](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format) and have a common header but different payloads.
 
-`
 
 	RMCPacket header{
 		ushort proto;
@@ -11,7 +10,7 @@ these packets are contained in the [DATA](https://github.com/zeroKilo/GROBackend
 		uint callID;
 		uint methodID;
 		byte[] payload;
-	}`
+	}
 
 ## Decoding / Encoding
 Example: `48 00 00 00 8A 08 00 00 00 02 00 00 00 ...`

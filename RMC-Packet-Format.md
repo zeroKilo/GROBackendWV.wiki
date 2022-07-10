@@ -40,7 +40,6 @@ depending on this byte, the structure is either that of SUCCESS(=1) or FAILURE(=
 
 
 ## Example Packet Exchange
-`
 
 	10.11.2019 15:16:14 : [UDP Redirector] received : 3F 31 32 52 78 56 34 12 02 00 00 0D FF D8 28 73 9F 4C B8 E7 A2 73 B1 6A DA 3E E1 A1 90 46 3D 87 CC 36 F5 02 B5 27 96 10 8D D2 97 EA 24 57 9D 4C 7C 88 3A 0A 76 4C B9 66 09 09 38 E9 26 C9 86 73 E9 90 95 D9 B8 B1 54 56 B9 2C F7 1B 2A 85 07 6C 5D A4 50 42 E6 69 6D 
 	10.11.2019 15:16:14 : [UDP Redirector] received : UDPPacket {
@@ -111,4 +110,4 @@ depending on this byte, the structure is either that of SUCCESS(=1) or FAILURE(=
 		[Unknown3          : 0x0000]
 		[Unknown4          : 0x0000]
 		[Unknown5          : 0x0001]
-		[Unknown6          : 0x0000]`
+		[Unknown6          : 0x0000]

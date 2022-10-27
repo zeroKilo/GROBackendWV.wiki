@@ -26,6 +26,7 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 - The Conduit (Wii - High Voltage Software/Sega - 2009)
 - Overlord 2 (PS3/X360/PC - Triumph Studios/Codemasters - 2009)
 - Ghostbusters (PS3/X360 - Terminal Reality/Threewave/Atari - 2009)
+- Bionic Commando 2009 (PC - Capcom - 2009)
 - Baja: Edge of Control (PS3 and X360 - THQ - 2008)
 - TNA Impact! (PS3 and X360 - Midway - 2008)
 - Pure (PS3, X360 and PC - Disney - 2008)

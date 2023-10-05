@@ -15,7 +15,7 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 - [Assassin's Creed IV: Black Flag](https://en.wikipedia.org/wiki/Assassin%27s_Creed_IV:_Black_Flag) (PC - Ubisoft - 2013)
 - [Assassin's Creed III: Liberation](https://en.wikipedia.org/wiki/Assassin%27s_Creed_III:_Liberation) (PC - Ubisoft - 2012)
 - [Assassin's Creed III](https://en.wikipedia.org/wiki/Assassin%27s_Creed_III) (PC - Ubisoft - 2012)
-- Assassin's Creed: Revelations (PC, PS3, X360 - Ubisoft - 2011)
+- [Assassin's Creed: Revelations](https://en.m.wikipedia.org/wiki/Assassin%27s_Creed:_Revelations) (PC, PS3, X360 - Ubisoft - 2011)
 - [Assassin's Creed: Brotherhood](https://en.wikipedia.org/wiki/Assassin%27s_Creed:_Brotherhood) (PC - Ubisoft - 2011)
 - [Assassin's Creed II](https://en.wikipedia.org/wiki/Assassin%27s_Creed_II) (PC - Ubisoft - 2010)
 - MX vs. ATV Reflex (PS3/X360/PC - THQ/Rainbow Studios - 2009/2010)

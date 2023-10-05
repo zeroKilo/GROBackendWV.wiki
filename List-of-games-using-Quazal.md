@@ -15,6 +15,7 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 - [Assassin's Creed IV: Black Flag](https://en.wikipedia.org/wiki/Assassin%27s_Creed_IV:_Black_Flag) (PC - Ubisoft - 2013)
 - [Assassin's Creed III: Liberation](https://en.wikipedia.org/wiki/Assassin%27s_Creed_III:_Liberation) (PC - Ubisoft - 2012)
 - [Assassin's Creed III](https://en.wikipedia.org/wiki/Assassin%27s_Creed_III) (PC - Ubisoft - 2012)
+- Assassin's Creed: Revelations (PC, PS3, X360 - Ubisoft - 2011)
 - [Assassin's Creed: Brotherhood](https://en.wikipedia.org/wiki/Assassin%27s_Creed:_Brotherhood) (PC - Ubisoft - 2011)
 - [Assassin's Creed II](https://en.wikipedia.org/wiki/Assassin%27s_Creed_II) (PC - Ubisoft - 2010)
 - MX vs. ATV Reflex (PS3/X360/PC - THQ/Rainbow Studios - 2009/2010)
@@ -53,8 +54,9 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 - Making History (PC - Muzzylane - 2002)
 
 # Game engines using Quazal
-The engines presumably using Quazal's protocols are [Scimitar and Ubisoft Anvil](https://en.wikipedia.org/wiki/Ubisoft_Anvil) but it hasnt been confirmed so far.
+The engine presumably using Quazal's protocols is [Ubisoft Anvil](https://en.wikipedia.org/wiki/Ubisoft_Anvil) but it hasnt been confirmed so far.
 - Yeti (Ubisoft - 2006)
+- Scimitar (Ubisoft - 2007)
 - Anvil (Ubisoft - 2009)
 - Anvil Next (Ubisoft - 2012)
 - Anvil Next 2.0 (Ubisoft - 2014)

@@ -44,6 +44,7 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 | Splinter Cell: Chaos Theory | PC/PS2/Xbox | Ubisoft | 2005 | no |
 | Splinter Cell: Double Agent | PC | Ubisoft | 2006 | no |
 | TAB Arcade System | Arcades | TAB Austria | 2006 | no |
+| Test Drive Unlimited | PS2/PSP | Atari | 2006 | no |
 | The Beatles: Rock Band | PS3/X360/Wii | Harmonix/MTV Games/EA | 2009 | no |
 | The Conduit | Wii | High Voltage Software/Sega | 2009 | no |
 | TNA Impact! | PS3/X360 | Midway | 2008 | no |

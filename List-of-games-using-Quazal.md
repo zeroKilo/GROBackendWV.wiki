@@ -49,6 +49,7 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 | The Conduit | Wii | High Voltage Software/Sega | 2009 | no |
 | The Crew | PC/PS4/X360 | Ubisoft | 2014 | no |
 | TNA Impact! | PS3/X360 | Midway | 2008 | no |
+| Tomb Raider 2013 | PC/PS3/X360 | Square Enix| 2013 | no |
 | Turtles In Time - Re-Shelled | PS3/X360 | Ubisoft | 2009 | no |
 | World Championship Cards | PS2/PSP | Crave | 2008 | no |
 | World Championship Paintball | PS2 | THQ | 2008 | no |

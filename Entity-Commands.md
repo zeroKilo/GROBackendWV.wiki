@@ -1,22 +1,16 @@
 # Memory Layout
 
 
+```c
 struct Command
-
 {
-
-_DWORD pVMT;
-
-_DWORD dword4;
-
-_DWORD cmdID;
-
-_DWORD targetID;
-
-Data optionalData;
-
+  _DWORD pVMT;
+  _DWORD dword4;
+  _DWORD cmdID;
+  _DWORD targetID;
+  Data optionalData;
 };
-
+```
 # Networking
 
 ## Format

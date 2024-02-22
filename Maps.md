@@ -8,7 +8,7 @@ Example bigfile path for Rig:
  The maps with complete files:
 | Map | Bigfile key (hex) |
 |--|--|
-| Moscow City (Chertanovo) | DE139C36 |
 | Metro | 0D80B43C |
+| Moscow City (Chertanovo) | DE139C36 |
 | Oil Rig | 4D13CD5C |
 | Rooftop | FD700758 |

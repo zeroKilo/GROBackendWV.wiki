@@ -2,15 +2,15 @@ A custom RMC service for inbox message management.
 
 | Method ID | Method Name |
 |-----------|-------------|
-| 1 | [CallGetInboxMessageOasisIdDict](#1-CallGetInboxMessageOasisIdDict) |
-| 2 | [CallGetRecentInboxMessages](#2-CallGetRecentInboxMessages) |
-| 3 | [CallGetInboxMessagesBeforeMessageId](#3-CallGetInboxMessagesBeforeMessageId) |
-| 4 | [CallGetInboxMessagesAfterMessageId](#4-CallGetInboxMessagesAfterMessageId) |
-| 5 | [CallSendInboxMessage](#5-CallSendInboxMessage) |
-| 6 | [CallDeleteInboxMessages](#6-CallDeleteInboxMessages) |
-| 7 | [CallSetReadFlags](#7-CallSetReadFlags) |
+| 1 | [GetInboxMessageOasisIdDict](#1-GetInboxMessageOasisIdDict) |
+| 2 | [GetRecentInboxMessages](#2-GetRecentInboxMessages) |
+| 3 | [GetInboxMessagesBeforeMessageId](#3-GetInboxMessagesBeforeMessageId) |
+| 4 | [GetInboxMessagesAfterMessageId](#4-GetInboxMessagesAfterMessageId) |
+| 5 | [SendInboxMessage](#5-SendInboxMessage) |
+| 6 | [DeleteInboxMessages](#6-DeleteInboxMessages) |
+| 7 | [SetReadFlags](#7-SetReadFlags) |
 
-# (1) CallGetInboxMessageOasisIdDict
+# (1) GetInboxMessageOasisIdDict
 
 ## Request
 
@@ -22,7 +22,7 @@ Empty request.
 |------|------|
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InboxMessageOasisId](#GR5_InboxMessageOasisId)> | oasisIds |
 
-# (2) CallGetRecentInboxMessages
+# (2) GetRecentInboxMessages
 
 ## Request
 
@@ -36,7 +36,7 @@ Empty request.
 |------|------|
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InboxMessage](#GR5_InboxMessage)> | messages |
 
-# (3) CallGetInboxMessagesBeforeMessageId
+# (3) GetInboxMessagesBeforeMessageId
 
 ## Request
 
@@ -51,7 +51,7 @@ Empty request.
 |------|------|
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InboxMessage](#GR5_InboxMessage)> | messages |
 
-# (4) CallGetInboxMessagesAfterMessageId
+# (4) GetInboxMessagesAfterMessageId
 
 ## Request
 
@@ -65,7 +65,7 @@ Empty request.
 |------|------|
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InboxMessage](#GR5_InboxMessage)> | messages |
 
-# (5) CallSendInboxMessage
+# (5) SendInboxMessage
 
 ## Request
 
@@ -79,7 +79,7 @@ Empty request.
 
 Empty response.
 
-# (6) CallDeleteInboxMessages
+# (6) DeleteInboxMessages
 
 ## Request
 
@@ -91,7 +91,7 @@ Empty response.
 
 Empty response.
 
-# (7) CallSetReadFlags
+# (7) SetReadFlags
 
 ## Request
 

@@ -1,5 +1,3 @@
-# Chat Service Methods
-
 * 0x1 = ListChatRooms
 * 0x2 = CallJoinChatRoom
 * 0x3 = CallJoinPlayerInChatRoom
@@ -16,3 +14,6 @@
 * 0xE = [GetIgnoreList](https://github.com/zeroKilo/GROBackendWV/wiki/GetIgnoreList)
 * 0xF = CallNotifySender
 * 0x10 = CallGetMutedChannel
+
+Custom RMC service for chat management.
+

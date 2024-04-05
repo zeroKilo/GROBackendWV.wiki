@@ -9,7 +9,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x1 = Remote Log Device Server Service (ubi_osdk binary)
 * 0x3 = [NAT Traversal Service/NAT Traversal Relay Service](https://github.com/zeroKilo/GROBackendWV/wiki/NAT-Traversal-Relay-Service) (ubi_osdk binary)
 * 0xA = [Authentication Methods (Kerberos Ticket Granting Protocol)](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Authentication-Methods)
-* 0xB = [Secure Connection Methods](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Secure-Connection-Methods)
+* 0xB = [Secure Connection Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Secure-Connection-Methods)
 * 0xE = Backend Services Service (ubi_osdk binary)
 * 0x11 = Siege Service (ubi_osdk binary)
 * 0x12 = Health Service (ubi_osdk binary)

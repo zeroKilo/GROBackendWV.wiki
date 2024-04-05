@@ -1,13 +1,3 @@
-# Inbox Message Service Methods
-* 0x1 = CallGetInboxMessageOasisIdDict (cached)
-* 0x2 = CallGetRecentInboxMessages
-* 0x3 = CallGetInboxMessagesBeforeMessageId
-* 0x4 = CallCallGetInboxMessagesAfterMessageId
-* 0x5 = CallSendInboxMessage
-* 0x6 = CallDeleteInboxMessages
-* 0x7 = CallSetReadFlags
-
-
 A custom RMC service for inbox message management.
 
 | Method ID | Method Name |
@@ -95,7 +85,7 @@ Empty response.
 
 | Type | Name |
 |------|------|
-| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<Uint32> | messageIdList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | messageIdList |
 
 ## Response
 
@@ -107,7 +97,7 @@ Empty response.
 
 | Type | Name |
 |------|------|
-| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<Uint32> | messageIdList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | messageIdList |
 | Uint32 | flag |
 
 ## Response

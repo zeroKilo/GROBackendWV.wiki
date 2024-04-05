@@ -243,3 +243,6 @@ Custom RMC service for chat management.
 | Type | Name |
 |------|------|
 |  |  |
+
+# Types
+

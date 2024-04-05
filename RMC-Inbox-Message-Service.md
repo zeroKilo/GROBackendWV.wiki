@@ -115,12 +115,16 @@ Empty response.
 
 ## GR5_InboxMessage
 
+`text` contains either a username or a comma-separated list of item IDs depending on the message type.
+`senderID` is friend requester's PID for the friend request.
+`isNew` should be set to 0 to indicate the message is new.
+
 | Type | Name |
 |------|------|
-| Uint32 | unk1 |
-| Uint32 | unk2 |
-| Uint32 | unk3 |
-| Uint32 | unk4 |
-| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | content |
+| Uint32 | id|
+| Uint32 | unk |
+| Uint32 | senderID |
+| Uint32 | messageType |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | text|
 | [DateTime](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#datetime) | date |
-| Uint32 | unk5 |
+| Uint32 | isNew |

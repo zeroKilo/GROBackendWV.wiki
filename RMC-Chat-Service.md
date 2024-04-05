@@ -1,19 +1,245 @@
-* 0x1 = ListChatRooms
-* 0x2 = CallJoinChatRoom
-* 0x3 = CallJoinPlayerInChatRoom
-* 0x4 = CallUpdateParticipantList
-* 0x5 = CallJoinPublicChannel
-* 0x6 = unused
-* 0x7 = unused
-* 0x8 = CallSendWhisperMessage
-* 0x9 = SetCurrentCharacter
-* 0xA = SetStatus
-* 0xB = CallGetPlayerStatuses
-* 0xC = CallIgnorePlayer
-* 0xD = CallUnignorePlayer
-* 0xE = [GetIgnoreList](https://github.com/zeroKilo/GROBackendWV/wiki/GetIgnoreList)
-* 0xF = CallNotifySender
-* 0x10 = CallGetMutedChannel
-
 Custom RMC service for chat management.
 
+| Method ID | Method Name |
+|-----------|-------------|
+| 1 | [GetChatRoomList](#1-GetChatRoomList) |
+| 2 | [JoinChatRoom](#2-JoinChatRoom) |
+| 3 | [JoinPlayerInChatRoom](#3-JoinPlayerInChatRoom) |
+| 4 | [UpdateParticipantList](#4-UpdateParticipantList) |
+| 5 | [JoinPublicChannel](#5-JoinPublicChannel) |
+| 6 | [GetPrincipalID](#6-GetPrincipalID) |
+| 7 | [SendMessageToRoom](#7-SendMessageToRoom) |
+| 8 | [SendWhisperMessage](#8-SendWhisperMessage) |
+| 9 | [SetCurrentCharacter](#9-SetCurrentCharacter) |
+| 10 | [SetStatus](#10-SetStatus) |
+| 11 | [GetPlayerStatuses](#11-GetPlayerStatuses) |
+| 12 | [IgnorePlayer](#12-IgnorePlayer) |
+| 13 | [UnignorePlayer](#13-UnignorePlayer) |
+| 14 | [GetIgnoreList](#14-GetIgnoreList) |
+| 15 | [NotifySender](#15-NotifySender) |
+| 16 | [GetMutedChannel](#16-GetMutedChannel) |
+
+# (1) GetChatRoomList
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (2) JoinChatRoom
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (3) JoinPlayerInChatRoom
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (4) UpdateParticipantList
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (5) JoinPublicChannel
+
+## Request
+
+| Type | Name |
+|------|------|
+| Uint32 |  |
+| Int32 |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (6) GetPrincipalID
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (7) SendMessageToRoom
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (8) SendWhisperMessage
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (9) SetCurrentCharacter
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (10) SetStatus
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (11) GetPlayerStatuses
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (12) IgnorePlayer
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (13) UnignorePlayer
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (14) GetIgnoreList
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (15) NotifySender
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (16) GetMutedChannel
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |

@@ -116,7 +116,9 @@ Empty response.
 ## GR5_InboxMessage
 
 `text` contains either a username or a comma-separated list of item IDs depending on the message type.
+
 `senderID` is friend requester's PID for the friend request.
+
 `isNew` should be set to 0 to indicate the message is new.
 
 | Type | Name |

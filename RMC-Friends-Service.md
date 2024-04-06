@@ -96,3 +96,12 @@ Empty request.
 | Uint32 | AvatarBackgroundColor |
 | Uint8 | CurrentCharacterID |
 | Uint8 | CurrentCharacterLevel |
+
+`PersonaStatus` values:
+
+| Value| Status |
+|------|------|
+| 0 | Offline (gray) |
+| 2 | In-Game (red) |
+| 4 | AFK (yellow) |
+| other | Online (green) |

@@ -5,7 +5,7 @@ Custom RMC service for chat management.
 | 1 | [GetChatRoomList](#1-GetChatRoomList) |
 | 2 | [JoinChatRoom](#2-JoinChatRoom) |
 | 3 | [JoinPlayerInChatRoom](#3-JoinPlayerInChatRoom) |
-| 4 | [UpdateParticipantList](#4-UpdateParticipantList) |
+| 4 | [GetParticipantList](#4-GetParticipantList) |
 | 5 | [JoinPublicChannel](#5-JoinPublicChannel) |
 | 6 | [GetPrincipalID](#6-GetPrincipalID) |
 | 7 | [SendMessageToRoom](#7-SendMessageToRoom) |
@@ -61,19 +61,19 @@ Custom RMC service for chat management.
 |------|------|
 |  |  |
 
-# (4) UpdateParticipantList
+# (4) GetParticipantList
 
 ## Request
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _roomID |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ParticipantInfo](#GR5_ParticipantInfo)> | _lstParticipants |
 
 # (5) JoinPublicChannel
 
@@ -91,32 +91,28 @@ Custom RMC service for chat management.
 | [GR5_ChatRoom](#GR5_ChatRoom) | _chatRoom |
 
 # (6) GetPrincipalID
-
+Unused.
 ## Request
 
 | Type | Name |
 |------|------|
-|  |  |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | _principalName |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | unk |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _principalID |
 
 # (7) SendMessageToRoom
-
+This request seems to be handled by OSDK's Messaging Service.
 ## Request
-
-| Type | Name |
-|------|------|
-|  |  |
+N/A
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+N/A
 
 # (8) SendWhisperMessage
 
@@ -124,13 +120,13 @@ Custom RMC service for chat management.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | _personaName |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _personaID |
 
 # (9) SetCurrentCharacter
 
@@ -162,13 +158,13 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _playerIDs |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)\<Uint32,Uint32\> | _outPlayerStatuses |
 
 # (12) IgnorePlayer
 
@@ -256,3 +252,7 @@ Extends [Gathering](https://github.com/kinnay/NintendoClients/wiki/Match-Making-
 | Uint32 | channel |
 | [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | reason |
 | Uint32 | expiry |
+
+## GR5_ParticipantInfo
+
+Same as [GR5_BasicPersona](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Friends-Service#gr5_basicpersona).

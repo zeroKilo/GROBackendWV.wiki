@@ -46,9 +46,7 @@ Custom RMC service for friend management.
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (4) RemoveFriend
 
@@ -56,13 +54,11 @@ Custom RMC service for friend management.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _PlayerIDVector |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (5) GetFriendsList
 
@@ -70,8 +66,7 @@ Custom RMC service for friend management.
 
 | Type | Name |
 |------|------|
-| |  |
-| |  |
+| <[GR5_FriendData](#GR5_FriendData)> |  |
 
 ## Response
 
@@ -81,3 +76,18 @@ Custom RMC service for friend management.
 
 # Types
 
+## GR5_FriendData
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## GR5_BasicPersona
+
+| Type | Name |
+|------|------|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |

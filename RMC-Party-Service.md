@@ -1,19 +1,262 @@
-* 0x1 = OnSignInCheckPartyStatus
-* 0x2 = CallInviteByID
-* 0x3 = CallInviteByName
-* 0x4 = CallGetInvitesList
-* 0x5 = CallGetInviteeList
-* 0x6 = CallAcceptPartyInvite
-* 0x7 = CallDeclinePartyInvite
-* 0x8 = CallCancelPartyInvite
-* 0x9 = PromoteToLeader
-* 0xA = CallGetPartyMemberList
-* 0xB = CallRemoveFromParty
-* 0xC = CallLeaveParty
-* 0xD = CallDisbandParty
-* 0xE = CallGetPartyInvite
-* 0xF = CallGetPartyDetails
-* 0x10 = CallGetPartyMember
-* 0x11 = CallGetPartyMemberListForPlayers
-
 Custom RMC service for premade matchmaking lobby management.
+
+| Method ID | Method Name |
+|-----------|-------------|
+| 1 | [OnSignInCheckPartyStatus](#1-OnSignInCheckPartyStatus) |
+| 2 | [InviteByID](#2-InviteByID) |
+| 3 | [InviteByName](#3-InviteByName) |
+| 4 | [GetInvitesList](#4-GetInvitesList) |
+| 5 | [GetInviteeList](#5-GetInviteeList) |
+| 6 | [AcceptPartyInvite](#6-AcceptPartyInvite) |
+| 7 | [DeclinePartyInvite](#7-DeclinePartyInvite) |
+| 8 | [CancelPartyInvite](#8-CancelPartyInvite) |
+| 9 | [PromoteToLeader](#9-PromoteToLeader) |
+| 10 | [GetPartyMemberList](#10-GetPartyMemberList) |
+| 11 | [RemoveFromParty](#11-RemoveFromParty) |
+| 12 | [LeaveParty](#12-LeaveParty) |
+| 13 | [DisbandParty](#13-DisbandParty) |
+| 14 | [GetPartyInvite](#14-GetPartyInvite) |
+| 15 | [GetPartyDetails](#15-GetPartyDetails) |
+| 16 | [GetPartyMember](#16-GetPartyMember) |
+| 17 | [GetPartyMemberListForPlayers](#17-GetPartyMemberListForPlayers) |
+
+# (1) OnSignInCheckPartyStatus
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (2) InviteByID
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (3) InviteByName
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (4) GetInvitesList
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (5) GetInviteeList
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (6) AcceptPartyInvite
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (7) DeclinePartyInvite
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (8) CancelPartyInvite
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (9) PromoteToLeader
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (10) GetPartyMemberList
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (11) RemoveFromParty
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (12) LeaveParty
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (13) DisbandParty
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (14) GetPartyInvite
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (15) GetPartyDetails
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (16) GetPartyMember
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (17) GetPartyMemberListForPlayers
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# Types
+

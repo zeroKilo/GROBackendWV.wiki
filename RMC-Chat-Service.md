@@ -25,13 +25,13 @@ Custom RMC service for chat management.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint8 | roomType |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+[List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ChatRoom](#GR5_ChatRoom)>
 
 # (2) JoinChatRoom
 
@@ -39,13 +39,11 @@ Custom RMC service for chat management.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | roomId |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (3) JoinPlayerInChatRoom
 
@@ -53,13 +51,14 @@ Custom RMC service for chat management.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _playerID |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [GR5_ChatRoom](#GR5_ChatRoom) | _chatRoom |
+| Uint8 | _result |
 
 # (4) GetParticipantList
 

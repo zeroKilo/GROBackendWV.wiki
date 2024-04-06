@@ -216,27 +216,25 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _playerID |
+| Uint8 | _notification |
+| Uint32 | _param |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (16) GetMutedChannel
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ChatChannelMute](#GR5_ChatChannelMute)> | _outMutedChannels |
 
 # Types
 
@@ -250,3 +248,11 @@ Extends [Gathering](https://github.com/kinnay/NintendoClients/wiki/Match-Making-
 | Uint8 | ChatRoomType |
 | Uint8  | ChatRoomLanguage |
 | Uint8   | ChatRoomNumber |
+
+## GR5_ChatChannelMute
+
+| Type | Name |
+|------|------|
+| Uint32 | channel |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | reason |
+| Uint32 | expiry |

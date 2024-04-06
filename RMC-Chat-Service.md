@@ -81,14 +81,14 @@ Custom RMC service for chat management.
 
 | Type | Name |
 |------|------|
-| Uint32 |  |
-| Int32 |  |
+| Uint32 | _languageId |
+| Int32 | _roomNumber |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+|  | _chatRoom |
 
 # (6) GetPrincipalID
 
@@ -244,3 +244,13 @@ Empty request.
 
 # Types
 
+## GR5_ChatRoom
+
+Extends [Gathering](https://github.com/kinnay/NintendoClients/wiki/Match-Making-Types#gathering-structure).
+
+| Type | Name |
+|------|------|
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | ChatRoomName |
+| Uint8 | ChatRoomType |
+| Uint8  | ChatRoomLanguage |
+| Uint8   | ChatRoomNumber |

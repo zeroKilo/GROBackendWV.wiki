@@ -31,7 +31,7 @@ Custom RMC service for chat management.
 
 | Type | Name |
 |------|------|
-[List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ChatRoom](#GR5_ChatRoom)>
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ChatRoom](#GR5_ChatRoom)> | _lstChatRooms |
 
 # (2) JoinChatRoom
 

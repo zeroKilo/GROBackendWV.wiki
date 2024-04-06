@@ -138,13 +138,11 @@ Custom RMC service for chat management.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint8 | _characterID |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (10) SetStatus
 

@@ -194,27 +194,25 @@ Custom RMC service for chat management.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | _playerName |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [GR5_BasicPersona](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Friends-Service#gr5_basicpersona) | _playerID |
 
 # (14) GetIgnoreList
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_BasicPersona](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Friends-Service#gr5_basicpersona)> | _ignoreList |
 
 # (15) NotifySender
 

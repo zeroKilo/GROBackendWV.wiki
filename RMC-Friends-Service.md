@@ -64,15 +64,13 @@ Empty response.
 
 ## Request
 
-| Type | Name |
-|------|------|
-| <[GR5_FriendData](#GR5_FriendData)> |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| <[GR5_FriendData](#GR5_FriendData)> | friends |
 
 # Types
 

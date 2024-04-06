@@ -40,13 +40,17 @@ Custom RMC service for premade matchmaking lobby management.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _PlayerIDs |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | _InviteMessage |
+| Uint32 | _MatchRequestId |
+| Uint32 | _SessionId |
+| Uint32 | _TeamId |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_Invitee](#GR5_Invitee)> | _InviteeList |
 
 # (3) InviteByName
 
@@ -260,3 +264,5 @@ Custom RMC service for premade matchmaking lobby management.
 
 # Types
 
+## GR5_Invitee
+Same as [GR5_BasicPersona](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Friends-Service#gr5_basicpersona).

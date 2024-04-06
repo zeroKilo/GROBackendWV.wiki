@@ -6,7 +6,7 @@ Custom RMC service for friend management.
 | 2 | [AddFriendByName](#2-AddFriendByName) |
 | 3 | [MoveFriendToGroup](#3-MoveFriendToGroup) |
 | 4 | [RemoveFriend](#4-RemoveFriend) |
-| 5 | [GetFriendsList](#5-GetFriendsList) |
+| 5 | [GetFriendList](#5-GetFriendList) |
 
 # (1) AddFriendByID
 
@@ -14,13 +14,14 @@ Custom RMC service for friend management.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _PlayerIDVector|
+| Uint8 | _GroupID |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_FriendData](#GR5_FriendData)> | _NewFriendsVector |
 
 # (2) AddFriendByName
 
@@ -28,13 +29,14 @@ Custom RMC service for friend management.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string)> | _PlayerNameVector |
+| Uint8 | _GroupID |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_FriendData](#GR5_FriendData)> | _NewFriendsVector |
 
 # (3) MoveFriendToGroup
 
@@ -61,7 +63,7 @@ Empty response.
 
 Empty response.
 
-# (5) GetFriendsList
+# (5) GetFriendList
 
 ## Request
 
@@ -71,7 +73,7 @@ Empty request.
 
 | Type | Name |
 |------|------|
-| <[GR5_FriendData](#GR5_FriendData)> | friends |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_FriendData](#GR5_FriendData)> | _FriendsVector |
 
 # Types
 

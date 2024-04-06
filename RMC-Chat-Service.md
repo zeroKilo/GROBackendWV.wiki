@@ -150,13 +150,11 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint8 | _playerStatus |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (11) GetPlayerStatuses
 

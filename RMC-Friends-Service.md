@@ -80,14 +80,18 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [GR5_BasicPersona](#GR5_BasicPersona) | m_Person |
+| Uint8 | m_Group |
 
 ## GR5_BasicPersona
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Uint32 | PersonaID |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | PersonaName |
+| Uint8 | PersonaStatus |
+| Uint32 | AvatarPortraitID |
+| Uint32 | AvatarDecoratorID |
+| Uint32 | AvatarBackgroundColor |
+| Uint8 | CurrentCharacterID |
+| Uint8 | CurrentCharacterLevel |

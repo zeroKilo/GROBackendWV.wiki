@@ -88,7 +88,7 @@ Custom RMC service for chat management.
 
 | Type | Name |
 |------|------|
-|  | _chatRoom |
+| [GR5_ChatRoom](#GR5_ChatRoom) | _chatRoom |
 
 # (6) GetPrincipalID
 

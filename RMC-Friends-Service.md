@@ -42,7 +42,8 @@ Custom RMC service for friend management.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _PlayerIDVector |
+| Uint8 | _GroupID |
 
 ## Response
 

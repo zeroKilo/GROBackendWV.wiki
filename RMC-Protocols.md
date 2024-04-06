@@ -49,6 +49,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x6C = [Friends Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Friends-Service)
 * 0x6E = [Chat Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Chat-Service)
 * 0x6F = [Mission Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Mission-Service-Methods)
+* 0x70 = [Party Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Party-Service)
 * 0x71 = [Registration Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Registration-Service-Methods)
 * 0x72 = [Statistics Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Statistics-Service-Methods)
 * 0x73 = [Achievements Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Achievements-Service-Methods)

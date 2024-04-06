@@ -1,5 +1,3 @@
-# Party Service Methods
-
 * 0x1 = OnSignInCheckPartyStatus
 * 0x2 = CallInviteByID
 * 0x3 = CallInviteByName
@@ -17,3 +15,5 @@
 * 0xF = CallGetPartyDetails
 * 0x10 = CallGetPartyMember
 * 0x11 = CallGetPartyMemberListForPlayers
+
+Custom RMC service for premade matchmaking lobby management.

@@ -202,13 +202,18 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _WeaponSlotID |
+| Uint32 | _WeaponBagType |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_SingleCartItem](#GR5_SingleCartItem)> | _ComponentSKUList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _ComponentInventorySlotIdList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _InventoryVector |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\>> | _outUserComponentLists |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _UsedCouponsVector |
 
 # (14) BuyAndRepairItem
 
@@ -216,13 +221,16 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [GR5_SingleCartItem](#GR5_SingleCartItem) | _RepairSKUData |
+| Uint32 | _TargetBagType |
+| Uint32 | _TargetBagSlot |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _InventoryVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _UsedCouponsVector |
 
 # (15) BuyAbilityWithUpgrades
 

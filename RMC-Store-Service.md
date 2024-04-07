@@ -323,13 +323,18 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TicketId |
+| [GR5_SingleCartItem](#GR5_SingleCartItem) | _WeaponSKUData |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_SingleCartItem](#GR5_SingleCartItem)> | _ComponentSKUDataList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _ComponentInventorySlotIdList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _CouponIdVector |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TransactionId |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _UsedCouponsVector |
 
 # (21) CompleteBuyWeaponAndAttachComponents
 

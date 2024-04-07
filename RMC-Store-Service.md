@@ -480,13 +480,14 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TransactionId |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _InventoryVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PersonaAbilityUpgrade](#GR5_PersonaAbilityUpgrade)> | _outPersonaAbilityUpgrades |
 
 # (30) InitiateBuyArmourAndAttachInserts
 
@@ -494,13 +495,19 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TicketId |
+| [GR5_SingleCartItem](#GR5_SingleCartItem) | _ArmourSKUData |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_IdSlotPair](#GR5_IdSlotPair)> | _InsertSKUIdSlotList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_IdSlotPair](#GR5_IdSlotPair)> | _InsertInventoryIdSlotList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_IdSlotPair](#GR5_IdSlotPair)> | _RemoveInventoryList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _CouponIdVector |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TransactionId |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _UsedCouponsVector |
 
 # (31) CompleteBuyArmourAndAttachInserts
 
@@ -508,13 +515,14 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TransactionId |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _InventoryVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PersonaArmorTier](#GR5_PersonaArmorTier)> | _outPersonaArmourTiers |
 
 # (32) InitiateBuyAndAttachInserts
 
@@ -685,3 +693,18 @@ Empty response.
 | Uint32 | InventoryID |
 | Uint32 | SlotID |
 | Uint32 | Durability |
+
+## GR5_PersonaArmorTier
+
+| Type | Name |
+|------|------|
+| Uint32 | ArmorTierID |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ArmorInsertSlot](#GR5_ArmorInsertSlot)> | Inserts|
+
+## GR5_ArmorInsertSlot
+
+| Type | Name |
+|------|------|
+| Uint32 | InsertID |
+| Uint32 | Durability |
+| Uint8 | SlotID |

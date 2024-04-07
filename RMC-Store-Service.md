@@ -445,13 +445,14 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TransactionId |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _InventoryVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PersonaAbilityUpgrade](#GR5_PersonaAbilityUpgrade)> | _outPersonaAbilityUpgrades |
 
 # (28) InitiateBuyAndAttachUpgrades
 

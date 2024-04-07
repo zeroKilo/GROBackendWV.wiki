@@ -26,7 +26,9 @@ Custom RMC service for premade matchmaking lobby management.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [AnyDataHolder](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#anydataholder)<[Gathering](https://github.com/kinnay/NintendoClients/wiki/Match-Making-Types#gathering-structure)> | _Party |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PartyMember](#GR5_PartyMember)> | _PartyMemberList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_Invitee](#GR5_Invitee)> | _InviteeList |
 
 ## Response
 
@@ -266,3 +268,5 @@ Custom RMC service for premade matchmaking lobby management.
 
 ## GR5_Invitee
 Same as [GR5_BasicPersona](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Friends-Service#gr5_basicpersona).
+
+## GR5_PartyMember

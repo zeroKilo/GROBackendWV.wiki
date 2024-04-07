@@ -37,7 +37,7 @@ Custom RMC service for shop transactions.
 | 33 | [CompleteBuyAndAttachInserts](#33-CompleteBuyAndAttachInserts) |
 
 
-# (1) 
+# (1) GetSKUs
 
 ## Request
 
@@ -51,7 +51,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (2) 
+# (2) GetSKUsByID
 
 ## Request
 
@@ -65,7 +65,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (3) 
+# (3) BuyItem
 
 ## Request
 
@@ -79,7 +79,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (4) 
+# (4) AddItemToShoppingCart
 
 ## Request
 
@@ -93,7 +93,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (5) 
+# (5) RemoveItemFromShoppingCart
 
 ## Request
 
@@ -107,7 +107,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (6) 
+# (6) GetShoppingCart
 
 ## Request
 
@@ -121,7 +121,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (7) 
+# (7) CheckOut
 
 ## Request
 
@@ -135,7 +135,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (8) 
+# (8) EnterCoupons
 
 ## Request
 
@@ -149,7 +149,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (9) 
+# (9) RemoveUnusedCoupons
 
 ## Request
 
@@ -163,7 +163,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (10) 
+# (10) GetOutstandingStoreTransactions
 
 ## Request
 
@@ -177,7 +177,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (11) 
+# (11) GetShoppingDetails
 
 ## Request
 
@@ -191,7 +191,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (12) 
+# (12) BuyWeaponAndAttachComponents
 
 ## Request
 
@@ -205,7 +205,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (13) 
+# (13) BuyAndAttachComponents
 
 ## Request
 
@@ -219,7 +219,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (14) 
+# (14) BuyAndRepairItem
 
 ## Request
 
@@ -233,7 +233,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (15) 
+# (15) BuyAbilityWithUpgrades
 
 ## Request
 
@@ -247,7 +247,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (16) 
+# (16) BuyAndAttachUpgrades
 
 ## Request
 
@@ -261,7 +261,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (17) 
+# (17) InitiateBuyItem
 
 ## Request
 
@@ -275,7 +275,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (18) 
+# (18) CompleteBuyItem
 
 ## Request
 
@@ -289,7 +289,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (19) 
+# (19) CancelBuyItem
 
 ## Request
 
@@ -303,7 +303,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (20) 
+# (20) InitiateBuyWeaponAndAttachComponents
 
 ## Request
 
@@ -317,7 +317,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (21) 
+# (21) CompleteBuyWeaponAndAttachComponents
 
 ## Request
 
@@ -331,7 +331,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (22) 
+# (22) InitiateBuyAndAttachComponents
 
 ## Request
 
@@ -345,7 +345,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (23) 
+# (23) CompleteBuyAndAttachComponents
 
 ## Request
 
@@ -359,7 +359,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (24) 
+# (24) InitiateBuyAndRepairItem
 
 ## Request
 
@@ -373,7 +373,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (25) 
+# (25) CompleteBuyAndRepairItem
 
 ## Request
 
@@ -387,7 +387,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (26) 
+# (26) InitiateBuyAbilityWithUpgrades
 
 ## Request
 
@@ -401,7 +401,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (27) 
+# (27) CompleteBuyAbilityWithUpgrades
 
 ## Request
 
@@ -415,7 +415,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (28) 
+# (28) InitiateBuyAndAttachUpgrades
 
 ## Request
 
@@ -429,7 +429,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (29) 
+# (29) CompleteBuyAndAttachUpgrades
 
 ## Request
 
@@ -443,7 +443,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (30) 
+# (30) InitiateBuyArmourAndAttachInserts
 
 ## Request
 
@@ -457,7 +457,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (31) 
+# (31) CompleteBuyArmourAndAttachInserts
 
 ## Request
 
@@ -471,7 +471,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (32) 
+# (32) InitiateBuyAndAttachInserts
 
 ## Request
 
@@ -485,7 +485,7 @@ Custom RMC service for shop transactions.
 |------|------|
 |  |  |
 
-# (33) 
+# (33) CompleteBuyAndAttachInserts
 
 ## Request
 

@@ -5,7 +5,7 @@ Custom RMC service for premade matchmaking lobby management.
 | 1 | [OnSignInCheckPartyStatus](#1-OnSignInCheckPartyStatus) |
 | 2 | [InviteByID](#2-InviteByID) |
 | 3 | [InviteByName](#3-InviteByName) |
-| 4 | [GetInvitesList](#4-GetInvitesList) |
+| 4 | [GetInviteList](#4-GetInviteList) |
 | 5 | [GetInviteeList](#5-GetInviteeList) |
 | 6 | [AcceptPartyInvite](#6-AcceptPartyInvite) |
 | 7 | [DeclinePartyInvite](#7-DeclinePartyInvite) |
@@ -59,27 +59,28 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _PlayerNames |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | _InviteMessage |
+| Uint32 | _MatchRequestId |
+| Uint32 | _SessionId |
+| Uint32 | _TeamId |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_Invitee](#GR5_Invitee)> | _InviteeList |
 
-# (4) GetInvitesList
+# (4) GetInviteList
 
 ## Request
-
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_Invitation](#GR5_Invitation)> | _InvitesList |
 
 # (5) GetInviteeList
 
@@ -270,3 +271,11 @@ Same as [GR5_BasicPersona](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Fri
 
 ## GR5_PartyMember
 Same as [GR5_BasicPersona](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Friends-Service#gr5_basicpersona).
+
+## GR5_Invitation
+
+| Type | Name |
+|------|------|
+| [GR5_BasicPersona](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Friends-Service#gr5_basicpersona) | m_Inviter |
+| Uint32 | m_PartyID |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | m_InviterMessage |

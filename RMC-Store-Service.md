@@ -1,38 +1,4 @@
-* 0x1 = GetSKUs
-* 0x2 = GetSKUsByID
-* 0x3 = BuyItem
-* 0x4 = AddItemToShoppingCart
-* 0x5 = RemoveItemFromShoppingCart
-* 0x6 = GetShoppingCart
-* 0x7 = CheckOut
-* 0x8 = EnterCoupons
-* 0x9 = RemoveUnusedCoupons
-* 0xA = GetOutstandingStoreTransactions
-* 0xB = GetShoppingDetails
-* 0xC = BuyWeaponAndAttachComponents
-* 0xD = BuyAndAttachComponents
-* 0xE = BuyAndRepairItem
-* 0xF = BuyAbilityWithUpgrades
-* 0x10 = BuyAndAttachUpgrades
-* 0x11 = InitiateBuyItem
-* 0x12 = CompleteBuyItem
-* 0x13 = CancelBuyItem
-* 0x14 = InitiateBuyWeaponAndAttachComponents
-* 0x15 = CompleteBuyWeaponAndAttachComponents
-* 0x16 = InitiateBuyAndAttachComponents
-* 0x17 = CompleteBuyAndAttachComponents
-* 0x18 = InitiateBuyAndRepairItem 
-* 0x19 = CompleteBuyAndRepairItem
-* 0x1A = InitiateBuyAbilityWithUpgrades
-* 0x1B = CompleteBuyAbilityWithUpgrades
-* 0x1C = InitiateBuyAndAttachUpgrades
-* 0x1D = CompleteBuyAndAttachUpgrades
-* 0x1E = InitiateBuyArmourAndAttachInserts
-* 0x1F = CompleteBuyArmourAndAttachInserts
-* 0x20 = InitiateBuyAndAttachInserts
-* 0x21 = CompleteBuyAndAttachInserts
-
-Custom RMC for shop transactions.
+Custom RMC service for shop transactions.
 
 | Method ID | Method Name |
 |-----------|-------------|
@@ -71,5 +37,468 @@ Custom RMC for shop transactions.
 | 33 | [CompleteBuyAndAttachInserts](#33-CompleteBuyAndAttachInserts) |
 
 
+# (1) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (2) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (3) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (4) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (5) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (6) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (7) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (8) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (9) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (10) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (11) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (12) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (13) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (14) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (15) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (16) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (17) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (18) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (19) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (20) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (21) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (22) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (23) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (24) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (25) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (26) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (27) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (28) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (29) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (30) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (31) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (32) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# (33) 
+
+## Request
+
+| Type | Name |
+|------|------|
+|  |  |
+
+## Response
+
+| Type | Name |
+|------|------|
+|  |  |
+
+# Types
 
 

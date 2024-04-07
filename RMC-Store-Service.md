@@ -54,13 +54,13 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _SKUIDVector |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_SKU](#GR5_SKU)> | _SKUVector |
 
 # (3) BuyItem
 
@@ -68,7 +68,7 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_CartItem](#GR5_CartItem)> | _CartItemVector |
 
 ## Response
 
@@ -524,3 +524,23 @@ Empty request.
 | Uint32 | m_OasisName |
 | Float | m_IGCPrice |
 | Float | m_GRCashPrice |
+
+## GR5_CartItem
+
+| Type | Name |
+|------|------|
+| Uint32 | m_SKUID |
+| Uint32 | m_NumberToBuy |
+| Uint32 | m_VirtualCurrencyType |
+
+## GR5_UserItem
+
+| Type | Name |
+|------|------|
+| Uint32 | InventoryID |
+| Uint32 | PersonaID |
+| Uint8 | ItemType|
+| Uint32 | ItemID |
+| Uint32 | OasisName |
+| Float | IGCPrice|
+| Float | GRCashPrice |

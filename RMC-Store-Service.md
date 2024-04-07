@@ -392,13 +392,18 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TicketId |
+| [GR5_SingleCartItem](#GR5_SingleCartItem) | _RepairSKUData |
+| Uint32 | _TargetBagType |
+| Uint32 | _TargetBagSlot |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _CouponIdVector |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TransactionId |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _UsedCouponsVector |
 
 # (25) CompleteBuyAndRepairItem
 

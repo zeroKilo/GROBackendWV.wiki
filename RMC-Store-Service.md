@@ -36,20 +36,17 @@ Custom RMC service for shop transactions.
 | 32 | [InitiateBuyAndAttachInserts](#32-InitiateBuyAndAttachInserts) |
 | 33 | [CompleteBuyAndAttachInserts](#33-CompleteBuyAndAttachInserts) |
 
-
 # (1) GetSKUs
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_SKU](#GR5_SKU)> | _SKUVector |
 
 # (2) GetSKUsByID
 
@@ -501,4 +498,29 @@ Custom RMC service for shop transactions.
 
 # Types
 
+## GR5_SKU
 
+| Type | Name |
+|------|------|
+| Uint32 | m_ID |
+| Uint32 | m_Type |
+| Uint32 | m_AvailableStock |
+| Uint32 | m_TimeStart |
+| Uint32 | m_TimeExpired |
+| Uint32 | m_BuyIGCCost |
+| Uint32 | m_BuyGRCashCost |
+| Uint32 | m_AssetKey |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | m_Name |
+| Uint32 | m_OasisName |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_SKUItem](#GR5_SKUItem)> | m_ItemVector |
+
+## GR5_SKUItem
+
+| Type | Name |
+|------|------|
+| Uint32 | m_ItemID |
+| Uint32 | m_DurabilityValue |
+| Uint32 | m_DurabilityValue2 |
+| Uint32 | m_OasisName |
+| Float | m_IGCPrice |
+| Float | m_GRCashPrice |

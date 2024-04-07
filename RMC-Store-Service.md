@@ -250,8 +250,8 @@ Empty request.
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _InventoryVector |
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _UsedCouponsVector |
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PersonaAbilityUpgrade](#GR5_PersonaAbilityUpgrade)> | _outPersonaAbilityUpgrades |
-|  | _RemoveBagList |
-|  | _InsertBagList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](#GR5_InventoryBag)> | _RemoveBagList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](#GR5_InventoryBag)> | _InsertBagList |
 
 # (16) BuyAndAttachUpgrades
 
@@ -630,3 +630,19 @@ Empty request.
 | Uint32 | UpgradeId |
 | Uint32 | Durability |
 | Uint8 | SlotID |
+
+## GR5_InventoryBag
+
+| Type | Name |
+|------|------|
+| Uint32 | m_PersonaID |
+| Uint32 | m_InventoryBagType |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBagSlot](#GR5_InventoryBagSlot)> | m_InventoryBagSlotVector |
+
+## GR5_InventoryBagSlot
+
+| Type | Name |
+|------|------|
+| Uint32 | InventoryID |
+| Uint32 | SlotID |
+| Uint32 | Durability |

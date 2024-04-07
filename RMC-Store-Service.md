@@ -377,13 +377,14 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TransactionId |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _InventoryVector |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\>> | _outUserComponentLists |
 
 # (24) InitiateBuyAndRepairItem
 

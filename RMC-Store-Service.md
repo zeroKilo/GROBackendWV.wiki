@@ -288,7 +288,7 @@ Empty request.
 
 | Type | Name |
 |------|------|
-| Uint32  | _TransactionId |
+| Uint32 | _TransactionId |
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _UsedCouponsVector |
 
 # (18) CompleteBuyItem
@@ -297,13 +297,13 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TransactionId |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _InventoryVector |
 
 # (19) CancelBuyItem
 
@@ -311,13 +311,11 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TransactionId |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (20) InitiateBuyWeaponAndAttachComponents
 

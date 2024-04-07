@@ -411,13 +411,13 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TransactionId |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _InventoryVector |
 
 # (26) InitiateBuyAbilityWithUpgrades
 
@@ -425,13 +425,19 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TicketId |
+| [GR5_SingleCartItem](#GR5_SingleCartItem) | _AbilitySKUData |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_IdSlotPair](#GR5_IdSlotPair)> | _UpgradeSKUIdSlotList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_IdSlotPair](#GR5_IdSlotPair)> | _UpgradeInventoryIdSlotList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_IdSlotPair](#GR5_IdSlotPair)> | _RemoveInventoryList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _CouponIdVector |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TransactionId |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _UsedCouponsVector |
 
 # (27) CompleteBuyAbilityWithUpgrades
 

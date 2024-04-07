@@ -36,39 +36,39 @@ Custom RMC for shop transactions.
 
 | Method ID | Method Name |
 |-----------|-------------|
-| 1 | [](#1-) |
-| 2 | [](#2-) |
-| 3 | [](#3-) |
-| 4 | [](#4-) |
-| 5 | [](#5-) |
-| 6 | [](#6-) |
-| 7 | [](#7-) |
-| 8 | [](#8-) |
-| 9 | [](#9-) |
-| 10 | [](#10-) |
-| 11 | [](#11-) |
-| 12 | [](#12-) |
-| 13 | [](#13-) |
-| 14 | [](#14-) |
-| 15 | [](#15-) |
-| 16 | [](#16-) |
-| 17 | [](#17-) |
-| 18 | [](#18-) |
-| 19 | [](#19-) |
-| 20 | [](#20-) |
-| 21 | [](#21-) |
-| 22 | [](#22-) |
-| 23 | [](#23-) |
-| 24 | [](#24-) |
-| 25 | [](#25-) |
-| 26 | [](#26-) |
-| 27 | [](#27-) |
-| 28 | [](#28-) |
-| 29 | [](#29-) |
-| 30 | [](#30-) |
-| 31 | [](#31-) |
-| 32 | [](#32-) |
-| 33 | [](#33-) |
+| 1 | [GetSKUs](#1-GetSKUs) |
+| 2 | [GetSKUsByID](#2-GetSKUsByID) |
+| 3 | [BuyItem](#3-BuyItem) |
+| 4 | [AddItemToShoppingCart](#4-AddItemToShoppingCart) |
+| 5 | [RemoveItemFromShoppingCart](#5-RemoveItemFromShoppingCart) |
+| 6 | [GetShoppingCart](#6-GetShoppingCart) |
+| 7 | [CheckOut](#7-CheckOut) |
+| 8 | [EnterCoupons](#8-EnterCoupons) |
+| 9 | [RemoveUnusedCoupons](#9-RemoveUnusedCoupons) |
+| 10 | [GetOutstandingStoreTransactions](#10-GetOutstandingStoreTransactions) |
+| 11 | [GetShoppingDetails](#11-GetShoppingDetails) |
+| 12 | [BuyWeaponAndAttachComponents](#12-BuyWeaponAndAttachComponents) |
+| 13 | [BuyAndAttachComponents](#13-BuyAndAttachComponents) |
+| 14 | [BuyAndRepairItem](#14-BuyAndRepairItem) |
+| 15 | [BuyAbilityWithUpgrades](#15-BuyAbilityWithUpgrades) |
+| 16 | [BuyAndAttachUpgrades](#16-BuyAndAttachUpgrades) |
+| 17 | [InitiateBuyItem](#17-InitiateBuyItem) |
+| 18 | [CompleteBuyItem](#18-CompleteBuyItem) |
+| 19 | [CancelBuyItem](#19-CancelBuyItem) |
+| 20 | [InitiateBuyWeaponAndAttachComponents](#20-InitiateBuyWeaponAndAttachComponents) |
+| 21 | [CompleteBuyWeaponAndAttachComponents](#21-CompleteBuyWeaponAndAttachComponents) |
+| 22 | [InitiateBuyAndAttachComponents](#22-InitiateBuyAndAttachComponents) |
+| 23 | [CompleteBuyAndAttachComponents](#23-CompleteBuyAndAttachComponents) |
+| 24 | [InitiateBuyAndRepairItem](#24-InitiateBuyAndRepairItem) |
+| 25 | [CompleteBuyAndRepairItem](#25-CompleteBuyAndRepairItem) |
+| 26 | [InitiateBuyAbilityWithUpgrades](#26-InitiateBuyAbilityWithUpgrades) |
+| 27 | [CompleteBuyAbilityWithUpgrades](#27-CompleteBuyAbilityWithUpgrades) |
+| 28 | [InitiateBuyAndAttachUpgrades](#28-InitiateBuyAndAttachUpgrades) |
+| 29 | [CompleteBuyAndAttachUpgrades](#29-CompleteBuyAndAttachUpgrades) |
+| 30 | [InitiateBuyArmourAndAttachInserts](#30-InitiateBuyArmourAndAttachInserts) |
+| 31 | [CompleteBuyArmourAndAttachInserts](#31-CompleteBuyArmourAndAttachInserts) |
+| 32 | [InitiateBuyAndAttachInserts](#32-InitiateBuyAndAttachInserts) |
+| 33 | [CompleteBuyAndAttachInserts](#33-CompleteBuyAndAttachInserts) |
 
 
 

@@ -15,7 +15,7 @@ Custom RMC service for premade matchmaking lobby management.
 | 11 | [RemoveFromParty](#11-RemoveFromParty) |
 | 12 | [LeaveParty](#12-LeaveParty) |
 | 13 | [DisbandParty](#13-DisbandParty) |
-| 14 | [GetPartyInvite](#14-GetPartyInvite) |
+| 14 | [GetInvite](#14-GetInvite) |
 | 15 | [GetPartyDetails](#15-GetPartyDetails) |
 | 16 | [GetPartyMember](#16-GetPartyMember) |
 | 17 | [GetPartyMemberListForPlayers](#17-GetPartyMemberListForPlayers) |
@@ -85,16 +85,13 @@ Empty request.
 # (5) GetInviteeList
 
 ## Request
-
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_Invitee](#GR5_Invitee)> | _InviteesList |
 
 # (6) AcceptPartyInvite
 
@@ -102,13 +99,17 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _InviteID |
+| Uint32 | _RequestId |
+| Uint32 | _SessionId |
+| Uint32 | _TeamId |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [AnyDataHolder](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#anydataholder)<[Gathering](https://github.com/kinnay/NintendoClients/wiki/Match-Making-Types#gathering-structure)> | _Party |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PartyMember](#GR5_PartyMember)> | _PartyMemberList |
 
 # (7) DeclinePartyInvite
 
@@ -116,13 +117,11 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _InviteID |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (8) CancelPartyInvite
 
@@ -130,13 +129,11 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _PlayerID |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (9) PromoteToLeader
 
@@ -144,27 +141,23 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _PlayerID |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (10) GetPartyMemberList
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PartyMember](#GR5_PartyMember)> | _PartyMemberList |
 
 # (11) RemoveFromParty
 
@@ -172,69 +165,59 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _PlayerID |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (12) LeaveParty
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (13) DisbandParty
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
-# (14) GetPartyInvite
+# (14) GetInvite
 
 ## Request
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _PartyID |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [GR5_Invitation](#GR5_Invitation) | _Invite |
 
 # (15) GetPartyDetails
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [AnyDataHolder](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#anydataholder)<[Gathering](https://github.com/kinnay/NintendoClients/wiki/Match-Making-Types#gathering-structure)> | _Party |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PartyMember](#GR5_PartyMember)> | _PartyMemberList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_Invitee](#GR5_Invitee)> | _InviteeList |
 
 # (16) GetPartyMember
 
@@ -242,13 +225,13 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _PlayerID |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [GR5_PartyMember](#GR5_PartyMember) | _PartyMember |
 
 # (17) GetPartyMemberListForPlayers
 
@@ -256,13 +239,13 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _PlayerIDVec |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)\<Uint32, [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\>\> | _PartyMemberIdList |
 
 # Types
 

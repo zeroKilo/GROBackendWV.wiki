@@ -83,13 +83,11 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_CartItem](#GR5_CartItem)> | _CartItemVector |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (5) RemoveItemFromShoppingCart
 
@@ -97,41 +95,37 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_CartItem](#GR5_CartItem)> | _CartItemVector |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (6) GetShoppingCart
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_CartItem](#GR5_CartItem)> | _CartItemVector |
 
 # (7) CheckOut
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_CartItem](#GR5_CartItem)> | _CartItemVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _InventoryVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _UsedCouponsVector |
 
 # (8) EnterCoupons
 
@@ -139,55 +133,50 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string)> | _CouponKeyVector |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_Coupon](#GR5_Coupon)> | _CouponVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_SKUModifier](#GR5_SKUModifier)> | _SKUModifierVector |
 
 # (9) RemoveUnusedCoupons
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (10) GetOutstandingStoreTransactions
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_StoreTransaction](#GR5_StoreTransaction)> | _StoreTransactionVector |
 
 # (11) GetShoppingDetails
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_Coupon](#GR5_Coupon)> | _CouponVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_SKUModifier](#GR5_SKUModifier)> | _SKUModifierVector |
+| Uint32 | _LastStoreEntryTime |
 
 # (12) BuyWeaponAndAttachComponents
 
@@ -195,13 +184,17 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [GR5_SingleCartItem](#GR5_SingleCartItem) | _WeaponSKUData |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_SingleCartItem](#GR5_SingleCartItem)> | _ComponentSKUList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _ComponentInventorySlotIdList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _InventoryVector |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\>> | _outUserComponentLists |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _UsedCouponsVector |
 
 # (13) BuyAndAttachComponents
 
@@ -540,8 +533,62 @@ Empty request.
 |------|------|
 | Uint32 | InventoryID |
 | Uint32 | PersonaID |
-| Uint8 | ItemType|
+| Uint8 | ItemType |
 | Uint32 | ItemID |
 | Uint32 | OasisName |
 | Float | IGCPrice|
 | Float | GRCashPrice |
+
+## GR5_Coupon
+
+| Type | Name |
+|------|------|
+| Uint32 | m_ID |
+| Uint32 | m_SKUModifierID |
+| Uint32 | m_TimeStart |
+| Uint32 | m_TimeExpired |
+
+## GR5_SKUModifier
+
+| Type | Name |
+|------|------|
+| Uint32 | m_ID |
+| Uint32 | m_CouponBatchID |
+| Uint32 | m_TimeStart |
+| Uint32 | m_TimeExpired |
+| Uint32 | m_TargetType |
+| Uint32 | m_TargetValue |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | m_Tag |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_SKUModifierCondition](#GR5_SKUModifierCondition)> | m_ConditionVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_SKUModifierOutput](#GR5_SKUModifierOutput)> | m_OutputVector |
+
+## GR5_SKUModifierCondition
+
+| Type | Name |
+|------|------|
+| Uint32 | m_Type |
+| Uint32 | m_Target |
+| Uint32 | m_Value |
+
+## GR5_SKUModifierOutput
+
+| Type | Name |
+|------|------|
+| Uint32 | m_Type |
+| Uint32 | m_Target |
+| Uint32 | m_Value |
+
+## GR5_StoreTransaction
+
+| Type | Name |
+|------|------|
+| Uint32 | m_Id |
+| Uint32 | m_Status |
+| Uint32 | m_TransactionType |
+
+## GR5_SingleCartItem
+
+| Type | Name |
+|------|------|
+| Uint32 | m_SKUID |
+| Uint32 | m_VirtualCurrencyType |

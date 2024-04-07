@@ -342,13 +342,14 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TransactionId |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _InventoryVector |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\>> | _outUserComponentLists |
 
 # (22) InitiateBuyAndAttachComponents
 
@@ -356,13 +357,19 @@ Empty response.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TicketId |
+| Uint32 | _WeaponSlotID |
+| Uint32 | _WeaponBagType |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_SingleCartItem](#GR5_SingleCartItem)> | _ComponentSKUDataList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _ComponentInventorySlotIdList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _CouponIdVector |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _TransactionId |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _UsedCouponsVector |
 
 # (23) CompleteBuyAndAttachComponents
 

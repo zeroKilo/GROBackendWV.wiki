@@ -1,4 +1,4 @@
-* 0x1 = GetNews
+Custom RMC for news message management (Overlord integration).
 
 | Method ID | Method Name |
 |-----------|-------------|

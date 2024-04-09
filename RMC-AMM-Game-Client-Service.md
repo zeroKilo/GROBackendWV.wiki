@@ -107,8 +107,8 @@ Empty request.
 |------|------|
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_AMM_Playlist](#GR5_AMM_Playlist)> | _Playlists |
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_AMM_Map](#GR5_AMM_Map)> | _Maps |
-|  | _GameModes |
-|  | _GameDetails |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_AMM_GameMode](#GR5_AMM_GameMode)> | _GameModes |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_AMM_GameDetail](#GR5_AMM_GameDetail)> | _GameDetails |
 
 # Types
 
@@ -172,3 +172,25 @@ Empty request.
 | Uint32 | uiParentId |
 | Uint32 | uiType |
 | Uint32 | uiValue |
+
+## GR5_AMM_GameMode
+
+| Type | Name |
+|------|------|
+| Uint32 | uiId |
+| Uint32 | uiRootModifierId |
+| Uint32 | uiType |
+| Uint32 | uiOasisNameId |
+| Uint32 | uiOasisDescriptionId |
+| Uint32 | uiThumbnailId |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_AMM_Modifier](#GR5_AMM_Modifier)> | m_ModifierVector |
+
+## GR5_AMM_GameDetail
+
+| Type | Name |
+|------|------|
+| Uint32 | uiId |
+| Uint32 | uiRootModifierId |
+| Uint32 | uiOasisNameId |
+| Uint32 | uiOasisDescriptionId |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_AMM_Modifier](#GR5_AMM_Modifier)> | m_ModifierVector |

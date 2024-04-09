@@ -6,7 +6,7 @@ This packet is sent to the secure server, it is currently unknown what it does.
 
 ## Request Packet Structure
 
-        None, request packet is empty
+The request packet is empty.
 
 ## Response Packet Structure
 

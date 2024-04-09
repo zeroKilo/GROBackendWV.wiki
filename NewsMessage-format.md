@@ -21,7 +21,7 @@ Note that "type" attribute is factually used by the game as Oasis ID. The unknow
 
 # Messages
 
-## Oasis IDs
+# Oasis IDs
 All available messages:
 
 | Type | Oasis ID | Message |
@@ -46,12 +46,12 @@ AI.dll translates Oasis IDs if the message is related to the player themselves:
 | 73502 | 73863 | Mission completion |
 | 73503 | 73856 | Weapon level-up |
 
-## Payloads
+# Payloads
 Below are example XML message bodies for given message types.
 
 The time is expressed as a date in `%u-%u-%u %u:%u:%f` format.
 
-### Welcome to GRO
+## Welcome to GRO
 
 ```xml
 <news> 
@@ -67,7 +67,7 @@ The time is expressed as a date in `%u-%u-%u %u:%u:%f` format.
 <news/>
 ```
 
-### Avatar change
+## Avatar change
 
 ```xml
 <news> 
@@ -84,4 +84,22 @@ The time is expressed as a date in `%u-%u-%u %u:%u:%f` format.
     />
 <news/>
 ```
+## Level-up
 
+```xml
+<news> 
+    <message 
+        unkattr=""
+        unkattrii=""
+        type="73500"
+        icon="11"
+        oasis="73500"
+        pid="4660"
+        time="2024-04-09 17:13:27"
+        class="0"
+        level="16"
+    />
+<news/>
+```
+
+## 

@@ -5,20 +5,17 @@ This packet is sent to the secure server, it is currently unknown what it does.
 * [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/AMM-GameClient-Method7#example-packet-exchange)
 
 ## Request Packet Structure
-`
 
         None, request packet is empty
 
 ## Response Packet Structure
-`
 
         public List<AMM_Playlist> amm_playlists = new List<AMM_Playlist>();//todo, list structures
         public List<AMM_Map> amm_maps = new List<AMM_Map>();
         public List<AMM_GameMode> amm_gamemodes = new List<AMM_GameMode>();
-        public List<AMM_GameDetail> amm_gamedetails = new List<AMM_GameDetail>();`
+        public List<AMM_GameDetail> amm_gamedetails = new List<AMM_GameDetail>();
 
 ## Example Packet Exchange
-`
 
 	13/11/2019 13:50:28 : [UDP Main] received : 3F 31 32 ED 78 56 34 12 03 00 00 0F 8E 44 DB 13 1A 3E 50 05 A2 66 FD 2A 16 4F 
 	13/11/2019 13:50:28 : [UDP Main] received : UDPPacket {
@@ -69,4 +66,4 @@ This packet is sent to the secure server, it is currently unknown what it does.
 	}
 
 	13/11/2019 13:50:29 : [RMC] Response Data Content : 
-	[RMCPacketResponseAMM_Method7]`
+	[RMCPacketResponseAMM_Method7]

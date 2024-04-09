@@ -64,7 +64,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x7D = [Unlock Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Unlock-Service-Methods)
 * 0x7E = [Avatar Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Avatar-Service-Methods)
 * 0x7F = [Weapon Proficiency Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Weapon-Proficiency-Service-Methods)
-* 0x80 = [Ops Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Ops-Protocol-Service-Methods)
+* 0x80 = [Ops Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Ops-Protocol-Service-Methods)
 * 0x81 = [Profiler Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Profiler-Service-Methods)
 * 0x82 = [Server Info Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Server-Info-Service-Methods)
 * 0x83 = [Leaderboard Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Leaderboard-Service-Methods)
@@ -73,15 +73,15 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x87 = [Profanity Filter Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Profanity-Filter-Service-Methods)
 * 0x89 = [Ability Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Ability-Service-Methods)
 * 0x8B = [Survey Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Survey-Service-Methods)
-* 0x1388 = Leaderboard Protocol Service
-* 0x1389 = [RPNE Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-RPNE-Protocol-Service-Methods)
-* 0x138A = [Overlord News Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-News-Service)
-* 0x138B = [Overlord Core Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Core-Protocol-Service-Methods)
-* 0x138C = [Extra Content Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Extra-Content-Protocol-Service-Methods)
-* 0x138D = Overlord Friends Protocol Service
-* 0x138E = [Overlord Awards Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Awards-Protocol-Service-Methods)
-* 0x138F = [Overlord Challenge Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Challenge-Protocol-Service-Methods)
-* 0x1390 = Overlord Dare Protocol Service
+* 0x1388 = Leaderboard Service
+* 0x1389 = [RPNE Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-RPNE-Protocol-Service-Methods)
+* 0x138A = [Overlord News Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-News-Service)
+* 0x138B = [Overlord Core Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Core-Protocol-Service-Methods)
+* 0x138C = [Extra Content Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Extra-Content-Protocol-Service-Methods)
+* 0x138D = Overlord Friends Service
+* 0x138E = [Overlord Awards Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Awards-Protocol-Service-Methods)
+* 0x138F = [Overlord Challenge Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Challenge-Protocol-Service-Methods)
+* 0x1390 = Overlord Dare Service
 
 # GRP
 

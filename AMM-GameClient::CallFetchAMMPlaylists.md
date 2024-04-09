@@ -10,10 +10,12 @@ The request packet is empty.
 
 ## Response Packet Structure
 
-        public List<AMM_Playlist> amm_playlists = new List<AMM_Playlist>();//todo, list structures
-        public List<AMM_Map> amm_maps = new List<AMM_Map>();
-        public List<AMM_GameMode> amm_gamemodes = new List<AMM_GameMode>();
-        public List<AMM_GameDetail> amm_gamedetails = new List<AMM_GameDetail>();
+```cs
+public List<AMM_Playlist> amm_playlists = new List<AMM_Playlist>();//todo, list structures
+public List<AMM_Map> amm_maps = new List<AMM_Map>();
+public List<AMM_GameMode> amm_gamemodes = new List<AMM_GameMode>();
+public List<AMM_GameDetail> amm_gamedetails = new List<AMM_GameDetail>();
+```
 
 ## Example Packet Exchange
 

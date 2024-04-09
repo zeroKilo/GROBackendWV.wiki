@@ -22,10 +22,7 @@ Empty request.
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 

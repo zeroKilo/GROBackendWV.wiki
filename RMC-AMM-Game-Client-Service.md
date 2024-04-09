@@ -95,7 +95,7 @@ Empty request.
 
 # (7) GetActiveAMMPlaylists
 
-Example packet is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/AMM-GameClient::CallFetchAMMPlaylists).
+Example packet is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/AMM-GameClient-FetchAMMPlaylists).
 
 ## Request
 

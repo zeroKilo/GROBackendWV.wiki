@@ -1,18 +1,4 @@
-# Mission Service Methods
-
-* 0x1 = GetPersonasCurrentMissions
-* 0x2 = MissionCompleted
-* 0x3 = GetPersonaMissions
-* 0x4 = [GetAllMissionTemplate](https://github.com/zeroKilo/GROBackendWV/wiki/GetAllMissionTemplate) (cached)
-* 0x5 = GetMissionSeed
-* 0x6 = AcceptMission
-* 0x7 = CancelMission
-* 0x8 = GetDailyMissionTime
-* 0x9 = DebugAcceptMission
-
 Custom RMC service for player mission management.
-
-Custom RMC service for friend management.
 
 | Method ID | Method Name |
 |-----------|-------------|
@@ -85,17 +71,13 @@ Empty request.
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Uint32 | _outMissionSeed |
 
 # (6) AcceptMission
 
@@ -103,15 +85,14 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Uint32 | _MissionSequenceId |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [GR5_PersonaMission](#GR5_PersonaMission) | _PersonaMission |
+| Uint32 | _outMissionSeed |
 
 # (7) CancelMission
 
@@ -119,31 +100,24 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Uint32 | _MissionSequenceId |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty response.
 
 # (8) GetDailyMissionTime
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Uint32 | _outTodayDailyMissionDateTime |
+| Uint32 | _outNextDailyMissionDateTime |
 
 # (9) DebugAcceptMission
 
@@ -151,15 +125,14 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Uint32 | _MissionSequenceId |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [GR5_PersonaMission](#GR5_PersonaMission) | _PersonaMission |
+| Uint32 | _outMissionSeed |
 
 # Types
 

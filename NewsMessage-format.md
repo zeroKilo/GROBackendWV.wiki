@@ -27,14 +27,14 @@ All available messages:
 | Type | Oasis ID | Message |
 |---|---|---|
 | System | 73498 | Welcome to GRO |
-| Friend | 73499 | Avatar change |
-| Friend | 73500 | Level-up |
-| Friend | 73501 | Achievement completion |
-| Friend | 73502 | Mission completion |
-| Friend | 73503 | Weapon level-up |
-| Persona | 73504 | Kills scored |
-| Persona | 73505 | Headshots scored |
-| Persona | 73506 | Reward received |
+| Friend/Persona | 73499 | Avatar change |
+| Friend/Persona | 73500 | Level-up |
+| Friend/Persona | 73501 | Achievement completion |
+| Friend/Persona | 73502 | Mission completion |
+| Friend/Persona | 73503 | Weapon level-up |
+| Friend | 73504 | Weapon kills scored |
+| Friend | 73505 | Weapon headshots scored |
+| Friend | 73506 | Reward received |
 
 AI.dll translates Oasis IDs if the message is related to the player themselves:
  
@@ -102,4 +102,108 @@ The time is expressed as a date in `%u-%u-%u %u:%u:%f` format.
 <news/>
 ```
 
-## 
+## Achievement completion
+
+```xml
+<news> 
+    <message 
+        unkattr=""
+        unkattrii=""
+        type="73501"
+        icon="11"
+        oasis="73501"
+        pid="4660"
+        time="2024-04-09 17:13:27"
+        achievementid="1"
+    />
+<news/>
+```
+
+## Mission completion
+
+
+```xml
+<news> 
+    <message 
+        unkattr=""
+        unkattrii=""
+        type="73502"
+        icon="11"
+        oasis="73502"
+        pid="4660"
+        time="2024-04-09 17:13:27"
+        missionid="1"
+    />
+<news/>
+```
+
+## Weapon level-up
+
+```xml
+<news> 
+    <message 
+        unkattr=""
+        unkattrii=""
+        type="73503"
+        icon="11"
+        oasis="73503"
+        pid="4660"
+        time="2024-04-09 17:13:27"
+        weaponid="1"
+        level="5"
+    />
+<news/>
+```
+
+## Weapon kills scored
+
+```xml
+<news> 
+    <message 
+        unkattr=""
+        unkattrii=""
+        type="73504"
+        icon="11"
+        oasis="73504"
+        pid="4661"
+        time="2024-04-09 17:13:27"
+        weaponid="1"
+        kills="50"
+    />
+<news/>
+```
+
+## Weapon headshots scored
+
+```xml
+<news> 
+    <message 
+        unkattr=""
+        unkattrii=""
+        type="73505"
+        icon="11"
+        oasis="73505"
+        pid="4661"
+        time="2024-04-09 17:13:27"
+        weaponid="1"
+        kills="50"
+    />
+<news/>
+```
+
+## Reward reception
+
+```xml
+<news> 
+    <message 
+        unkattr=""
+        unkattrii=""
+        type="73506"
+        icon="11"
+        oasis="73506"
+        pid="4661"
+        time="2024-04-09 17:13:27"
+        accoladeid="1"
+    />
+<news/>
+```

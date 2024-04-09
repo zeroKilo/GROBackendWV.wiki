@@ -8,9 +8,13 @@ Custom RMC for news message management (Overlord integration).
 
 ## Request
 
+`Predicate` type is one of:
+- [ProtoPredicateGameNews](#ProtoPredicateGameNews)
+- [ProtoPredicatePrincipals](#ProtoPredicatePrincipals)
+
 | Type | Name |
 |------|------|
-| [AnyDataHolder](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#anydataholder)<[ProtoPredicateGameNews](#ProtoPredicateGameNews) \| [ProtoPredicatePrincipals](#ProtoPredicatePrincipals)> | query |
+| [AnyDataHolder](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#anydataholder)\<Predicate\> | predicate |
 | [Range](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#resultrange-structure) | range |
 
 ## Response
@@ -22,6 +26,8 @@ Custom RMC for news message management (Overlord integration).
 # Types
 
 ## NewsMessage
+
+See [NewsMessage format](https://github.com/zeroKilo/GROBackendWV/wiki/NewsMessage-format) for details on news message XML payloads.
 
 | Type | Name |
 |------|------|

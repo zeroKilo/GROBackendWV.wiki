@@ -66,3 +66,22 @@ The time is expressed as a date in `%u-%u-%u %u:%u:%f` format.
     />
 <news/>
 ```
+
+### Avatar change
+
+```xml
+<news> 
+    <message 
+        unkattr=""
+        unkattrii=""
+        type="73499"
+        icon="11"
+        oasis="73499"
+        pid="4661"
+        time="2024-04-09 17:13:27"
+        avatar="1"
+        bgcolor="0"
+    />
+<news/>
+```
+

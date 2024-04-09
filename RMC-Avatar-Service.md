@@ -1,7 +1,3 @@
-# Avatar Service Methods
-* 0x1 = GetAvatarDecoratorList (cached)
-* 0x2 = GetAvatarPortraitList (cached)
-
 Custom RMC service for player avatars.
 
 | Method ID | Method Name |

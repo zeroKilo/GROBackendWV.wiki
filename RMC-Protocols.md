@@ -39,7 +39,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x35 = User Storage Service (ubi_osdk binary)
 * 0x37 = Player Stats Service (ubi_osdk binary)
 * 0x54 = Siege Admin Service (ubi_osdk binary)
-* 0x65 = [AMM Game Client Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---AMM-GameClient-Methods)
+* 0x65 = [AMM Game Client Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-AMM-Game-Client-Service)
 * 0x66 = [AMM Dedicated Server Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-AMM-Dedicated-Server-Service-Methods)
 * 0x67 = [Player Profile Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Player-Profile-Service-Methods)
 * 0x68 = [Armor Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Armor-Service-Methods)

@@ -27,7 +27,7 @@ Custom RMC for news message management (Overlord integration).
 
 ## NewsMessage
 
-See [NewsMessage format](https://github.com/zeroKilo/GROBackendWV/wiki/NewsMessage-format) for details on news message XML payloads.
+See [body format](https://github.com/zeroKilo/GROBackendWV/wiki/NewsMessage-format) for details on news message XML payloads.
 
 | Type | Name |
 |------|------|

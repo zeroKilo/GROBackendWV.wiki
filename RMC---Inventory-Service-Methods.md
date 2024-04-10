@@ -15,7 +15,7 @@
 * 0xD = CallApplyItem
 * 0xE = CallExpireItems
 * 0xF = CallRetrieveInventoryFromMailBag
-* 0x10 = [CallGetAllDefaultLoadoutKits](https://github.com/zeroKilo/GROBackendWV/wiki/GetAllDefaultLoadoutKits) (cached)
+* 0x10 = [CallGetAllDefaultLoadoutKits](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service-GetAllDefaultLoadoutKits) (cached)
 * 0x11 = CallEquipPlayerWithLoadoutKit
 * 0x12 = unused
 * 0x13 = unused

@@ -42,6 +42,8 @@
 
 # (1) GetTemplateItems
 
+Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service-GetTemplateItems).
+
 ## Request
 
 Empty request.
@@ -77,6 +79,8 @@ Empty request.
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_Consumable](#GR5_Consumable)> | _ConsumableList |
 
 # (4) GetAllApplyItems
+
+Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service-GetAllApplyItems).
 
 ## Request
 
@@ -174,7 +178,7 @@ Empty request.
 |------|------|
 |  |  |
 
-# (11) 
+# (11) UpdateLobbyInventoryBag
 
 ## Request
 
@@ -188,7 +192,7 @@ Empty request.
 |------|------|
 |  |  |
 
-# (12) 
+# (12) ReduceInventoryDurability
 
 ## Request
 
@@ -202,7 +206,7 @@ Empty request.
 |------|------|
 |  |  |
 
-# (13) 
+# (13) ApplyItem
 
 ## Request
 
@@ -216,7 +220,7 @@ Empty request.
 |------|------|
 |  |  |
 
-# (14) 
+# (14) ExpireItems
 
 ## Request
 
@@ -230,7 +234,7 @@ Empty request.
 |------|------|
 |  |  |
 
-# (15) 
+# (15) RetrieveInventoryFromMailBag
 
 ## Request
 
@@ -244,7 +248,9 @@ Empty request.
 |------|------|
 |  |  |
 
-# (16) 
+# (16) GetAllDefaultLoadoutKits
+
+Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service-GetAllDefaultLoadoutKits).
 
 ## Request
 
@@ -258,7 +264,7 @@ Empty request.
 |------|------|
 |  |  |
 
-# (17) 
+# (17) EquipPlayerWithLoadoutKit
 
 ## Request
 
@@ -272,7 +278,7 @@ Empty request.
 |------|------|
 |  |  |
 
-# (18) 
+# (18) GetPersonaInventoryWithAddOns
 
 ## Request
 
@@ -286,7 +292,7 @@ Empty request.
 |------|------|
 |  |  |
 
-# (19) 
+# (19) RemoveSlotFromInventory
 
 ## Request
 

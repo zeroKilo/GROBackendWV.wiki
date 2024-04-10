@@ -1,5 +1,3 @@
-# Inventory Service Methods
-
 * 0x1 = [GetTemplateItems](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service-GetTemplateItems)
 * 0x2 = GetAllBoosts (cached)
 * 0x3 = GetAllConsumables (cached)

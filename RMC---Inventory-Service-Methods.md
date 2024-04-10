@@ -3,7 +3,7 @@
 * 0x1 = [GetTemplateItems](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service-GetTemplateItems)
 * 0x2 = CallGetAllBoosts (cached)
 * 0x3 = CallGetAllConsumables (cached)
-* 0x4 = [CallAllApplyItems](https://github.com/zeroKilo/GROBackendWV/wiki/AllApplyItems) (cached)
+* 0x4 = [CallAllApplyItems](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service-AllApplyItems) (cached)
 * 0x5 = unused
 * 0x6 = CallGetUserInventoryByBagType
 * 0x7 = CallGetUserInventoryByInventoryIds

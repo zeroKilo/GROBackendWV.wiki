@@ -5,19 +5,19 @@
 * [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/RegisterEx#example-packet-exchange)
 
 ## Request Packet Structure
-`
 
-        None, empty request`
+Empty request.
 
 ## Response Packet Structure
-`
 
-        public List<ArmorTier> tiers = new List<ArmorTier>();
-        public List<ArmorInsert> inserts = new List<ArmorInsert>();
-        public List<ArmorItem> items = new List<ArmorItem>();`
+```cs
+public List<ArmorTier> tiers = new List<ArmorTier>();
+public List<ArmorInsert> inserts = new List<ArmorInsert>();
+public List<ArmorItem> items = new List<ArmorItem>();
+```
 
 ## Example Packet Exchange
-`
+
 
 	13/11/2019 13:50:34 : [UDP Main] received : 3F 31 32 ED 78 56 34 12 1C 00 00 0F 8E 44 DB 13 17 00 50 05 A2 60 FD 2A 16 21 
 	13/11/2019 13:50:34 : [UDP Main] received : UDPPacket {
@@ -68,4 +68,4 @@
 	}
 
 	13/11/2019 13:50:34 : [RMC] Response Data Content : 
-	[RMCPacketResponseArmorService_Method1]`
+	[RMCPacketResponseArmorService_GetTemplateArmor]

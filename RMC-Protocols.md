@@ -43,7 +43,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x66 = [AMM Dedicated Server Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-AMM-Dedicated-Server-Service-Methods)
 * 0x67 = [Player Profile Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Player-Profile-Service-Methods)
 * 0x68 = [Armor Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Armor-Service-Methods)
-* 0x69 = [Inventory Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Inventory-Service-Methods)
+* 0x69 = [Inventory Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service)
 * 0x6A = [Loot Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC---Loot-Service-Methods)
 * 0x6B = [Weapon Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Weapon-Service-Methods)
 * 0x6C = [Friends Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Friends-Service)

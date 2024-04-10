@@ -1,0 +1,88 @@
+Custom RMC service for armor items.
+
+| Method ID | Method Name |
+|-----------|-------------|
+| 1 | [GetTemplateArmor](#1-GetTemplateArmor) |
+| 2 | [GetPersonaArmorTiers](#2-GetPersonaArmorTiers) |
+| 3 | [SetPersonaArmorTiers](#3-SetPersonaArmorTiers) |
+
+# (1) GetTemplateArmor
+
+Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Armor-Service-GetTemplateArmor).
+
+## Request
+
+Empty request.
+
+## Response
+
+| Type | Name |
+|------|------|
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ArmorTier](#GR5_ArmorTier)> | _outArmorTiers |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ArmorInsert](#GR5_ArmorInsert)> | _outTemplateArmorInserts |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ArmorItem](#GR5_ArmorItem)> | _outTemplateArmorItems |
+
+# (2) GetPersonaArmorTiers
+
+## Request
+
+| Type | Name |
+|------|------|
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _inPersonaIDs |
+
+
+## Response
+
+| Type | Name |
+|------|------|
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ArmorTier](#GR5_ArmorTier)> | _outPersonaArmorTiers |
+
+# (3) SetPersonaArmorTiers
+
+## Request
+
+| Type | Name |
+|------|------|
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ArmorTier](#GR5_ArmorTier)> | _inPersonaArmorTiers |
+
+## Response
+
+| Type | Name |
+|------|------|
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service#gr5_inventorybag)> | _RemoveBagList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service#gr5_inventorybag)> | _InventoryBagList |
+
+# Types
+
+## GR5_ArmorTier
+
+| Type | Name |
+|------|------|
+| Uint32 | Id |
+| Uint8 | Type |
+| Uint8 | Tier |
+| Uint8 | ClassID |
+| Uint8 | UnlockLevel |
+| Uint8 | InsertSlots |
+| Uint32 | AssetKey |
+| Uint32 | ModifierListId |
+
+## GR5_ArmorInsert
+
+| Type | Name |
+|------|------|
+| Uint32 | Id |
+| Uint8 | Type |
+| Uint32 | AssetKey |
+| Uint32 | ModifierListID |
+| Uint8 | CharacterID |
+
+## GR5_ArmorItem
+
+| Type | Name |
+|------|------|
+| Uint32 | Id |
+| Uint8 | Type |
+| Uint32 | AssetKey |
+| Uint32 | ModifierListID |
+| Uint8 | CharacterID |

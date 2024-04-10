@@ -143,13 +143,13 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _InventoryBagSlotID |
+| Uint32 | _ScrapYardSlotId |
+| Uint32 | _ItemCount |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (10) BuyBackUserItem
 
@@ -157,13 +157,14 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _SlotID |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _BagSlotId |
+| Uint32 | _BagType |
 
 # (11) UpdateLobbyInventoryBag
 
@@ -171,13 +172,16 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _FromSlotID |
+| Uint32 | _ToSlotID |
+| Uint32 | _ItemCount |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [GR5_InventoryBagSlot](#GR5_InventoryBagSlot) | _FromSlot |
+| [GR5_InventoryBagSlot](#GR5_InventoryBagSlot) | _ToSlot |
 
 # (12) ReduceInventoryDurability
 
@@ -185,13 +189,13 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_DepletionSlot](#GR5_DepletionSlot)> | _DurabilityDepletionList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](#GR5_InventoryBag)> | _InventoryBagList |
 
 # (13) ApplyItem
 
@@ -199,13 +203,13 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _ApplyItemInventoryBagSlotID |
+| Uint32 | _TargetItemInventoryBagSlotID |
+| Uint32 | _TargetItemBagTypeID |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # (14) ExpireItems
 
@@ -213,13 +217,13 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _InventoryIdList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](#GR5_InventoryBag)> | _ExpiredItemList |
 
 # (15) RetrieveInventoryFromMailBag
 
@@ -227,13 +231,14 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_MailRetrievalRequest](#GR5_MailRetrievalRequest)> | retrievalList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | userItems |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBagSlot](#GR5_InventoryBagSlot)> | slots |
 
 # (16) GetAllDefaultLoadoutKits
 
@@ -241,15 +246,13 @@ Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/R
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_LoadoutKit](#GR5_LoadoutKit)> | _defaultLoadoutKitList |
 
 # (17) EquipPlayerWithLoadoutKit
 
@@ -257,13 +260,15 @@ Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/R
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _LoadoutKitID |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _UserItemVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](#GR5_InventoryBag)> | _InventoryBagVector |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\>> | weaponConfigurations |
 
 # (18) GetPersonaInventoryWithAddOns
 
@@ -271,13 +276,17 @@ Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/R
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _PersonaID |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _UserItemVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](#GR5_InventoryBag)> | _InventoryBagVector |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\>> | _PersonaArmorInserts |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\>> | _PersonaWeaponBridges |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\>> | _PersonaAbilityUpgrades |
 
 # (19) RemoveSlotFromInventory
 
@@ -285,13 +294,14 @@ Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/R
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _PersonaID |
+| Uint32 | _InventoryID |
+| Uint32 | _SlotID |
+| Uint32 | _BagTypeID |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty response.
 
 # Types
 
@@ -384,3 +394,36 @@ Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/R
 | Uint32 | m_FromDurability |
 | Uint32 | m_ToSlot |
 | Uint32 | m_ToBagType |
+
+## GR5_DepletionSlot
+
+| Type | Name |
+|------|------|
+| Uint32 | m_InventoryID |
+| Uint32 | m_ParentID |
+| Uint32 | m_Durability |
+
+## GR5_MailRetrievalRequest
+
+| Type | Name |
+|------|------|
+| Uint32 | m_InventoryId |
+| Uint32 | m_ToLobbySlot |
+
+## GR5_LoadoutKit
+
+| Type | Name |
+|------|------|
+| Uint32 | m_LoadoutKitID |
+| Uint32 | m_ClassID |
+| Uint32 | m_Weapon1ID |
+| Uint32 | m_Weapon2ID |
+| Uint32 | m_Weapon3ID |
+| Uint32 | m_Item1ID |
+| Uint32 | m_Item2ID |
+| Uint32 | m_Item3ID |
+| Uint32 | m_PowerID |
+| Uint32 | m_HelmetID |
+| Uint32 | m_ArmorID |
+| Uint32 | m_OasisDesc |
+| Uint32 | m_Flag |

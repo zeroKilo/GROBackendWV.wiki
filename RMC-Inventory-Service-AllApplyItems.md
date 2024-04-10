@@ -1,21 +1,21 @@
-# AllApplyItems
+# RMC Inventory Service AllApplyItems
 
-* [Request Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/AllApplyItems#request-packet-structure)
-* [Response Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/AllApplyItems#response-packet-structure)
-* [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/AllApplyItems#example-packet-exchange)
+* [Request Packet Structure](#request-packet-structure)
+* [Response Packet Structure](#response-packet-structure)
+* [Example Packet Exchange](#example-packet-exchange)
 
 ## Request Packet Structure
-`
 
-        None, empty request`
+Empty request.
 
 ## Response Packet Structure
-`
 
-        public List<ApplyItem> items = new List<ApplyItem>();`
+```cs
+public List<ApplyItem> items = new List<ApplyItem>();
+```
 
 ## Example Packet Exchange
-`
+
 
 	13/11/2019 13:50:32 : [UDP Main] received : 3F 31 32 ED 78 56 34 12 14 00 00 0F 8E 44 DB 13 16 08 50 05 A2 65 FD 2A 16 25 
 	13/11/2019 13:50:32 : [UDP Main] received : UDPPacket {
@@ -66,4 +66,4 @@
 	}
 
 	13/11/2019 13:50:32 : [RMC] Response Data Content : 
-	[RMCPacketResponseInventoryService_Method4]`
+	[RMCPacketResponseInventoryService_AllApplyItems]`

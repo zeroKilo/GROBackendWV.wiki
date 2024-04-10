@@ -1,4 +1,4 @@
-# RMC Inventory Service AllApplyItems
+# RMC Inventory Service GetAllApplyItems
 
 * [Request Packet Structure](#request-packet-structure)
 * [Response Packet Structure](#response-packet-structure)
@@ -66,4 +66,4 @@ public List<ApplyItem> items = new List<ApplyItem>();
 	}
 
 	13/11/2019 13:50:32 : [RMC] Response Data Content : 
-	[RMCPacketResponseInventoryService_AllApplyItems]`
+	[RMCPacketResponseInventoryService_GetAllApplyItems]`

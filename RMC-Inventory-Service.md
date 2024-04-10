@@ -1,22 +1,4 @@
-* 0x1 = [GetTemplateItems](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service-GetTemplateItems)
-* 0x2 = GetAllBoosts (cached)
-* 0x3 = GetAllConsumables (cached)
-* 0x4 = [GetAllApplyItems](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service-GetAllApplyItems) (cached)
-* 0x5 = GetUserInventory
-* 0x6 = GetUserInventoryByBagType
-* 0x7 = GetUserInventoryByInventoryIds
-* 0x8 = EquipLoadout
-* 0x9 = SellUserItem
-* 0xA = BuyBackUserItem
-* 0xB = UpdateLobbyInventoryBag
-* 0xC = ReduceInventoryDurability
-* 0xD = ApplyItem
-* 0xE = ExpireItems
-* 0xF = RetrieveInventoryFromMailBag
-* 0x10 = [GetAllDefaultLoadoutKits](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service-GetAllDefaultLoadoutKits) (cached)
-* 0x11 = EquipPlayerWithLoadoutKit
-* 0x12 = GetPersonaInventoryWithAddOns
-* 0x13 = RemoveSlotFromInventory
+Custom RMC service for game content/items use and management.
 
 | Method ID | Method Name |
 |-----------|-------------|

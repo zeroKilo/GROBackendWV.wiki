@@ -103,7 +103,7 @@ Empty request.
 |------|------|
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _UserItemVector |
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](#GR5_InventoryBag)> | _InventoryBagVector |
-|  | weaponConfigurations |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\>> | weaponConfigurations |
 
 # (7) GetUserInventoryByInventoryIds
 
@@ -111,13 +111,16 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _PersonaID |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _InventoryIdList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _UserItemVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](#GR5_InventoryBag)> | _InventoryBagVector |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\>> | weaponConfigurations |
 
 # (8) EquipLoadout
 

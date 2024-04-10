@@ -128,13 +128,14 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_SwapSlot](#GR5_SwapSlot)> | _SwapSlotList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](#GR5_InventoryBag)> | _RemoveBagList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](#GR5_InventoryBag)> | _InventoryBagList |
 
 # (9) SellUserItem
 
@@ -373,3 +374,13 @@ Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/R
 | Uint32 | InventoryID |
 | Uint32 | SlotID |
 | Uint32 | Durability |
+
+## GR5_SwapSlot
+
+| Type | Name |
+|------|------|
+| Uint32 | m_FromSlot |
+| Uint32 | m_FromBagType |
+| Uint32 | m_FromDurability |
+| Uint32 | m_ToSlot |
+| Uint32 | m_ToBagType |

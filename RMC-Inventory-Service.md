@@ -80,13 +80,13 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _PersonaIDList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _UserItemVector |
 
 # (6) GetUserInventoryByBagType
 
@@ -94,13 +94,16 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
+| Uint32 | _PersonaID |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _BagType |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](#GR5_UserItem)> | _UserItemVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](#GR5_InventoryBag)> | _InventoryBagVector |
+|  | weaponConfigurations |
 
 # (7) GetUserInventoryByInventoryIds
 
@@ -351,3 +354,19 @@ Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/R
 | Uint32 | m_DurabilityType |
 | Uint32 | m_Value1 |
 | Uint32 | m_Value2 |
+
+## GR5_InventoryBag
+
+| Type | Name |
+|------|------|
+| Uint32 | m_PersonaID |
+| Uint32 | m_InventoryBagType |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBagSlot](#GR5_InventoryBagSlot)> | m_InventoryBagSlotVector |
+
+## GR5_InventoryBagSlot
+
+| Type | Name |
+|------|------|
+| Uint32 | InventoryID |
+| Uint32 | SlotID |
+| Uint32 | Durability |

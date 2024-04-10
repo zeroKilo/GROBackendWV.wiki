@@ -1,21 +1,21 @@
-# Inventory Method 1
+# Inventory GetTemplateItems
 
-* [Request Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/Inventory-Method1#request-packet-structure)
-* [Response Packet Structure](https://github.com/zeroKilo/GROBackendWV/wiki/Inventory-Method1#response-packet-structure)
-* [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/Inventory-Method1#example-packet-exchange)
+* [Request Packet Structure](#request-packet-structure)
+* [Response Packet Structure](#response-packet-structure)
+* [Example Packet Exchange](#example-packet-exchange)
 
 ## Request Packet Structure
-`
 
-        None, empty request`
+Empty request.
 
 ## Response Packet Structure
-`
 
-        public List<TemplateItem> items = new List<TemplateItem>();`
+```cs
+public List<TemplateItem> items = new List<TemplateItem>();
+```
 
 ## Example Packet Exchange
-`
+
 
 	13/11/2019 13:50:30 : [UDP Main] received : 3F 31 32 ED 78 56 34 12 10 00 00 0F 8E 44 DB 13 16 0C 50 05 A2 60 FD 2A 16 20 
 	13/11/2019 13:50:30 : [UDP Main] received : UDPPacket {
@@ -66,4 +66,4 @@
 	}
 
 	13/11/2019 13:50:30 : [RMC] Response Data Content : 
-	[RMCPacketResponseInventoryService_Method1]`
+	[RMCPacketResponseInventoryService_GetTemplateItems]

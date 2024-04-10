@@ -1,6 +1,6 @@
 # Inventory Service Methods
 
-* 0x1 = [CallGetTemplateItem](https://github.com/zeroKilo/GROBackendWV/wiki/Inventory-Method1)
+* 0x1 = [GetTemplateItems](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service-GetTemplateItems)
 * 0x2 = CallGetAllBoosts (cached)
 * 0x3 = CallGetAllConsumables (cached)
 * 0x4 = [CallAllApplyItems](https://github.com/zeroKilo/GROBackendWV/wiki/AllApplyItems) (cached)
@@ -19,3 +19,4 @@
 * 0x11 = CallEquipPlayerWithLoadoutKit
 * 0x12 = unused
 * 0x13 = unused
+

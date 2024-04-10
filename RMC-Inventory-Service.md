@@ -66,15 +66,13 @@ Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/R
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ApplyItem](#GR5_ApplyItem)> | _ApplyItemList |
 
 # (5) GetUserInventory
 
@@ -341,3 +339,15 @@ Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/R
 | Uint32 | m_Value1 |
 | Uint32 | m_Value2 |
 | [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | m_Name |
+
+## GR5_ApplyItem
+
+| Type | Name |
+|------|------|
+| Uint32 | m_ItemID |
+| Uint32 | m_AssetKey |
+| Uint32 | m_ApplyItemType |
+| Uint32 | m_ItemType |
+| Uint32 | m_DurabilityType |
+| Uint32 | m_Value1 |
+| Uint32 | m_Value2 |

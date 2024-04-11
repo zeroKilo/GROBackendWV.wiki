@@ -1,23 +1,3 @@
-* 0x1 = CreatePersona
-* 0x2 = ChangePersonaName
-* 0x3 = GetPersonaProfiles
-* 0x4 = GetCharacterProfiles
-* 0x5 = AddToPersonaIGC
-* 0x6 = AddToCharacterPEC
-* 0x7 = SetAvatarPortrait
-* 0x8 = SetAvatarDecorator
-* 0x9 = UpdateGhostRank
-* 0xA = PostMatchUpdate
-* 0xB = WhoIsByName
-* 0xC = WhoIsByID
-* 0xD = InspectByName
-* 0xE = InspectByID
-* 0xF = GetAllFaceSkinTones
-* 0x10 = SetPlayerFaceSkinTone
-* 0x11 = RetrieveOfflineNotifications
-* 0x12 = [GetProfileData](https://github.com/zeroKilo/GROBackendWV/wiki/GetProfileData)
-* 0x13 - CreatePersonaBatch
-
 Custom RMC service for player profile data management.
 
 | Method ID | Method Name |
@@ -277,6 +257,8 @@ Empty request.
 Empty request.
 
 ## Response
+
+Example data is available [here](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Profile-Service-GetProfileData).
 
 | Type | Name |
 |------|------|

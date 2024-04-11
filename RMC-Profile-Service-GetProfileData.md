@@ -6,18 +6,18 @@ This packet loads your profile data and character data.
 * [Example Packet Exchange](https://github.com/zeroKilo/GROBackendWV/wiki/GetProfileData#example-packet-exchange)
 
 ## Request Packet Structure
-`
 
-        None, empty request;`
+Empty request.
 
 ## Response Packet Structure
-`
 
-        public UnknownClass unk1 = new UnknownClass();//todo, define these structs in the wiki
-        public List<Character> chars = new List<Character>();`
+```cs
+public UnknownClass unk1 = new UnknownClass();//todo, define these structs in the wiki
+public List<Character> chars = new List<Character>();
+```
 
 ## Example Packet Exchange
-`
+
 
 	13/11/2019 13:50:29 : [UDP Main] received : 3F 31 32 ED 78 56 34 12 08 00 00 0F 8E 44 DB 13 18 34 50 05 A2 73 FD 2A 16 55 
 	13/11/2019 13:50:29 : [UDP Main] received : UDPPacket {
@@ -68,4 +68,4 @@ This packet loads your profile data and character data.
 	}
 
 	13/11/2019 13:50:29 : [RMC] Response Data Content : 
-	[RMCPacketResponsePlayerProfileService_Method18]`
+	[RMCPacketResponsePlayerProfileService_GetProfileData]

@@ -1,31 +1,6 @@
-The original method/data field names for this service are not available. Only the request cals actually used by GRO had associated names.
+Custom RMC service for ops management.
 
-* 0x1 = unused
-* 0x2 = unused
-* 0x3 = unused
-* 0x4 = unused
-* 0x5 = unused
-* 0x6 = unused
-* 0x7 = unused
-* 0x8 = SetAccountsEffectiveTime
-* 0x9 = unused
-* 0xA = unused
-* 0xB = MuteChatChannel
-* 0xC = unused
-* 0xD = unused
-* 0xE = unused
-* 0xF = unused
-* 0x10 = unused
-* 0x11 = unused
-* 0x12 = unused
-* 0x13 = GetAllOperatorVariables
-* 0x14 = unused
-* 0x15 = unused
-* 0x16 = unused
-* 0x17 = GetAllPriorityBroadcasts
-* 0x18 = unused
-* 0x19 = unused
-* 0x1A = unused
+The original method/data field names for this service are unavailable. Only the request calls actually used by GRO had associated names.
 
 | Method ID | Method Name |
 |-----------|-------------|
@@ -174,15 +149,11 @@ The original method/data field names for this service are not available. Only th
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GROPS_AccountEffectiveTime](#GROPS_AccountEffectiveTime)> | accEffectiveTimeVec |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty response.
 
 # (9) Unknown
 
@@ -222,15 +193,11 @@ The original method/data field names for this service are not available. Only th
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GROPS_ChatMuteUser](#GROPS_ChatMuteUser)> | userMutes |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty response.
 
 # (12) Unknown
 
@@ -348,17 +315,13 @@ The original method/data field names for this service are not available. Only th
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_OperatorVariable](#GR5_OperatorVariable)> | opVars |
 
 # (20) Unknown
 
@@ -412,17 +375,13 @@ The original method/data field names for this service are not available. Only th
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PriorityBroadcast](#GR5_PriorityBroadcast)> | prioBroadcasts |
 
 # (24) Unknown
 
@@ -474,16 +433,35 @@ The original method/data field names for this service are not available. Only th
 
 # Types
 
-## 
+## GROPS_AccountEffectiveTime
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Uint32 | unkUint1 |
+| Uint32 | unkUint2 |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | unkStr |
 
-## 
+## GROPS_ChatMuteUser
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Uint32 | unk1 |
+| Uint32 | unk2 |
+| Uint32 | unk3 |
+| Uint32 | unk4 |
+
+## GR5_OperatorVariable
+
+| Type | Name |
+|------|------|
+| Uint32 | m_Id |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | m_Value |
+
+## GR5_PriorityBroadcast
+
+| Type | Name |
+|------|------|
+| Uint32 | unkUint1 |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | unkStr |
+| Uint32 | unkUint2 |
+| Uint32 | unkUint3 |

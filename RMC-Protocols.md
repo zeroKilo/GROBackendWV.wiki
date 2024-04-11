@@ -54,7 +54,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x72 = [Statistics Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Statistics-Service)
 * 0x73 = [Achievements Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Achievements-Service)
 * 0x74 = [Progression Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Progression-Service)
-* 0x75 = [AMM DBG Telemetry Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-AMM-DBG-Telemetry-Service)
+* 0x75 = [DBG Telemetry Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-DBG-Telemetry-Service)
 * 0x76 = [Reward Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Reward-Service)
 * 0x77 = [Store Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Store-Service)
 * 0x79 = [Advertisement Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Advertisement-Service-Methods)

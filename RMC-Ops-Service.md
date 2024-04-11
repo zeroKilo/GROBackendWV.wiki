@@ -20,16 +20,16 @@ Only the request calls actually used by GRO had associated names, the rest is as
 | 12 | [GetChatChannelMutes](#12-GetChatChannelMutes) |
 | 13 | [Unknown](#13-Unknown) |
 | 14 | [GetInventory](#14-GetInventory) |
-| 15 | [Unknown](#15-Unknown) |
+| 15 | [GetChatRoomDetails](#15-GetChatRoomDetails) |
 | 16 | [Unknown](#16-Unknown) |
-| 17 | [Unknown](#17-Unknown) |
-| 18 | [Unknown](#18-Unknown) |
+| 17 | [SetProtocolLogLevels](#17-SetProtocolLogLevels) |
+| 18 | [GetProtocolLogLevels](#18-GetProtocolLogLevels) |
 | 19 | [GetAllOperatorVariables](#19-GetAllOperatorVariables) |
 | 20 | [Unknown](#20-Unknown) |
 | 21 | [Unknown](#21-Unknown) |
 | 22 | [Unknown](#22-Unknown) |
 | 23 | [GetAllPriorityBroadcasts](#23-GetAllPriorityBroadcasts) |
-| 24 | [Unknown](#24-Unknown) |
+| 24 | [SetPriorityBroadcasts](#24-SetPriorityBroadcasts) |
 | 25 | [Unknown](#25-Unknown) |
 | 26 | [Unknown](#26-Unknown) |
 
@@ -227,21 +227,17 @@ Empty request.
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_UserItem](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service#GR5_UserItem)> | userItems |
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_InventoryBag](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service#gr5_inventorybag)> | inventoryBags |
 
-# (15) Unknown
+# (15) GetChatRoomDetails
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GROPS_ChatRoomDetails](#GROPS_ChatRoomDetails)> | chatRoomDetailsVec |
 
 # (16) Unknown
 
@@ -249,47 +245,36 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | unkUints |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | unkStr |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty response.
 
-# (17) Unknown
+# (17) SetProtocolLogLevels
 
 ## Request
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GROPS_ProtocolLogLevel](#GROPS_ProtocolLogLevel)> | logLevels |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty response.
 
-# (18) Unknown
+# (18) GetProtocolLogLevels
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GROPS_ProtocolLogLevel](#GROPS_ProtocolLogLevel)> | logLevels |
 
 # (19) GetAllOperatorVariables
 
@@ -307,33 +292,21 @@ Empty request.
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty response.
 
 # (21) Unknown
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty response.
 
 # (22) Unknown
 
@@ -341,15 +314,11 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, Uint32> | unkMap |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty response.
 
 # (23) GetAllPriorityBroadcasts
 
@@ -363,21 +332,18 @@ Empty request.
 |------|------|
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PriorityBroadcast](#GR5_PriorityBroadcast)> | prioBroadcasts |
 
-# (24) Unknown
+# (24) SetPriorityBroadcasts
 
 ## Request
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Uint32 | unkUint |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PriorityBroadcast](#GR5_PriorityBroadcast)> | unk |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty response.
 
 # (25) Unknown
 
@@ -385,15 +351,12 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Uint32 | unkUint |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[UnkOpsType3](#UnkOpsType3)> | unkType3Vec |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty response.
 
 # (26) Unknown
 
@@ -401,15 +364,15 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | unkStr1 |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | unkStr2 |
+| [UnkOpsType4](#UnkOpsType4) | unkType4 |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Bool | result |
 
 # Types
 
@@ -510,9 +473,38 @@ Empty request.
 | Uint8 | unkByte |
 | Uint32 | unkUint2 |
 
-## 
+## GROPS_ChatRoomDetails
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Uint32 | unkUint1 |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | unkStr |
+| Uint8 | unkByte1 |
+| Uint8 | unkByte2 |
+| Uint32 | unkUint2 |
+
+## GROPS_ProtocolLogLevel
+
+| Type | Name |
+|------|------|
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | unkStr |
+| Uint32 | unkUint |
+
+## UnkOpsType3
+
+| Type | Name |
+|------|------|
+| Uint32 | unkUint |
+| Uint8 | unkByte |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | unkStr |
+
+## UnkOpsType4
+
+| Type | Name |
+|------|------|
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | unkStr1 |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | unkStr2 |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | unkStr3 |
+| Uint32 | unkUint |
+| Float | unkFloat |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | unkStr4 |

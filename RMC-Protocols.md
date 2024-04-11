@@ -63,7 +63,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x7C = [Tracking Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Tracking-Service)
 * 0x7D = [Unlock Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Unlock-Service)
 * 0x7E = [Avatar Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Avatar-Service)
-* 0x7F = [Weapon Proficiency Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Weapon-Proficiency-Service-Methods)
+* 0x7F = [Weapon Proficiency Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Weapon-Proficiency-Service)
 * 0x80 = [Ops Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Ops-Protocol-Service-Methods)
 * 0x81 = [Profiler Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Profiler-Service-Methods)
 * 0x82 = [Server Info Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Server-Info-Service-Methods)

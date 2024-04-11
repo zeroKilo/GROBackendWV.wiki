@@ -1,20 +1,3 @@
-* 0x1 = GetSelectedPlayerAchievements
-* 0x2 = GetAllPlayerAchievements
-* 0x3 = GetSelectedPlayerAchievementGroups
-* 0x4 = GetAllPlayerAchievementGroups
-* 0x5 = GetSelectedAchievements
-* 0x6 = GetAllAchievements (cached)
-* 0x7 = GetSelectedAchievementGroups
-* 0x8 = GetAllAchievementGroups (cached)
-* 0x9 = GetAllBaseAchievementData (cached)
-* 0xA = FlagPlayerAchievements
-* 0xB = GetPlayerAchievementsByID
-* 0xC = UpdatePlayerAchievementProgress
-* 0xD = GetPinnedAchievements
-* 0xE = PinAchievements
-* 0xF = UnpinAchievements
-* 0x10 = ClearPinnedAchievements
-
 Custom RMC service for player achievements.
 
 | Method ID | Method Name |

@@ -45,7 +45,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x68 = [Armor Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Armor-Service)
 * 0x69 = [Inventory Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service)
 * 0x6A = [Loot Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Loot-Service)
-* 0x6B = [Weapon Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Weapon-Service-Methods)
+* 0x6B = [Weapon Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Weapon-Service)
 * 0x6C = [Friends Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Friends-Service)
 * 0x6E = [Chat Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Chat-Service)
 * 0x6F = [Mission Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Mission-Service)

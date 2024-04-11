@@ -25,31 +25,25 @@ Custom RMC service for player achievements.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _AchievementIDList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PlayerAchievement](#GR5_PlayerAchievement)> | _AchievementList |
 
 # (2) GetAllPlayerAchievements
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PlayerAchievement](#GR5_PlayerAchievement)> | _AchievementList |
 
 # (3) GetSelectedPlayerAchievementGroups
 
@@ -57,31 +51,25 @@ Custom RMC service for player achievements.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _AchievementGroupIDList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PlayerAchievementGroup](#GR5_PlayerAchievementGroup)> | _AchievementGroupList |
 
 # (4) GetAllPlayerAchievementGroups
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PlayerAchievementGroup](#GR5_PlayerAchievementGroup)> | _AchievementGroupList |
 
 # (5) GetSelectedAchievements
 
@@ -89,31 +77,25 @@ Custom RMC service for player achievements.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _AchievementIDList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_Achievement](#GR5_Achievement)> | _AchievementList |
 
 # (6) GetAllAchievements
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_Achievement](#GR5_Achievement)> | _AchievementList |
 
 # (7) GetSelectedAchievementGroups
 
@@ -121,47 +103,39 @@ Custom RMC service for player achievements.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _AchievementGroupIDList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_AchievementGroup](#GR5_AchievementGroup)> | _AchievementGroupList |
 
 # (8) GetAllAchievementGroups
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_AchievementGroup](#GR5_AchievementGroup)> | _AchievementGroupList |
 
 # (9) GetAllBaseAchievementData
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_Achievement](#GR5_Achievement)> | _AchievementList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_AchievementGroup](#GR5_AchievementGroup)> | _AchievementGroupList |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_AchievementCategory](#GR5_AchievementCategory)> | _AchievementCategoryList |
 
 # (10) FlagPlayerAchievements
 
@@ -169,15 +143,13 @@ Custom RMC service for player achievements.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_FlagPlayerAchievement](#GR5_FlagPlayerAchievement)> | _FlagPlayerAchievementList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PlayerInstancedStatisticsBlock](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Statistics-Service#gr5_playerinstancedstatisticsblock)> | _NewPlayerInstancedStatisticsVector |
 
 # (11) GetPlayerAchievementsByID
 
@@ -185,47 +157,35 @@ Custom RMC service for player achievements.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _PersonaIDList |
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_FlagPlayerAchievement](#GR5_FlagPlayerAchievement)> | _FlagPlayerAchievementList |
 
 # (12) UpdatePlayerAchievementProgress
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty response.
 
 # (13) GetPinnedAchievements
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _PinnedAchievementList |
 
 # (14) PinAchievements
 
@@ -233,15 +193,11 @@ Custom RMC service for player achievements.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _AchievementsToBePinnedList |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty response.
 
 # (15) UnpinAchievements
 
@@ -249,51 +205,90 @@ Custom RMC service for player achievements.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | _AchievementsToBeUnpinnedList |
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+
+Empty response.
 
 # (16) ClearPinnedAchievements
 
 ## Request
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty request.
 
 ## Response
 
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
+Empty response.
 
 # Types
 
-## 
+## GR5_PlayerAchievement
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Uint32 | m_ID |
+| Uint32 | m_DateTime |
 
-## 
-
-| Type | Name |
-|------|------|
-|  |  |
-|  |  |
-
-## 
+## GR5_PlayerAchievementGroup
 
 | Type | Name |
 |------|------|
+| Uint32 | m_ID |
+| Uint32 | m_DateTime |
+
+## GR5_Achievement
+
+| Type | Name |
+|------|------|
+| Uint32 | m_ID |
+| Uint32 | m_Category |
+| Uint32 | m_SubCategory |
+| Uint32 | m_Flags |
+| Uint32 | m_Level |
+| Uint32 | m_AchievementPoints |
+| Uint32 | m_Icon |
+| [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | m_Expression |
+| Uint32 | m_OasisNameID |
+| Uint32 | m_OasisDescriptionID |
+| Uint32 | m_StartDate |
+| Uint32 | m_EndDate |
+| Uint8 | m_MinLevel |
+| Uint8 | m_MaxLevel |
+| Uint8 | m_CommandoRequired |
+| Uint8 | m_ReconRequired |
+| Uint8 | m_SpecialistRequired |
+| Uint8 | m_MinPartySize |
+| Uint32 | m_AchievementGroupID |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | m_RewardIDVector |
+
+## GR5_AchievementGroup
+
+| Type | Name |
+|------|------|
+|  | m_ID |
 |  |  |
-|  |  |
+
+## GR5_AchievementCategory
+
+| Type | Name |
+|------|------|
+| Uint32 | m_ID |
+| Uint32 | m_Category |
+| Uint32 | m_SubCategory |
+| Uint32 | m_Flags |
+| Uint32 | m_AchievementPoints |
+| Uint32 | m_Icon |
+| Uint32 | m_OasisNameID |
+| Uint32 | m_OasisDescriptionID |
+| Uint32 | m_ParentGroupID |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | m_AchievementIDVector |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | m_RewardIDVector |
+
+## GR5_FlagPlayerAchievement
+
+| Type | Name |
+|------|------|
+| Uint32 | m_PlayerID |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | m_AchievementIDVector |

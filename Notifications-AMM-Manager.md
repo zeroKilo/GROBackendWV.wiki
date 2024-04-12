@@ -40,3 +40,5 @@
 - param1 is matchRequestID
 - param2 is used
 - paramString is used
+
+Triggers `e_AMMEvent_MatchMade` handler in `AI_GameSessionModel::OnBusEvent` (AI.dll).

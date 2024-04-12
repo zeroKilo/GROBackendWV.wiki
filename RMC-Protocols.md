@@ -1,10 +1,6 @@
-RMC protocol IDs from different _Ghost Recon_ binaries:
+RMC protocols for RDV communication across different GR games.
 
-* `Ghost Recon Online (GRO)`
-* `Ghost Recon Phantoms (GRP)`
-* `Ghost Recon Future Soldier (GRFS)`
-
-# GRO
+# Ghost Recon Online
 
 | Protocol ID | Service | Type |
 |---|---|---|
@@ -85,7 +81,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 | 0x138F | [Overlord Challenge Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Challenge-Service) | Custom |
 | 0x1390 | [Overlord Dare Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Dare-Service) | Custom |
 
-# GRP
+# Ghost Recon Phantoms
 
 * 0x3 = [NAT Traversal Service/NAT Traversal Relay Service](https://github.com/zeroKilo/GROBackendWV/wiki/NAT-Traversal-Relay-Service)
 * 0xA = Authentication Service
@@ -145,7 +141,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x90 = **Camo Service** (GRP-only)
 * 0x138A = [Overlord News Protocol Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-News-Protocol-Service-Methods)
 
-# GRFS
+# Ghost Recon Future Soldier
 
 * 0x3 = [NAT Traversal Service/NAT Traversal Relay Service](https://github.com/zeroKilo/GROBackendWV/wiki/NAT-Traversal-Relay-Service)
 * 0xA = Authentication Service

@@ -79,7 +79,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x138B = [Overlord Core Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Core-Service)
 * 0x138C = [Overlord Extra Content Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Extra-Content-Service)
 * 0x138D = [Overlord Friends Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Friends-Service)
-* 0x138E = [Overlord Awards Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Awards-Protocol-Service-Methods)
+* 0x138E = [Overlord Awards Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Awards-Service)
 * 0x138F = [Overlord Challenge Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Challenge-Protocol-Service-Methods)
 * 0x1390 = Overlord Dare Service
 

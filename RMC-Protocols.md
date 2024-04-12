@@ -70,7 +70,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x83 = [Leaderboard Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Leaderboard-Service)
 * 0x85 = [PvE Archetype Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-PvE-Archetype-Service)
 * 0x86 = [Inbox Message Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inbox-Message-Service)
-* 0x87 = [Profanity Filter Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Profanity-Filter-Service-Methods)
+* 0x87 = [Profanity Filter Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Profanity-Filter-Service)
 * 0x89 = [Ability Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Ability-Service-Methods)
 * 0x8B = [Survey Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Survey-Service-Methods)
 * 0x1388 = Leaderboard Service

@@ -74,22 +74,23 @@ Empty request.
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-
+| Uint32 | Id |
+| Uint8 | ClassID |
+| Uint32 | ModifierListID |
+| Uint32 | Type |
+| Uint32 | AssetKey |
 
 ## GR5_PersonaAbilityUpgrade
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Uint32 | AbilityId |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_AbilityUpgradeSlot](#GR5_AbilityUpgradeSlot)> | Upgrades |
 
-## 
+## GR5_AbilityUpgradeSlot
 
 | Type | Name |
 |------|------|
-|  |  |
-|  |  |
+| Uint32 | UpgradeID |
+| Uint32 | Durability |
+| Uint8 | SlotID |

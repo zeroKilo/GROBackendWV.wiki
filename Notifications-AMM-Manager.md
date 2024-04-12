@@ -26,7 +26,7 @@
 ## 1002 : 8 - RDV_E_AMM_EVENT_PARTYLEADERTIMEDOUTSEARCH
 - param1 is used
 - param2 is sessionID
-## 1002 : 9 - Unknown
+## 1002 : 9 - RDV_E_AMM_EVENT_SESSIONRESTARTDS
 - param1 is used
 - param2 is used
 - paramString is used

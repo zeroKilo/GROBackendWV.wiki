@@ -66,7 +66,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x7F = [Weapon Proficiency Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Weapon-Proficiency-Service)
 * 0x80 = [Ops Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Ops-Service)
 * 0x81 = [Profiler Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Profiler-Service)
-* 0x82 = [Server Info Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Server-Info-Service-Methods)
+* 0x82 = [Server Info Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Server-Info-Service)
 * 0x83 = [Leaderboard Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Leaderboard-Service-Methods)
 * 0x85 = [PvE Archetype Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-PvE-Archetype-Service-Methods)
 * 0x86 = [Inbox Message Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inbox-Message-Service)

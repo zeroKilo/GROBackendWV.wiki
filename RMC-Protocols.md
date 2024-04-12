@@ -74,7 +74,7 @@ RMC protocol IDs from different _Ghost Recon_ binaries:
 * 0x89 = [Ability Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Ability-Service)
 * 0x8B = [Survey Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Survey-Service)
 * 0x1388 = [Overlord Leaderboard Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Leaderboard-Service)
-* 0x1389 = [RPNE Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-RPNE-Protocol-Service-Methods)
+* 0x1389 = [Overlord RPNE Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-RPNE-Service)
 * 0x138A = [Overlord News Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-News-Service)
 * 0x138B = [Overlord Core Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Overlord-Core-Protocol-Service-Methods)
 * 0x138C = [Extra Content Service](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Extra-Content-Protocol-Service-Methods)

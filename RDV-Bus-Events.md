@@ -194,69 +194,69 @@ Menu UI events are processed by `RDV_cl_RDVUIModel::OnBusEvent`, updates are cal
 # Model IDs
 
 These are processed by `::OnBusEvent` and other processors:
-
-
-	00 = UnknownModel00
-	01 = UserModel
-	02 = ChatModel
-	03 = GameSessionModel
-	04 = InGameSessionModel
-	05 = GameStatsStore
-	06 = AchievementsModel
-	07 = ProfileModel
-	08 = FriendsModel
-	09 = PartyModel
-	0A = AMMModel
-	0B = AMMHostModel
-	0C = StatisticsModel
-	0D = AchievementsHostModel
- 	0E = InventoryModel
- 	0F = LootModel
-	10 = WeaponsModel
-	11 = StoreModel
-	12 = AdvertisementModel
-	13 = SkillsModel
-	14 = LoadoutModel
-	15 = TrackingModel
- 	16 = UnlockModel
-	17 = UnitTestModel
-	18 = AvatarModel
-	19 = RewardModel
-	1A = ErrorModel
-	1B = ConsumableModel
-	1C = BoostModel
-	1D = ArmorModel
-	1E = MissionModel
-	1F = InGameMenuManager
-	20 = CharacterSelectionModel
-	21 = WeaponCustomizeHelper
-	22 = ArmorCustomizeHelper
-	23 = AbilityCustomizeHelper
-	24 = DataProviderModel
-	25 = ProtocolPrototypeModel
-	26 = ChatStatsStore
-	27 = UISocialManager
-	28 = ApplyItemModel
-	29 = OperatorVariablesModel
-	2A = LeaderboardModel
-	2B = WeaponProficiencyModel
-	2C = ProfilerModel
-	2D = ProgressionModel
-	2E = UnknownModel2E
-	2F = AnnouncementModel
-	30 = ServerInfoModel
-	31 = RDVUIModel
-	32 = RDVTransactionModel
-	33 = PveArchetypeModel
-	34 = UIMissionManager
-	35 = UIVivoxManager
-	36 = UINotificationCounter
-	37 = InboxMessageModel
-	38 = UIInboxManager
-	39 = ProfanityFilterModel and SurveyModel (weird)
-	3A = InspectPlayerModel
- 	3B = AbilityModel
-	3C = UIHomePageManager
-	3D = ClientErrorManager
-	3E = UnknownModel3E
-	3F = NewsModel
+| Model ID | Model name |
+|---|---|
+| 0 | UnknownModel0 |
+| 1 | UserModel |
+| 2 | ChatModel |
+| 3 | GameSessionModel |
+| 4 | InGameSessionModel |
+| 5 | GameStatsStore |
+| 6 | AchievementsModel |
+| 7 | ProfileModel |
+| 8 | FriendsModel |
+| 9 | PartyModel |
+| 10 | AMMModel |
+| 11 | AMMHostModel |
+| 12 | StatisticsModel |
+| 13 | AchievementsHostModel |
+| 14 | InventoryModel |
+| 15 | LootModel |
+| 16 | WeaponsModel |
+| 17 | StoreModel |
+| 18 | AdvertisementModel |
+| 19 | SkillsModel |
+| 20 | LoadoutModel |
+| 21 | TrackingModel |
+| 22 | UnlockModel |
+| 23 | UnitTestModel |
+| 24 | AvatarModel |
+| 25 | RewardModel |
+| 26 | ErrorModel |
+| 27 | ConsumableModel |
+| 28 | BoostModel |
+| 29 | ArmorModel |
+| 30 | MissionModel |
+| 31 | InGameMenuManager |
+| 32 | CharacterSelectionModel |
+| 33 | WeaponCustomizeHelper |
+| 34 | ArmorCustomizeHelper |
+| 35 | AbilityCustomizeHelper |
+| 36 | DataProviderModel |
+| 37 | ProtocolPrototypeModel |
+| 38 | ChatStatsStore |
+| 39 | UISocialManager |
+| 40 | ApplyItemModel |
+| 41 | OperatorVariablesModel |
+| 42 | LeaderboardModel |
+| 43 | WeaponProficiencyModel |
+| 44 | ProfilerModel |
+| 45 | ProgressionModel |
+| 46 | UnknownModel46 |
+| 47 | AnnouncementModel |
+| 48 | ServerInfoModel |
+| 49 | RDVUIModel |
+| 50 | RDVTransactionModel |
+| 51 | PveArchetypeModel |
+| 52 | UIMissionManager |
+| 53 | UIVivoxManager |
+| 54 | UINotificationCounter |
+| 55 | InboxMessageModel |
+| 56 | UIInboxManager |
+| 57 | ProfanityFilterModel/SurveyModel |
+| 58 | InspectPlayerModel |
+| 59 | AbilityModel |
+| 60 | UIHomePageManager |
+| 61 | ClientErrorManager |
+| 62 | UnknownModel62 |
+| 63 | NewsModel |

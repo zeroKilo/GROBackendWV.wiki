@@ -655,6 +655,29 @@ Empty response.
 | Uint32 | m_Status |
 | Uint32 | m_TransactionType |
 
+### Transaction type
+Based on associated RMC requests (see [Store notifications](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Store-Manager)).
+
+| ID | Transaction type |
+|---|---|
+| 0 | CompleteBuyItem |
+| 1 | CompleteBuyWeaponAndAttachComponents |
+| 2 | CompleteBuyAndAttachComponents |
+| 3 | CompleteBuyAndRepairItem |
+| 4 | CompleteBuyAbilityWithUpgrades |
+| 5 | CompleteBuyAndAttachUpgrades |
+| 6 | CompleteBuyArmourAndAttachInserts |
+| 7 | CompleteBuyAndAttachInserts |
+
+### Transaction status
+Based on RMC handlers for transaction completion.
+
+| ID | Transaction status |
+|---|---|
+| 0 | New |
+| 1 | Initiated |
+| 2 | Completed |
+
 ## GR5_SingleCartItem
 
 | Type | Name |

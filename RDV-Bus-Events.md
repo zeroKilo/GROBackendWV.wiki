@@ -246,7 +246,7 @@ These are processed by `::OnBusEvent` and other processors:
 | 47 | AnnouncementModel |
 | 48 | ServerInfoModel |
 | 49 | RDVUIModel |
-| 50 | RDVTransactionModel |
+| 50 | [RDVTransactionModel](https://github.com/zeroKilo/GROBackendWV/wiki/RDV-Transaction-Model) |
 | 51 | PveArchetypeModel |
 | 52 | UIMissionManager |
 | 53 | UIVivoxManager |

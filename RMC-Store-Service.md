@@ -677,6 +677,7 @@ Based on RMC handlers for transaction completion.
 | 0 | New |
 | 1 | Initiated |
 | 2 | Completed |
+| 3 | Repair pending |
 
 ## GR5_SingleCartItem
 

@@ -1,5 +1,7 @@
 This AI.dll model emits [bus events](https://github.com/zeroKilo/GROBackendWV/wiki/RDV-Bus-Events) for `RDVUIModel` dispatched in RDV.dll to intiate an RDV transaction consisting of one or more RMC requests.
 
+These events are typically emitted from `::OnEvent` Fire event handlers of AI.dll menus, widgets and other UI elements.
+
 # Events
 
 The event IDs assigned by `RDVTransactionModel` (AI.dll) map to `RDV_cl_RDVUIModel::UpdateUIOnEvent` handler (RDV.dll).

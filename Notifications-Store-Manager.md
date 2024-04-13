@@ -2,8 +2,8 @@
 `Type : Subtype`
 
 ## 1022 : 1 - CompleteTransaction
-- param1 is itemId (not always used depending on transaction type)
-- param2 is transactionId
+- param1 is `itemId` (used for transaction types 0, 1, 2, 4, 6)
+- param2 is `transactionId`
 
 Emits bus event `17:15` (`modelId:eventId`). Handled by:
 - `AI_RDVTransactionModel`

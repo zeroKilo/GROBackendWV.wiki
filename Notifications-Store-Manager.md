@@ -10,9 +10,9 @@ Emits bus event `17:15` (`modelId:eventId`). Handled by:
 - `AI_StorePage`
 
 ## 1022 : 2 - Unknown
-- param1 is used
+- param1 is busEventId
 - param2 is used
-- param3 is used
+- param3 is transactionId
 
 Emits 2 bus events (`modelId:eventId`):
 - `17:16`

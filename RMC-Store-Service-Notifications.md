@@ -1,6 +1,6 @@
 # RMC Store Service Notifications
 
-Notifications are identified by the pair of `Type : Subtype`.
+[Notifications](https://github.com/kinnay/NintendoClients/wiki/Notification-Protocol) are identified by the pair of `Type : Subtype`.
 
 Similarly, [bus events](https://github.com/zeroKilo/GROBackendWV/wiki/RDV-Bus-Events) are identified with `modelId : eventId`.
 

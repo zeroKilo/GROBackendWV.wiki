@@ -46,6 +46,15 @@ Triggers [GetUserInventoryByInventoryIds](https://github.com/zeroKilo/GROBackend
 - param3 is `amorTierId`/`abilityUpgradeId` (if applicable)
 - paramString is `durability`
 
+### Emitted bus events
+
+- `14:5-11` (one of)
+
+### Listeners
+- `AI_InventoryPage` (`14:5`)
+- `AI_ExpiryWidget` (`14:5`)
+- `AI_CharacterSelectionModel` (`14:9-11`)
+
 ## 1011 : 4 - LoadoutItemChanged
 
 ### Notification format

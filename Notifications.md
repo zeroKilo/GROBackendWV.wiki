@@ -15,7 +15,12 @@ The string parameter is stored as following:
 * `WORD size //including /0 terminator`
 * `CHAR[] string; //including /0 terminator`
 
-## Notification Types and Handlers 
+## Notification Types and Handlers
+
+
+[Notifications](https://github.com/kinnay/NintendoClients/wiki/Notification-Protocol) are identified by the pair of `Type : Subtype`.
+
+Similarly, [bus events](https://github.com/zeroKilo/GROBackendWV/wiki/RDV-Bus-Events) are identified with `modelId : eventId`.
 
 * 4
   - [Party Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Party-Manager)

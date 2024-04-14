@@ -59,4 +59,4 @@ The string parameter is stored as following:
     - [Inbox Message Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Inbox-Message-Manager)
 * 1022
     - [Player Profile Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Player-Profile-Manager)
-    - [Store Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Store-Manager)
+    - [Store Manager](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Store-Service-Notifications)

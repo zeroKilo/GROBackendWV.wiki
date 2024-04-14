@@ -49,7 +49,7 @@ Similarly, [bus events](https://github.com/zeroKilo/GROBackendWV/wiki/RDV-Bus-Ev
 * 1010
     - [Reward Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Reward-Manager)
 * 1011
-    - [Inventory Manager](https://github.com/zeroKilo/GROBackendWV/wiki/Notifications-Inventory-Service)
+    - [Inventory Manager](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Inventory-Service-Notifications)
 * 1013
     - Armor Manager
 * 1014

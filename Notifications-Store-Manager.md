@@ -9,9 +9,9 @@ Emits bus event `17:15` (`modelId:eventId`). Handled by:
 - `AI_RDVTransactionModel`
 - `AI_StorePage`
 
-## 1022 : 2 - DeleteTransaction
+## 1022 : 2 - StorePageError
 - param1 is `transactionId`
-- param2 is `transactionStatus`
+- param2 is `errorId`
 - param3 is `transactionId`
 
 Emits 2 bus events (`modelId:eventId`):

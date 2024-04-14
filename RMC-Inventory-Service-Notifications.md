@@ -1,8 +1,8 @@
-# Notifications Inventory Service
+# RMC Inventory Service Notifications
 
 ## 1011 : 1 - Unknown
 
-Sends manager event 151 handled by `RDV_cl_ConsumableModel::OnManagerEvent`.
+Sends manager event 151 handled by `RDV_cl_ConsumableModel::OnManagerEvent`. Likely signals item consumption.
 
 ### Notification format
 
@@ -16,7 +16,7 @@ Sends manager event 151 handled by `RDV_cl_ConsumableModel::OnManagerEvent`.
 
 ### Listeners
 
-- ``
+Unknown
 
 ## 1011 : 2 - ExpireItem
 

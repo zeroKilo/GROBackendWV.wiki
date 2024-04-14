@@ -1,4 +1,4 @@
-# Notifications Store Manager
+# RMC Store Service Notifications
 `Type : Subtype`
 
 ## 1022 : 1 - CompleteTransaction

@@ -43,7 +43,7 @@ Triggers [GetUserInventoryByInventoryIds](https://github.com/zeroKilo/GROBackend
 
 - param1 is `userItemId`
 - param2 is `slotId`
-- param3 is `amorTierId`/`abilityUpgradeId` (if applicable)
+- param3 is `armorTierId`/`abilityUpgradeId` (if applicable)
 - paramString is `durability`
 
 ### Emitted bus events

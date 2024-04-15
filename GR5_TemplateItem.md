@@ -25,7 +25,7 @@ Template items are not customizable.
 
 # Item types
 
-    1
+    1 bundle
     2 weapon
     3 armor insert
     4 component

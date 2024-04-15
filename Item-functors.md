@@ -14,7 +14,7 @@ The functor IDs are associated with [SKU](https://github.com/zeroKilo/GROBackend
 
 There are more item functors used by the game, these are only the item type and subtype validators.
 
-`XXXX` is the weapon component list key sent in [compatibility bridge map](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Weapon-Service#response-2). Note that it's a 16-bit value.
+`XXXX` is the weapon component list key (weapon type) sent in [compatibility bridge map](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Weapon-Service#response-2). Note that it's a 16-bit value.
 
 | ID | Functor name | Item |
 |---|---|---|
@@ -42,6 +42,7 @@ There are more item functors used by the game, these are only the item type and 
 | 0xFFFF000D | SingleItemTypeEqualFunctor | Passive ability |
 
 ## SingleItemTypeEqualFunctor
+
 Validates basic item data:
 - SKU item vector size (always 1)
 - template item/SKU item ID association

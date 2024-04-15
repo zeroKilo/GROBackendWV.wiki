@@ -46,7 +46,7 @@ There are more item functors used by the game, these are only the item type and 
 Validates basic item data:
 - SKU item vector size (always 1)
 - template item/SKU item ID association
-- template item type with functor's type (controlled by SKU ID)
+- template item type with functor's type (controlled by item and weapon types)
 
 ```cpp
 bool __thiscall RDV_ft_SingleItemTypeEqualFunctor::Validate(RDV_ft_SingleItemTypeEqualFunctor *this, char skuId)

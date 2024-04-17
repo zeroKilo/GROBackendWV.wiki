@@ -30,7 +30,7 @@ Template items are not customizable.
     3 armor insert
     4 component
     5 avatar
-    6
+    6 boost
     7 consumable
     8 armor item
     9

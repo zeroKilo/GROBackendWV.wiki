@@ -48,7 +48,7 @@ Empty request.
 | [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, [GR5_Weapon](#GR5_Weapon)> | _outTemplateWeaponList |
 | [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\>> | _outWeaponCompatibilityBridge |
 | [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uint32, [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\>> | _outTemplateComponentLists |
-| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<[GR5_Component](#GR5_Component)> | _outComponents |
+| [Map](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#map)<Uin32, [GR5_Component](#GR5_Component)> | _outComponents |
 
 # (4) RemoveAttachments
 

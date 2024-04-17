@@ -12,7 +12,7 @@ Signals transaction completion and triggers the transaction's `CompleteBuy` [RMC
 
 `itemId` is used for [transaction types](https://github.com/zeroKilo/GROBackendWV/wiki/RMC-Store-Service#transaction-type) 0, 1, 2, 4 and 6.
 
-- param1 is `itemId`
+- param1 is `transactionId`
 - param2 is `transactionId`
 
 ### Emitted bus events

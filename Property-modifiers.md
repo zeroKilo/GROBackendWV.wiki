@@ -4,7 +4,7 @@
 
 The property ID is calculated as `propertyType + modType << 8` - see `cPropertyModifierManagerPC::GetValue` function (AI.dll).
 
-For `modType` values, see [property modifier lists](https://github.com/zeroKilo/GROBackendWV/wiki/Property-Modifier-Lists).
+For `modType` values, see [property modifier types](https://github.com/zeroKilo/GROBackendWV/wiki/Property-modifier-types).
 
 ## Data types
 

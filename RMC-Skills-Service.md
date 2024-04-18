@@ -217,6 +217,7 @@ Empty response.
 | [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)\<Uint32\> | m_ModifierIDVector |
 
 ## GR5_SkillModifier
+See [property modifiers](https://github.com/zeroKilo/GROBackendWV/wiki/Property-modifiers) for value use details.
 
 | Type | Name |
 |------|------|

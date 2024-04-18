@@ -16,6 +16,13 @@ Hex integer values are allowed in `0x00000000` format, converted with [strtoul](
 
 Bool conversion is `methodValue[0] != '0'`.
 
+## Useful modifiers
+
+### Components
+- `WCPT_Damage_F` sets per-bullet damage
+
+
+
 ## List
 
 | Modifier type | Property type | Name | Data type |

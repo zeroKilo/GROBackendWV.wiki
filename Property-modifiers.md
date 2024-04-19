@@ -110,7 +110,18 @@ round(108 - rushToStop \times 40)
 
 #### Ammo pool
 
-Ammo pool is `WCPT_Ammo_PoolSize_F`.
+```math
+clipSize \times nbMags
+```
+
+| Var | Modifier |
+|:-:|---|
+| $clipSize$ | `WCPT_Ammo_ClipSize_F` |
+| $nbMags$ | `WCPT_Ammo_ClipSize_Multiplier_F` |
+
+#### Magazine size
+
+Increase the default mag size by the value of  `WCPT_Ammo_ClipSize_F` (clip component).
 
 ## List
 

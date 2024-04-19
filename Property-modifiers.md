@@ -108,6 +108,10 @@ round(108 - rushToStop \times 40)
 |:-:|---|
 | $rushToStop$ | `WCPT_Animation_ReadyWeapon_RushToStop_F` |
 
+#### Ammo pool
+
+Ammo pool is `WCPT_Ammo_PoolSize_F`.
+
 ## List
 
 | Modifier type | Property type | Name | Data type |

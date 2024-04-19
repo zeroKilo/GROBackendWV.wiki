@@ -71,7 +71,7 @@ Finally:
 ```math
 recoil = round(RPS \times (minX + maxX + minY + maxY))
 ```
-
+Only base and ironsight modifiers need to be set, the other are 1.0 by default.
 | Var | Modifier |
 |:-:|---|
 | $fireRate$ | `WCPT_FireMode_AutoRateOfFire_F` |

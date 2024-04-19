@@ -16,12 +16,97 @@ Hex integer values are allowed in `0x00000000` format, converted with [strtoul](
 
 Bool conversion is `methodValue[0] != '0'`.
 
-## Useful modifiers
+## Formulas
 
-### Components
-- `WCPT_Damage_F` sets per-bullet damage
+### Weapon components
+
+#### Damage
+For shotguns:
+```math
+baseDmg \times rps
+```
+
+For all other weapon classes, simply $baseDmg$.
+
+| Var | Modifier |
+|:-:|---|
+| $baseDmg$ | `WCPT_Damage_F` |
+| $rps$ | `WCPT_FireMode_RoundsPerShot_F` |
+
+#### Accuracy
+
+```math
+round(210 - (baseMinRadius \times extraBonus \times scopeMult)^{0.1400000005960464} \times 100)
+```
+
+| Var | Modifier |
+|:-:|---|
+| $baseMinRadius$ | `WCPT_Reticule_MinRadius_Base_F` |
+| $extraBonus$ | `WCPT_Reticule_ExtraBonus_F` |
+| $scopeMult$ | `WCPT_Reticule_ScopeSightMultiplier_F` |
 
 
+#### Recoil
+First, the shot delay is converted into RPS (rounds per seconds):
+```math
+RPS = \frac{1}{fireRate}
+```
+Calculate recoil ranges for both axes:
+
+```math
+minX = | baseMinX \times multMinX \times ironsightX \times bonusMult \times coverSitMod |
+```
+```math
+maxX = | baseMaxX \times multMaxX \times ironsightX \times bonusMult \times coverSitMod |
+```
+```math
+minY = | baseMinY \times multMinY \times ironsightY \times bonusMult \times coverSitMod |
+```
+```math
+maxY = | baseMaxY \times multMaxY \times ironsightY \times bonusMult \times coverSitMod |
+```
+The recoil is given for when sitting behind a cover, hence the static modifier's use.
+
+Finally:
+```math
+recoil = round(RPS \times (minX + maxX + minY + maxY))
+```
+
+| Var | Modifier |
+|:-:|---|
+| $fireRate$ | `WCPT_FireMode_AutoRateOfFire_F` |
+| $baseMinX$ | `WCPT_Recoil_MinX_Base_F` |
+| $baseMinY$ | `WCPT_Recoil_MinY_Base_F` |
+| $baseMaxX$ | `WCPT_Recoil_MaxX_Base_F` |
+| $baseMaxY$ | `WCPT_Recoil_MaxY_Base_F` |
+| $multMinX$ | `WCPT_Recoil_MinX_Multiplier_F` |
+| $multMinY$ | `WCPT_Recoil_MinY_Multiplier_F` |
+| $multMaxX$ | `WCPT_Recoil_MaxX_Multiplier_F` |
+| $multMaxY$ | `WCPT_Recoil_MaxY_Multiplier_F` |
+| $ironsightX$ | `WCPT_Recoil_IronsightModifierX_F` |
+| $ironsightY$ | `WCPT_Recoil_IronsightModifierY_F` |
+| $bonusMult$ | `WCPT_Recoil_ExtraBonus_F` |
+| $coverSitMod$ | 0.40000001 |
+
+#### Fire rate
+```math
+RPM = \frac{60}{fireRate}
+```
+`WCPT_FireMode_AutoRateOfFire_F` takes precedence over `WCPT_FireMode_BurstCycleDelay_F`.
+| Var | Modifier |
+|:-:|---|
+| $fireRate$ | `WCPT_FireMode_AutoRateOfFire_F` or `WCPT_FireMode_BurstCycleDelay_F` |
+
+#### Handling
+The time after sprint after which the weapon can fire (ms).
+
+```math
+round(108 - rushToStop \times 40)
+```
+
+| Var | Modifier |
+|:-:|---|
+| $rushToStop$ | `WCPT_Animation_ReadyWeapon_RushToStop_F` |
 
 ## List
 

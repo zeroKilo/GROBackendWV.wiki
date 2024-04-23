@@ -89,9 +89,12 @@ Only base and ironsight modifiers need to be set, the other are 1.0 by default.
 | $coverSitMod$ | 0.40000001 |
 
 #### Fire rate
+
 ```math
 RPM = \frac{60}{fireRate}
 ```
+`WCPT_FireMode_*` modifiers should be set on a list associated with the [fire mode component(s)](https://github.com/zeroKilo/GROBackendWV/wiki/Weapon-Component-Types).
+
 `WCPT_FireMode_AutoRateOfFire_F` takes precedence over `WCPT_FireMode_BurstCycleDelay_F`.
 | Var | Modifier |
 |:-:|---|

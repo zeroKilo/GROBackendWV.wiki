@@ -126,7 +126,7 @@ Increase the default mag size by the value of  `WCPT_Ammo_ClipSize_F` (clip comp
 ## List
 
 | Modifier type | Property type | Name | Data type | Default value |
-|---|---|---|---|---|
+|---|---|---|---|:-:|
 | 00 | 00 | CHPMT_HitPoints_F | float | - |
 | 00 | 01 | CHPMT_Energy_F | float | - |
 | 00 | 02 | CHPMT_HealthRegenBase_F | float | - |
@@ -159,15 +159,15 @@ Increase the default mag size by the value of  `WCPT_Ammo_ClipSize_F` (clip comp
 | 02 | 10 | WCPT_UNUSED_KnockDown_F | float | - |
 | 02 | 11 | WCPT_UNUSED_Explosion_F | float | - |
 | 02 | 12 | WCPT_UNUSED_Penetration_F | float | - |
-| 02 | 13 | WCPT_Scope_HideGun_B | bool | - |
+| 02 | 13 | WCPT_Scope_HideGun_B | bool | 0 |
 | 02 | 14 | WCPT_AmmoCurveKey_K | asset key | - |
-| 02 | 15 | WCPT_AmmoDistance_F | float | - |
+| 02 | 15 | WCPT_AmmoDistance_F | float | 100.0 |
 | 02 | 16 | WCPT_Recoil_MinX_Base_F | float | - |
 | 02 | 17 | WCPT_Recoil_MaxX_Base_F | float | - |
 | 02 | 18 | WCPT_Recoil_MinY_Base_F | float | - |
 | 02 | 19 | WCPT_Recoil_MaxY_Base_F | float | - |
-| 02 | 1A | WCPT_Recoil_IronsightModifierX_F | float | - |
-| 02 | 1B | WCPT_Recoil_IronsightModifierY_F | float | - |
+| 02 | 1A | WCPT_Recoil_IronsightModifierX_F | float | 0.0 |
+| 02 | 1B | WCPT_Recoil_IronsightModifierY_F | float | 0.0 |
 | 02 | 1C | WCPT_Reticule_ShowInScopeSight_B | bool | - |
 | 02 | 1D | WCPT_Reticule_MinRadius_Base_F | float | - |
 | 02 | 1E | WCPT_Reticule_MaxRadius_Base_F | float | - |
@@ -183,81 +183,81 @@ Increase the default mag size by the value of  `WCPT_Ammo_ClipSize_F` (clip comp
 | 02 | 28 | WCPT_FireMode_BurstCycleDelay_F | float | - |
 | 02 | 29 | WCPT_FireMode_AutoRateOfFire_F | float | - |
 | 02 | 2A | WCPT_FireMode_ManualRateOfFire_F | float | - |
-| 02 | 2B | WCPT_Ammo_ClipSize_F | float | - |
-| 02 | 2C | WCPT_Ammo_PoolSize_F | float | - |
-| 02 | 2D | WCPT_Recoil_BiasNumSamples_F | float | - |
-| 02 | 2E | WCPT_Recoil_BiasScale_F | float | - |
-| 02 | 2F | WCPT_Recoil_ActiveDeltaClamp_F | float | - |
-| 02 | 30 | WCPT_Recoil_Return_B | bool | - |
-| 02 | 31 | WCPT_Recoil_ReturnDelay_F | float | - |
-| 02 | 32 | WCPT_Recoil_ReturnDeltaClamp_F | float | - |
-| 02 | 33 | WCPT_Recoil_ReturnDampingPercentile_F | float | - |
-| 02 | 34 | WCPT_Reticule_IgnoreStanceAndAimMode_B | bool | - |
-| 02 | 35 | WCPT_Critical_Level1MaxChance_F | float | - |
-| 02 | 36 | WCPT_Critical_Level1MinChance_F | float | - |
-| 02 | 37 | WCPT_Critical_Level2MaxChance_F | float | - |
-| 02 | 38 | WCPT_Critical_Level2MinChance_F | float | - |
-| 02 | 39 | WCPT_Critical_Level3MaxChance_F | float | - |
-| 02 | 3A | WCPT_Critical_Level3MinChance_F | float | - |
-| 02 | 3B | WCPT_Critical_Level4MaxChance_F | float | - |
-| 02 | 3C | WCPT_Critical_Level4MinChance_F | float | - |
-| 02 | 3D | WCPT_Critical_Level5MaxChance_F | float | - |
-| 02 | 3E | WCPT_Critical_Level5MinChance_F | float | - |
-| 02 | 3F | WCPT_Critical_Level6MaxChance_F | float | - |
-| 02 | 40 | WCPT_Critical_Level6MinChance_F | float | - |
-| 02 | 41 | WCPT_Critical_Level7MaxChance_F | float | - |
-| 02 | 42 | WCPT_Critical_Level7MinChance_F | float | - |
-| 02 | 43 | WCPT_Critical_Level8MaxChance_F | float | - |
-| 02 | 44 | WCPT_Critical_Level8MinChance_F | float | - |
-| 02 | 45 | WCPT_Critical_Level9MaxChance_F | float | - |
-| 02 | 46 | WCPT_Critical_Level9MinChance_F | float | - |
-| 02 | 47 | WCPT_Critical_Level10MaxChance_F | float | - |
-| 02 | 48 | WCPT_Critical_Level10MinChance_F | float | - |
-| 02 | 49 | WCPT_Critical_HitMultiplier_F | float | - |
-| 02 | 4A | WCPT_IronSight_FOV_F | float | - |
-| 02 | 4B | WCPT_Scope_OffsetY_F | float | - |
-| 02 | 4C | WCPT_Scope_IronSightOffsetY_F | float | - |
-| 02 | 4D | WCPT_Scope_AnalogZoom_B | bool | - |
-| 02 | 4E | WCPT_Scope_ZoomStep_F | float | - |
-| 02 | 4F | WCPT_Scope_ZoomRate_F | float | - |
-| 02 | 50 | WCPT_IronSight_NearClip_F | float | - |
-| 02 | 51 | WCPT_IronSight_NoPitchRotateGun_B | bool | - |
-| 02 | 52 | WCPT_Tracer_Width_F | float | - |
-| 02 | 53 | WCPT_Tracer_Length_F | float | - |
-| 02 | 54 | WCPT_Tracer_Speed_F | float | - |
-| 02 | 55 | WCPT_Tracer_LastShotColor_C | char | - |
-| 02 | 56 | WCPT_Tracer_ReloadColor_C | char | - |
-| 02 | 57 | WCPT_Tracer_Color_C | char | - |
-| 02 | 58 | WCPT_Tracer_StartAlpha_F | float | - |
-| 02 | 59 | WCPT_Tracer_EndAlpha_F | float | - |
-| 02 | 5A | WCPT_Tracer_Interval_I | integer | - |
-| 02 | 5B | WCPT_Tracer_MaterialKey_K | asset key | - |
-| 02 | 5C | WCPT_Speed_Multiplier_F | float | - |
-| 02 | 5D | WCPT_Rotation_Clamp_F | float | - |
-| 02 | 5E | WCPT_Reload_Time_F | float | - |
-| 02 | 5F | WCPT_Sway_Multiplier_F | float | - |
+| 02 | 2B | WCPT_Ammo_ClipSize_F | float | 30.0 |
+| 02 | 2C | WCPT_Ammo_PoolSize_F | float | 900.0 |
+| 02 | 2D | WCPT_Recoil_BiasNumSamples_F | float | 4.0 |
+| 02 | 2E | WCPT_Recoil_BiasScale_F | float | 1.0 |
+| 02 | 2F | WCPT_Recoil_ActiveDeltaClamp_F | float | 10.0 |
+| 02 | 30 | WCPT_Recoil_Return_B | bool | 0 |
+| 02 | 31 | WCPT_Recoil_ReturnDelay_F | float | 0.2 |
+| 02 | 32 | WCPT_Recoil_ReturnDeltaClamp_F | float | 1.5 |
+| 02 | 33 | WCPT_Recoil_ReturnDampingPercentile_F | float | 1.0 |
+| 02 | 34 | WCPT_Reticule_IgnoreStanceAndAimMode_B | bool | 0 |
+| 02 | 35 | WCPT_Critical_Level1MaxChance_F | float | 25.0 |
+| 02 | 36 | WCPT_Critical_Level1MinChance_F | float | 5.0 |
+| 02 | 37 | WCPT_Critical_Level2MaxChance_F | float | 27.0 |
+| 02 | 38 | WCPT_Critical_Level2MinChance_F | float | 7.0 |
+| 02 | 39 | WCPT_Critical_Level3MaxChance_F | float | 29.0 |
+| 02 | 3A | WCPT_Critical_Level3MinChance_F | float | 9.0 |
+| 02 | 3B | WCPT_Critical_Level4MaxChance_F | float | 31.0 |
+| 02 | 3C | WCPT_Critical_Level4MinChance_F | float | 11.0 |
+| 02 | 3D | WCPT_Critical_Level5MaxChance_F | float | 33.0 |
+| 02 | 3E | WCPT_Critical_Level5MinChance_F | float | 13.0 |
+| 02 | 3F | WCPT_Critical_Level6MaxChance_F | float | 35.0 |
+| 02 | 40 | WCPT_Critical_Level6MinChance_F | float | 15.0 |
+| 02 | 41 | WCPT_Critical_Level7MaxChance_F | float | 37.0 |
+| 02 | 42 | WCPT_Critical_Level7MinChance_F | float | 17.0 |
+| 02 | 43 | WCPT_Critical_Level8MaxChance_F | float | 39.0 |
+| 02 | 44 | WCPT_Critical_Level8MinChance_F | float | 19.0 |
+| 02 | 45 | WCPT_Critical_Level9MaxChance_F | float | 41.0 |
+| 02 | 46 | WCPT_Critical_Level9MinChance_F | float | 21.0 |
+| 02 | 47 | WCPT_Critical_Level10MaxChance_F | float | 43.0 |
+| 02 | 48 | WCPT_Critical_Level10MinChance_F | float | 23.0 |
+| 02 | 49 | WCPT_Critical_HitMultiplier_F | float | 2.0 |
+| 02 | 4A | WCPT_IronSight_FOV_F | float | 80.0 |
+| 02 | 4B | WCPT_Scope_OffsetY_F | float | 0.0 |
+| 02 | 4C | WCPT_Scope_IronSightOffsetY_F | float | 0.2 |
+| 02 | 4D | WCPT_Scope_AnalogZoom_B | bool | 0 |
+| 02 | 4E | WCPT_Scope_ZoomStep_F | float | 10.0 |
+| 02 | 4F | WCPT_Scope_ZoomRate_F | float | 100.0 |
+| 02 | 50 | WCPT_IronSight_NearClip_F | float | 0.12 |
+| 02 | 51 | WCPT_IronSight_NoPitchRotateGun_B | bool | 0 |
+| 02 | 52 | WCPT_Tracer_Width_F | float | 0.1 |
+| 02 | 53 | WCPT_Tracer_Length_F | float | 2000.0 |
+| 02 | 54 | WCPT_Tracer_Speed_F | float | 120.0 |
+| 02 | 55 | WCPT_Tracer_LastShotColor_C | color | 0xFFFF0000 |
+| 02 | 56 | WCPT_Tracer_ReloadColor_C | color | 0xFF00FF00 |
+| 02 | 57 | WCPT_Tracer_Color_C | color | 0xFFFFFFAA |
+| 02 | 58 | WCPT_Tracer_StartAlpha_F | float | 1.0 |
+| 02 | 59 | WCPT_Tracer_EndAlpha_F | float | 1.0 |
+| 02 | 5A | WCPT_Tracer_Interval_I | integer | 3 |
+| 02 | 5B | WCPT_Tracer_MaterialKey_K | asset key | 0x682013D4 |
+| 02 | 5C | WCPT_Speed_Multiplier_F | float | 1.0 |
+| 02 | 5D | WCPT_Rotation_Clamp_F | float | 0.0 |
+| 02 | 5E | WCPT_Reload_Time_F | float | 1.87 |
+| 02 | 5F | WCPT_Sway_Multiplier_F | float | 1.0 |
 | 02 | 60 | WCPT_Scope_SwapObjectKey_K | asset key | - |
-| 02 | 61 | WCPT_Rotation_ProneMultiplier_F | float | - |
-| 02 | 62 | WCPT_Reload_Empty_Additional_Time_F | float | - |
-| 02 | 63 | WCPT_Reload_PerRoundReload_B | bool | - |
-| 02 | 64 | WCPT_Muzzle_FlashScale_F | float | - |
-| 02 | 65 | WCPT_Silencer_SilencerSound_B | bool | - |
-| 02 | 66 | WCPT_Recoil_ExtraBonus_F | float | - |
-| 02 | 67 | WCPT_Reticule_ExtraBonus_F | float | - |
-| 02 | 68 | WCPT_Reticule_ExcessReturnMultiplier_F | float | - |
+| 02 | 61 | WCPT_Rotation_ProneMultiplier_F | float | 0.5 |
+| 02 | 62 | WCPT_Reload_Empty_Additional_Time_F | float | 0.0 |
+| 02 | 63 | WCPT_Reload_PerRoundReload_B | bool | 0 |
+| 02 | 64 | WCPT_Muzzle_FlashScale_F | float | 1.0 |
+| 02 | 65 | WCPT_Silencer_SilencerSound_B | bool | 0 |
+| 02 | 66 | WCPT_Recoil_ExtraBonus_F | float | 1.0 |
+| 02 | 67 | WCPT_Reticule_ExtraBonus_F | float | 1.0 |
+| 02 | 68 | WCPT_Reticule_ExcessReturnMultiplier_F | float | 1.0 |
 | 02 | 69 | WCPT_Package_RDVForeGripID_I | integer | - |
 | 02 | 6A | WCPT_Package_RDVBarrelID_I | integer | - |
-| 02 | 6B | WCPT_ProficiencyModifier_F | float | - |
-| 02 | 6C | WCPT_Animation_SwapInTime_F | float | - |
-| 02 | 6D | WCPT_Animation_SwapOutTime_F | float | - |
-| 02 | 6E | WCPT_Animation_ReadyWeapon_RushToStop_F | float | - |
-| 02 | 6F | WCPT_Reticule_ExtraReturnBonus_F | float | - |
-| 02 | 70 | WCPT_Ammo_ClipSize_Multiplier_F | float | - |
-| 02 | 71 | WCPT_Critical_ChanceCurve_K | asset key | - |
-| 02 | 72 | WCPT_Damage_Impulse_F | float | - |
-| 02 | 73 | WCPT_Damage_AngularImpulse_F | float | - |
-| 02 | 74 | WCPT_Animation_ReadyWeapon_StopToRush_F | float | - |
-| 02 | 75 | WCPT_Grenade_LaunchedGrenadeKey_K | asset key | - |
+| 02 | 6B | WCPT_ProficiencyModifier_F | float | 1.0 |
+| 02 | 6C | WCPT_Animation_SwapInTime_F | float | 1.0 |
+| 02 | 6D | WCPT_Animation_SwapOutTime_F | float | 1.0 |
+| 02 | 6E | WCPT_Animation_ReadyWeapon_RushToStop_F | float | 0.2 |
+| 02 | 6F | WCPT_Reticule_ExtraReturnBonus_F | float | 1.0 |
+| 02 | 70 | WCPT_Ammo_ClipSize_Multiplier_F | float | 0.0 |
+| 02 | 71 | WCPT_Critical_ChanceCurve_K | asset key | 0xE0701D1F |
+| 02 | 72 | WCPT_Damage_Impulse_F | float | 60.0 |
+| 02 | 73 | WCPT_Damage_AngularImpulse_F | float | 10.0 |
+| 02 | 74 | WCPT_Animation_ReadyWeapon_StopToRush_F | float | 0.5 |
+| 02 | 75 | WCPT_Grenade_LaunchedGrenadeKey_K | asset key | 0xD6701A22 |
 | 02 | 76 | WCPT_Material_BodyKey_K | asset key | - |
 | 02 | 77 | WCPT_Material_StockKey_K | asset key | - |
 | 02 | 78 | WCPT_Material_BarrelKey_K | asset key | - |
@@ -269,20 +269,20 @@ Increase the default mag size by the value of  `WCPT_Ammo_ClipSize_F` (clip comp
 | 02 | 7E | WCPT_Material_LaserPointerKey_K | asset key | - |
 | 02 | 7F | WCPT_Material_HandGripKey_K | asset key | - |
 | 02 | 80 | WCPT_Material_BipodKey_K | asset key | - |
-| 02 | 81 | WCPT_RecoilShake_Multiplier_F | float | - |
-| 02 | 82 | WCPT_Recoil_MinX_Multiplier_F | float | - |
-| 02 | 83 | WCPT_Recoil_MaxX_Multiplier_F | float | - |
-| 02 | 84 | WCPT_Recoil_MinY_Multiplier_F | float | - |
-| 02 | 85 | WCPT_Recoil_MaxY_Multiplier_F | float | - |
-| 02 | 86 | WCPT_Reticule_MinRadius_Multiplier_F | float | - |
-| 02 | 87 | WCPT_Reticule_MaxRadius_Multiplier_F | float | - |
+| 02 | 81 | WCPT_RecoilShake_Multiplier_F | float | 1.0 |
+| 02 | 82 | WCPT_Recoil_MinX_Multiplier_F | float | 1.0 |
+| 02 | 83 | WCPT_Recoil_MaxX_Multiplier_F | float | 1.0 |
+| 02 | 84 | WCPT_Recoil_MinY_Multiplier_F | float | 1.0 |
+| 02 | 85 | WCPT_Recoil_MaxY_Multiplier_F | float | 1.0 |
+| 02 | 86 | WCPT_Reticule_MinRadius_Multiplier_F | float | 1.0 |
+| 02 | 87 | WCPT_Reticule_MaxRadius_Multiplier_F | float | 1.0 |
 | 02 | 88 | WCPT_ScopeReticule_MainScope_OldKey_K | asset key | - |
 | 02 | 89 | WCPT_ScopeReticule_MainScope_NewKey_K | asset key | - |
 | 02 | 8A | WCPT_ScopeReticule_SwapScope_OldKey_K | asset key | - |
 | 02 | 8B | WCPT_ScopeReticule_SwapScope_NewKey_K | asset key | - |
-| 02 | 8C | WCPT_ShellEjection_Angle_F | float | - |
-| 02 | 8D | WCPT_HeadShot_Multiplier_F | float | - |
-| 02 | 8E | WCPT_Sway_MultiplierCoverOrProne_F | float | - |
+| 02 | 8C | WCPT_ShellEjection_Angle_F | float | 0.0 |
+| 02 | 8D | WCPT_HeadShot_Multiplier_F | float | 0.0 |
+| 02 | 8E | WCPT_Sway_MultiplierCoverOrProne_F | float | 1.0 |
 | 03 | 00 | ePowerModifiableTypeActivationEnergy_F | float | - |
 | 03 | 01 | ePowerModifiableTypeStillBurnRate_F | float | - |
 | 03 | 02 | ePowerModifiableTypeMoveBurnRate_F | float | - |

@@ -177,3 +177,14 @@ Taken from sub_100722F0 (AI.dll):
 ## Explosives
 
 0x1A - frag grenade
+
+# DB
+
+| Column | Meaning |
+|:-:|:-:|
+| `mapKey` | Foreign key associated with `weaponcompatbridge.key`, identifies the component set to be used for the weapon |
+| `weaponID` | Weapon id, **not** associated with `templateitems.iid` |
+| `classTypeID` | Identifies the [weapon type](#weapon-class-types-wct) |
+| `weaponType` | ? |
+| `equippableClassType` | Foreign key to `equipweaponids.weaponid`, controls the permitted soldier classes |
+| `flags` | ? |

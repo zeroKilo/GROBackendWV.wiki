@@ -103,6 +103,6 @@ Weapon types 5 and 9 seem to be special.
 | `mapKey` | Foreign key associated with `weaponcompatbridge.key`, identifies the component set to be used for the weapon |
 | `weaponID` | Weapon id, **not** associated with `templateitems.iid` |
 | `classTypeID` | Identifies the [weapon type](#weapon-class-types-wct) |
-| `weaponType` | ? |
+| `weaponType` | Weapon ID used by `cRDVStatisticsManager`. |
 | `equippableClassType` | Foreign key to `equipweaponids.weaponid`, controls the permitted soldier classes |
 | `flags` | ? |

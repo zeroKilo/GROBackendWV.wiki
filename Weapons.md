@@ -16,6 +16,8 @@ Used by
 
 Taken from `GetWeaponClassTypeByWeaponType` (0x100722F0, AI.dll).
 
+Weapon types 5 and 9 seem to be special.
+
 | Type ID | WCT |
 |:-:|:-:|
 | 0x00 | WCT_AR |

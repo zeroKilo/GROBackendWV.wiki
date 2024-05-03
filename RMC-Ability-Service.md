@@ -81,7 +81,7 @@ Empty request.
 | Uint8 | CompatibleAbilityType |
 | Uint32 | ModifierListID |
 
-### CompatibleAbilityType
+### AbilityUpgradeType
 
 From `cASObjectConvertor::FillAbilityUpgradesStats` (0x10164270, AI.dll).
 
@@ -105,6 +105,10 @@ From `cASObjectConvertor::FillAbilityUpgradesStats` (0x10164270, AI.dll).
 | 15 | EMP - cooldown | `ePowerModifiableTypeCooldownDuration_F` |
 | 16 | EMP - range & activation | `ePowerBlackoutModifiableTypeRadiusAtFullCharge_F`, `EnergyGainRateWhileCharging_F` |
 | 17 | EMP - blackout & shock duration | `ePowerBlackoutModifiableTypeResidualEffectDuration_F`, `FiringDisabledDuration_F` |
+
+### CompatibleAbilityType
+
+Foreign key to [`GR5_Ability.AbilityType`](#AbilityType).
 
 ## GR5_PassiveAbility
 

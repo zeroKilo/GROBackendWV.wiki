@@ -81,6 +81,31 @@ Empty request.
 | Uint8 | CompatibleAbilityType |
 | Uint32 | ModifierListID |
 
+### CompatibleAbilityType
+
+From `cASObjectConvertor::FillAbilityUpgradesStats` (0x10164270, AI.dll).
+
+| ID | Ability | Modifier(s) | 
+|--|--|--|
+| 0 | Blitz - cooldown | `ePowerModifiableTypeCooldownDuration_F` |
+| 1 | Blitz - KO duration | `ePowerBlitzModifiableTypeMoveBurnRateMultiplier_F`, `KODuration_F` |
+| 2 | Blitz - rush speed | `ePowerBlitzModifiableTypeRushStretch_F`, `ShieldMoveAnimationTime_F`, `MaxAimTurnSpeed_F` |
+| 3 | ADS - cooldown | `ePowerModifiableTypeCooldownDuration_F` |
+| 4 | ADS - duration & AoE| `ePowerADSModifiableTypeStillBurnRateMultiplier_F`, `ConeLength_F`, `Reticule_F` |
+| 5 | ADS - damage and falloff | `ePowerADSModifiableTypeBaseDamageDPS_F`, `ResidualBurnDuration_F` |
+| 6 | Cloak - cooldown | `ePowerModifiableTypeRechargeRate_F` |
+| 7 | Cloak - detection chance | `ePowerCLKModifiableTypeWeaponFireBurnRate_F`, `MoveBurnRateMultiplier_F`, `StealthRemainChance_F` |
+| 8 | Cloak - duration & energy cost | `ePowerCLKModifiableTypeStillBurnRateMultiplier_F`, `ActivationEnergyMultiplier_F` |
+| 9 | Oracle - cooldown & energy cost | `ePowerModifiableTypeRechargeRate_F`, `ePowerHBSModifiableTypeActivationEnergyMultiplier_F` |
+| 10 | Oracle - scan area | `ePowerHBSModifiableTypeWaveMaxDist_F`, `WaveWidthStart_F` |
+| 11 | Oracle - scan frequency | `ePowerHBSModifiableTypeWaveLifeSpan_F`, `SpotDelta_F` |
+| 12 | Aegis - cooldown | `ePowerModifiableTypeCooldownDuration_F` |
+| 13 | Aegis - movement & activation | `ePowerAegisModifiableTypeStillBurnRateMultiplier_F`, `MoveBurnRateMultiplier_F`, `EnergyChargeDuration_F` |
+| 14 | Aegis - deflecting | `ePowerAegisModifiableTypeShieldRadius_F`, `EnergyDeflectRatio_F` |
+| 15 | EMP - cooldown | `ePowerModifiableTypeCooldownDuration_F` |
+| 16 | EMP - range & activation | `ePowerBlackoutModifiableTypeRadiusAtFullCharge_F`, `EnergyGainRateWhileCharging_F` |
+| 17 | EMP - blackout & shock duration | `ePowerBlackoutModifiableTypeResidualEffectDuration_F`, `FiringDisabledDuration_F` |
+
 ## GR5_PassiveAbility
 
 | Type | Name |

@@ -61,6 +61,17 @@ Empty request.
 | Uint8 | AbilityType |
 | Uint32 | ModifierListId |
 
+### AbilityType
+
+| ID | Ability |
+|------|------|
+| 1 | Oracle |
+| 2 | Cloak |
+| 3 | Aegis |
+| 4 | EMP |
+| 5 | ADS |
+| 6 | Blitz |
+
 ## GR5_AbilityUpgrade
 
 | Type | Name |
@@ -79,6 +90,17 @@ Empty request.
 | Uint32 | ModifierListID |
 | Uint32 | Type |
 | Uint32 | AssetKey |
+
+### Type
+
+| ID | Ability |
+|------|------|
+| 0 | Ammo supplier |
+| 1 | Energy supplier |
+| 2 | Shot detection |
+| 3 | Harden (armor boost) |
+| 4 | Health regen |
+| 5 | Movement detection |
 
 ## GR5_PersonaAbilityUpgrade
 

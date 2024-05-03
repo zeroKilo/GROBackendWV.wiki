@@ -33,7 +33,7 @@ Template items are not customizable.
     6 boost
     7 consumable
     8 armor item
-    9
+    9 apply item
     10 armor tier
     11 ability
     12 ability upgrade

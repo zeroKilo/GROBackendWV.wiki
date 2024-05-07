@@ -35,7 +35,7 @@ Empty request.
 
 | Type | Name |
 |------|------|
-| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ArmorTier](#GR5_ArmorTier)> | _outPersonaArmorTiers |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PersonaArmorTier](#GR5_PersonaArmorTier)> | _outPersonaArmorTiers |
 
 # (3) SetPersonaArmorTiers
 
@@ -43,7 +43,7 @@ Empty request.
 
 | Type | Name |
 |------|------|
-| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ArmorTier](#GR5_ArmorTier)> | _inPersonaArmorTiers |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_PersonaArmorTier](#GR5_PersonaArmorTier)> | _inPersonaArmorTiers |
 
 ## Response
 
@@ -86,3 +86,18 @@ Empty request.
 | Uint32 | AssetKey |
 | Uint32 | ModifierListID |
 | Uint8 | CharacterID |
+
+## GR5_PersonaArmorTier
+
+| Type | Name |
+|------|------|
+| Uint32 | ArmorTierID |
+| [List](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#list)<[GR5_ArmorInsertSlot](#GR5_ArmorInsertSlot)> | Inserts |
+
+## GR5_ArmorInsertSlot
+
+| Type | Name |
+|------|------|
+| Uint32 | InsertID |
+| Uint32 | Durability |
+| Uint8 | SlotID |

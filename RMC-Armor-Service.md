@@ -77,6 +77,23 @@ Empty request.
 | Uint32 | ModifierListID |
 | Uint8 | CharacterID |
 
+### CharacterID
+
+The field is ignored for template items, inserts are accessible to all classes.
+
+### Type
+
+`Type` field is ignored and instead the insert type is determined at runtime by modifier values, with `T` being the default if none are provided.
+
+See `GR5_ArmorInsert::GetType` (0x101ABE30, AI.dll) for details.
+
+| Type | Name |
+|------|------|
+| 0 | `C` (crit mitigation) |
+| 1 | `H` (health) |
+| 2 | `R` (health regen) |
+| 3 | `T` (toughness) |
+
 ## GR5_ArmorItem
 
 | Type | Name |

@@ -44,7 +44,7 @@ where `PeeWee::Delimiters` contains:
 
 | Id | Name | Value |
 |:-:|:-:|:-:|
-| 0 | BuiltInCurrentClass | Current class |
+| 0 | BuiltInCurrentClass | Current class ID |
 | 1 | BuiltInCurrentClassLevel | Level on the current class |
 | 2 | BuiltInAssaultLevel | Assault class level |
 | 3 | BuiltInReconLevel | Recon class level |

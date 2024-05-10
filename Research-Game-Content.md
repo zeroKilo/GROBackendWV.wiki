@@ -10,6 +10,7 @@ The game stores its static content files compressed in `bigfile.big`. **Big** th
 * [Internal file formats](https://github.com/zeroKilo/GROBackendWV/wiki/Internal-File-Formats)
 * [OASIS IDs](https://github.com/zeroKilo/GROBackendWV/wiki/OASIS-Localization)
 * [Maps](https://github.com/zeroKilo/GROBackendWV/wiki/Maps)
+* [PeeWee Script](https://github.com/zeroKilo/GROBackendWV/wiki/PeeWee-Script)
 
 ## Internal Events
 

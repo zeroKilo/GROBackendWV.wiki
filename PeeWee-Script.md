@@ -37,3 +37,19 @@ where `PeeWee::Delimiters` contains:
 | 14 | a == b |
 | 15 | a != b |
 | 16 | a ! b |
+
+## Variable resolvers
+
+### cPeeWeeBuiltInVariablesResolver (ads)
+
+| Id | Name | Value |
+|:-:|:-:|:-:|
+| 0 | BuiltInCurrentClass | Current class |
+| 1 | BuiltInCurrentClassLevel | Level on the current class |
+| 2 | BuiltInAssaultLevel | Assault class level |
+| 3 | BuiltInReconLevel | Recon class level |
+| 4 | BuiltInSpecialistLevel | Specialist class level |
+| 5 | BuiltInAssaultClassID | 0 |
+| 6 | BuiltInReconClassID | 1 |
+| 7 | BuiltInSpecialistClassID | 2 |
+| 8 | Unknown | invalid value |

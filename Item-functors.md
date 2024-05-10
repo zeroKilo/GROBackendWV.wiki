@@ -32,10 +32,10 @@ There are more item functors used by the game, these are only the item type and 
 | 0xFFFF0003 | SingleItemTypeEqualFunctor | Armor insert |
 | 0xFFFF0004 | SingleItemTypeEqualFunctor | Component |
 | 0xFFFF0005 | unused | Avatar |
-| 0xFFFF0006 | SingleItemTypeEqualFunctor | unknown |
+| 0xFFFF0006 | SingleItemTypeEqualFunctor | Boost |
 | 0xFFFF0007 | SingleItemTypeEqualFunctor | Consumable |
 | 0xFFFF0008 | SingleItemTypeEqualFunctor | Armor item |
-| 0xFFFF0009 | SingleItemTypeEqualFunctor | unknown |
+| 0xFFFF0009 | SingleItemTypeEqualFunctor | Apply item |
 | 0xFFFF000A | SingleItemTypeEqualFunctor | Armor tier |
 | 0xFFFF000B | SingleItemTypeEqualFunctor | Ability |
 | 0xFFFF000C | SingleItemTypeEqualFunctor | Ability upgrade |

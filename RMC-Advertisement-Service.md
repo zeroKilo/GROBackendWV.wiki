@@ -72,6 +72,9 @@ Empty response.
 | Uint32 | m_OasisName |
 | [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | m_Criteria |
 
+### m_Layout
+Layout 1 is for store page, 3 for home page.
+
 ## GR5_AdContainer
 
 | Type | Name |
@@ -81,6 +84,9 @@ Empty response.
 | [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | m_DesignerName |
 | Uint8 | m_AdInterval |
 | Uint8 | m_ContainerLocation |
+
+### m_ContainerLocation
+Location 1 is home page, 3 for store page.
 
 ## GR5_AdServer
 

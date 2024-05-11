@@ -227,6 +227,17 @@ See [property modifiers](https://github.com/zeroKilo/GROBackendWV/wiki/Property-
 | Uint8 | m_MethodType |
 | [String](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | m_MethodValue |
 
+### m_MethodType 
+Defines the assignment type for a property.
+
+| Value | Operator | Valid prop types |
+|:-:|:-:|:-:|
+| 0 | += | F, I/C/K |
+| 1 | -= (minuend) | F, I/C/K |
+| 2 | *= | F, I/C/K |
+| 3 | /= (numerator) | F, I/C/K |
+| 4 | = | F, B, I/C/K |
+
 ## GR5_CharacterSkill
 
 | Type | Name |

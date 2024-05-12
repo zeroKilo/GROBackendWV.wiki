@@ -384,11 +384,11 @@ Increase the default mag size by the value of  `WCPT_Ammo_ClipSize_F` (clip comp
 | 0C | 03 | APT_Inserts_Toughness_F | float | - |
 | 0C | 04 | APT_Inserts_CriticalMitigation_F | float | - |
 | 0C | 05 | APT_Camo_ID_I | integer | - |
-| 0D | 00 | EPT_ExplosiveType_I | integer | - |
+| 0D | 00 | EPT_ExplosiveType_I | integer | 0 |
 | 0D | 01 | EPT_TriggerType_ArmingTime_B | bool | - |
 | 0D | 02 | EPT_TriggerType_ArmingTime_Time_F | float | - |
-| 0D | 03 | EPT_TriggerType_DetonationTime_B | bool | - |
-| 0D | 04 | EPT_TriggerType_DetonationTime_Time_F | float | - |
+| 0D | 03 | EPT_TriggerType_DetonationTime_B | bool | 1 |
+| 0D | 04 | EPT_TriggerType_DetonationTime_Time_F | float | 4.0 |
 | 0D | 05 | EPT_TriggerType_ImpactTime_B | bool | - |
 | 0D | 06 | EPT_TriggerType_ImpactTime_Time_F | float | - |
 | 0D | 07 | EPT_TriggerType_ProximityEnter_B | bool | - |
@@ -399,11 +399,11 @@ Increase the default mag size by the value of  `WCPT_Ammo_ClipSize_F` (clip comp
 | 0D | 0C | EPT_TriggerType_Raycast_Time_F | float | - |
 | 0D | 0D | EPT_TriggerType_Damage_B | bool | - |
 | 0D | 0E | EPT_TriggerType_Damage_Time_F | float | - |
-| 0D | 0F | EPT_DamageFX_Instant_B | bool | - |
-| 0D | 10 | EPT_DamageFX_Instant_MinDamage_F | float | - |
-| 0D | 11 | EPT_DamageFX_Instant_MaxDamage_F | float | - |
-| 0D | 12 | EPT_DamageFX_Instant_Radius_F | float | - |
-| 0D | 13 | EPT_DamageFX_Instant_FallOffCurve_K | asset key | - |
+| 0D | 0F | EPT_DamageFX_Instant_B | bool | 1 |
+| 0D | 10 | EPT_DamageFX_Instant_MinDamage_F | float | 0.0 |
+| 0D | 11 | EPT_DamageFX_Instant_MaxDamage_F | float | 200.0 |
+| 0D | 12 | EPT_DamageFX_Instant_Radius_F | float | 5.0 |
+| 0D | 13 | EPT_DamageFX_Instant_FallOffCurve_K | asset key | 0xE070117B |
 | 0D | 14 | EPT_DamageFX_DOT_AffectedObject_B | bool | - |
 | 0D | 15 | EPT_DamageFX_DOT_AffectedObject_DamagePerUpdate_F | float | - |
 | 0D | 16 | EPT_DamageFX_DOT_AffectedObject_UpdateInterval_F | float | - |
@@ -426,9 +426,9 @@ Increase the default mag size by the value of  `WCPT_Ammo_ClipSize_F` (clip comp
 | 0D | 27 | EPT_DamageFX_Concussive_MaxDamage_F | float | - |
 | 0D | 28 | EPT_DamageFX_Concussive_Radius_F | float | - |
 | 0D | 29 | EPT_DamageFX_Concussive_FallOffCurve_K | asset key | - |
-| 0D | 2A | EPT_VisualFX_ShakeCamera_B | bool | - |
-| 0D | 2B | EPT_VisualFX_ShakeCamera_Radius_F | float | - |
-| 0D | 2C | EPT_VisualFX_ShakeCamera_FallOffCurve_K | asset key | - |
+| 0D | 2A | EPT_VisualFX_ShakeCamera_B | bool | 1 |
+| 0D | 2B | EPT_VisualFX_ShakeCamera_Radius_F | float | 50.0 |
+| 0D | 2C | EPT_VisualFX_ShakeCamera_FallOffCurve_K | asset key | 0xE070117C |
 | 0D | 2D | EPT_VisualFX_EMP_B | bool| - |
 | 0D | 2E | EPT_VisualFX_EMP_Duration_F | float | - |
 | 0D | 2F | EPT_VisualFX_EMP_Radius_F | float | - |
@@ -441,10 +441,10 @@ Increase the default mag size by the value of  `WCPT_Ammo_ClipSize_F` (clip comp
 | 0D | 36 | EPT_VisualFX_Gas_Duration_F | float | - |
 | 0D | 37 | EPT_VisualFX_Gas_Radius_F | float | - |
 | 0D | 38 | EPT_VisualFX_Gas_FallOffCurve_K | asset key | - |
-| 0D | 39 | EPT_VisualFX_Fire_B | bool | - |
-| 0D | 3A | EPT_VisualFX_Fire_Duration_F | float | - |
-| 0D | 3B | EPT_VisualFX_Fire_Radius_F | float | - |
-| 0D | 3C | EPT_VisualFX_Fire_FallOffCurve_K | asset key | - |
+| 0D | 39 | EPT_VisualFX_Fire_B | bool | 1 |
+| 0D | 3A | EPT_VisualFX_Fire_Duration_F | float | 5.0 |
+| 0D | 3B | EPT_VisualFX_Fire_Radius_F | float | 0.0 |
+| 0D | 3C | EPT_VisualFX_Fire_FallOffCurve_K | asset key | 0 |
 | 0D | 3D | EPT_VisualFX_FireSplash_B | bool | - |
 | 0D | 3E | EPT_VisualFX_FireSplash_Duration_F | float | - |
 | 0D | 3F | EPT_VisualFX_FireSplash_Radius_F | float | - |

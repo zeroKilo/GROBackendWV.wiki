@@ -104,6 +104,19 @@ See `GR5_ArmorInsert::GetType` (0x101ABE30, AI.dll) for details.
 | Uint32 | ModifierListID |
 | Uint8 | CharacterID |
 
+### Camos
+Camo ID is set using `APT_Camo_ID_I` [modifier](https://github.com/zeroKilo/GROBackendWV/wiki/Property-modifiers).
+
+| ID | Camo |
+|:-:|---|
+| 0 | Default (khaki) |
+| 1 | Desert |
+| 2 | ACU |
+| 3 | DSM |
+| 4 | Snow |
+| 5 | Urban blue |
+| 6 | Black |
+
 ## GR5_PersonaArmorTier
 
 | Type | Name |

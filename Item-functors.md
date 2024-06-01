@@ -81,3 +81,37 @@ bool __thiscall RDV_ft_SingleItemTypeEqualFunctor::Validate(RDV_ft_SingleItemTyp
 }
 ```
 
+## CompatibleComponentTypeEqualFunctor
+
+Performs initial validation of weapon component data:
+- SKU item vector size (always 1)
+- template item type (`4` for components)
+- compatibility bridge entry - `value` should match the component id
+
+```cpp
+bool __thiscall RDV_ft_CompatibleComponentTypeEqualFunctor::Validate(RDV_ft_CompatibleComponentTypeEqualFunctor *this, char a2)
+{
+  // [COLLAPSED LOCAL DECLARATIONS. PRESS KEYPAD CTRL-"+" TO EXPAND]
+
+  storeVmt = (this->pDllClient->pVMT->RDV_cl_DLLClient::GetStoreModelInterface)(this->pDllClient);
+  skus = ((*storeVmt)->j_RDV_cl_StoreModel::GetSkuList)(storeVmt);
+  sku = j_GetSkuFromList(skus, &a2);
+  if ( sku
+    && sku->skuItemVec.size == 1
+    && (skuItemId = sku->skuItemVec.skuItems->itemID,
+        invVmt = (this->pDllClient->pVMT->RDV_cl_DLLClient::GetInventoryModelInterface)(this->pDllClient),
+        (tempItem = ((*invVmt)->j_RDV_cl_InventoryModel::GetTemplateItemForSlot)(invVmt, skuItemId)) != 0)
+    && tempItem->itemType == 4
+    && (weapVmt = (this->pDllClient->pVMT->RDV_cl_DLLClient::GetWeaponsModelInterface)(this->pDllClient),
+        bridge = ((*weapVmt)->j_RDV_cl_WeaponsModelInterface::GetCompatBridge)(weapVmt),
+        (mapList = j_RDV_cl_Map::GetListByKey(bridge, &this->compatBridgeId)) != 0) )
+  {
+    result = sub_1001194B(mapList, &skuItemId) != mapList;
+  }
+  else
+  {
+    result = 0;
+  }
+  return result;
+}
+```

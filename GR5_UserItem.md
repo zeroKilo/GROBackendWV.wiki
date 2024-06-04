@@ -18,13 +18,13 @@ User items must have coresponding [template item](https://github.com/zeroKilo/GR
 
 Item type is the foreign key for SKU and template items:
 
-    1
+    1 bundle
     2 weapon
     3 armor insert
     4 component
     5 avatar
     6 boost
-    7
+    7 consumable
     8 armor item
     9 apply item
     10 armor tier

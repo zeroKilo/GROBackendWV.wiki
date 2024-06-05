@@ -6,7 +6,7 @@ The game stores its static content files compressed in `bigfile.big`. **Big** th
 
 * [Aluigi's BMS script for unpacking](https://zenhax.com/viewtopic.php?t=1297)
 * [GRPExplorer - Bigfile analysis tool by Electrospeed](https://github.com/electroball09/GRPExplorer)
-* [GRPExplorer - Bigfile File Type to Yeti Object mapping](https://github.com/electroball09/GRPExplorer/blob/master/GRPExplorerLib/BigFile/YetiFileType.cs)
+* [GRPExplorer - Bigfile File Type to Yeti Object mapping](https://github.com/electroball09/GRPExplorer/blob/master/GRPExplorer/GRPExplorerLib/BigFile/YetiFileType.cs)
 * [Internal file formats](https://github.com/zeroKilo/GROBackendWV/wiki/Internal-File-Formats)
 * [OASIS IDs](https://github.com/zeroKilo/GROBackendWV/wiki/OASIS-Localization)
 * [Maps](https://github.com/zeroKilo/GROBackendWV/wiki/Maps)

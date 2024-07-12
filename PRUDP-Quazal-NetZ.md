@@ -5,7 +5,7 @@
 [List of games using Quazal](https://github.com/zeroKilo/GROBackendWV/wiki/List-of-games-using-Quazal)
 
 ## Packet Research
-* [QPacket Format](https://github.com/zeroKilo/GROBackendWV/wiki/PRUDP-packet-format)
+* [PRUDP Packet Format](https://github.com/zeroKilo/GROBackendWV/wiki/PRUDP-packet-format)
 * [SYN Packet](https://github.com/zeroKilo/GROBackendWV/wiki/SYN-Packet)
 * [CONNECT Packet](https://github.com/zeroKilo/GROBackendWV/wiki/CONNECT-Packet)
 * [DATA Packet](https://github.com/zeroKilo/GROBackendWV/wiki/DATA-Packet)

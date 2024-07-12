@@ -1,16 +1,16 @@
 # PRUDP packet format
 
-* [Example Packet](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format#example-packet)
-* [VPort Structure](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format#vport-structure)
-* [Packet Type Flags Byte Structure](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format#packet-type-flags)
-* [Session ID](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format#session-id)
-* [Signature](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format#signature)
-* [Sequence ID](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format#sequence-id)
-* [Connect Signature](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format#connection-signature)
-* [Part Number](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format#part-number)
-* [Payload Size](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format#payload-size)
-* [Payload](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format#payload)
-* [Checksum](https://github.com/zeroKilo/GROBackendWV/wiki/QPacket-Format#checksum)
+* [Example Packet](#Example-Packet)
+* [VPort Structure](#vport-structure)
+* [Packet Type Flags Byte Structure](#packet-type-flags)
+* [Session ID](#session-id)
+* [Signature](#signature)
+* [Sequence ID](#sequence-id)
+* [Connect Signature](#connection-signature)
+* [Part Number](#part-number)
+* [Payload Size](#payload-size)
+* [Payload](#payload)
+* [Checksum](#checksum)
 
 ```cs
 struct PrudpPacket {

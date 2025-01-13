@@ -1,9 +1,10 @@
 # Kerberos Ticket
 A [Kerberos](https://en.wikipedia.org/wiki/Kerberos_(protocol)) ticket is used to authenticate a client to a secure server, the content is structured as following:
-
+```cs
         public byte[] sessionKey;
         public uint serverPID;
         public byte[] ticketBuffer;
+```
 
 The session key is a 16-byte random key that is used for decrypting and encrypting other buffers. the server PID should match the connection string PID that was used before. the ticketBuffer contains unknown data, but 36 bytes of random data is ok too, because the client never has to process this.
 
@@ -11,6 +12,7 @@ After the content is created, it is encrypted with a key that's derived from the
 
 ## Example Code for Generating
 
+```cs
         public byte[] toBuffer()
         {
             MemoryStream m = new MemoryStream();
@@ -43,4 +45,4 @@ After the content is created, it is encrypted with a key that's derived from the
             HMACMD5 hmac = new HMACMD5(key);
             return hmac.ComputeHash(data);
         }
-
+```

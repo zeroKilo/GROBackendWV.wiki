@@ -3,6 +3,8 @@ Below are the titles known to use Quazal SDK (according to Quazal's website from
 
 Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games released later or platforms might not be included here.
 
+For Nintendo's NEX title support see Pretendo's [list](https://wiki.pretendo.zip/game-support-status).
+
 | Title | Platforms | Publisher | Released in | Revived |
 |---|---|---|---|---|
 | [25 To Life](https://en.wikipedia.org/wiki/25_to_Life) | PC/PS2 | Eidos Interactive | 2006 | [Phoenix Network](https://discord.gg/gmYe84eS7q), [Insignia](https://insignia.live/) |
@@ -54,7 +56,6 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 | World Championship Paintball | PS2 | THQ | 2008 | no |
 | World Championship Poker 2 | PC/PS2/PSP/Xbox | Crave | 2005 | no |
 | World Championship Poker: All In | PC/PS2/PSP/X360 | Crave | 2006 | no |
-For Nintendo console title support see Pretendo's [list](https://wiki.pretendo.zip/game-support-status).
 
 ## Game engines using Quazal
 The engine presumably using Quazal's protocols is [Ubisoft Anvil](https://en.wikipedia.org/wiki/Ubisoft_Anvil) but it hasn't been confirmed so far.

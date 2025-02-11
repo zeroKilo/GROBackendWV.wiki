@@ -54,9 +54,9 @@ For Nintendo's NEX title support see Pretendo's [list](https://wiki.pretendo.zip
 | Turtles In Time - Re-Shelled | PS3/X360 | Ubisoft | 2009 | no |
 | World Championship Cards | PS2/PSP | Crave | 2008 | no |
 | World Championship Paintball | PS2 | THQ | 2008 | no |
-| WWE All Stars | PS2/PS3/X360/3DS/Wii | THQ | 2011 | no |
 | World Championship Poker 2 | PC/PS2/PSP/Xbox | Crave | 2005 | no |
 | World Championship Poker: All In | PC/PS2/PSP/X360 | Crave | 2006 | no |
+| WWE All Stars | PS2/PS3/X360/3DS/Wii | THQ | 2011 | no |
 
 ## Game engines using Quazal
 The engine presumably using Quazal's protocols is [Ubisoft Anvil](https://en.wikipedia.org/wiki/Ubisoft_Anvil) but it hasn't been confirmed so far.

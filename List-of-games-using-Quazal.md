@@ -7,9 +7,9 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 |---|---|---|---|---|
 | [25 To Life](https://en.wikipedia.org/wiki/25_to_Life) | PC/PS2 | Eidos Interactive | 2006 | [yes](https://25tolifeclassic.net/) |
 | [Assassin's Creed II](https://en.wikipedia.org/wiki/Assassin%27s_Creed_II) | PC | Ubisoft | 2010 | no (DLCs only) |
-| [Assassin's Creed: Brotherhood](https://en.wikipedia.org/wiki/Assassin%27s_Creed:_Brotherhood) | PC/PS3/X360 | Ubisoft | 2011 | no (available) |
-| [Assassin's Creed: Revelations](https://en.m.wikipedia.org/wiki/Assassin%27s_Creed:_Revelations) | PC/PS3/X360 | Ubisoft | 2011 | no (available) |
-| [Assassin's Creed III](https://en.wikipedia.org/wiki/Assassin%27s_Creed_III) |  PC/PS3/X360/Wii U | Ubisoft | 2012 | no (available) |
+| [Assassin's Creed: Brotherhood](https://en.wikipedia.org/wiki/Assassin%27s_Creed:_Brotherhood) | PC/PS3/X360 | Ubisoft | 2011 | in progress |
+| [Assassin's Creed: Revelations](https://en.m.wikipedia.org/wiki/Assassin%27s_Creed:_Revelations) | PC/PS3/X360 | Ubisoft | 2011 | no |
+| [Assassin's Creed III](https://en.wikipedia.org/wiki/Assassin%27s_Creed_III) |  PC/PS3/X360/Wii U | Ubisoft | 2012 | no |
 | [Assassin's Creed III: Liberation](https://en.wikipedia.org/wiki/Assassin%27s_Creed_III:_Liberation) | PC/PS3/X360 | Ubisoft | 2012 | no |
 | [Assassin's Creed IV: Black Flag](https://en.wikipedia.org/wiki/Assassin%27s_Creed_IV:_Black_Flag) | PC/PS3/PS4/X360/Wii U | Ubisoft | 2013 | no (available) |
 | [Assassin's Creed IV: Freedom Cry](https://en.wikipedia.org/wiki/Assassin%27s_Creed_Freedom_Cry) | PC/PS3/X360 | Ubisoft | 2014 | no |

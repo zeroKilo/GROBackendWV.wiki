@@ -5,7 +5,7 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 
 For Nintendo's NEX title support see Pretendo's [list](https://wiki.pretendo.zip/game-support-status).
 
-| Title | Platforms | Publisher | Released in | Revived |
+| Title | Platforms | Publisher | Released in | Revivals |
 |---|---|---|---|---|
 | [25 To Life](https://en.wikipedia.org/wiki/25_to_Life) | PC/PS2 | Eidos Interactive | 2006 | [Phoenix Network](https://discord.gg/gmYe84eS7q), [Insignia](https://insignia.live/) |
 | [Assassin's Creed II](https://en.wikipedia.org/wiki/Assassin%27s_Creed_II) | PC | Ubisoft | 2010 | no (DLCs only) |

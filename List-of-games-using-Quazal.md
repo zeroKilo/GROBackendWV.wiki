@@ -5,9 +5,9 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 
 | Title | Platforms | Publisher | Released in | Revived |
 |---|---|---|---|---|
-| [25 To Life](https://en.wikipedia.org/wiki/25_to_Life) | PC/PS2 | Eidos Interactive | 2006 | [yes](https://25tolifeclassic.net/) |
+| [25 To Life](https://en.wikipedia.org/wiki/25_to_Life) | PC/PS2 | Eidos Interactive | 2006 | yes ([Phoenix Network](https://discord.gg/gmYe84eS7q), [Insignia](https://insignia.live/)) |
 | [Assassin's Creed II](https://en.wikipedia.org/wiki/Assassin%27s_Creed_II) | PC | Ubisoft | 2010 | no (DLCs only) |
-| [Assassin's Creed: Brotherhood](https://en.wikipedia.org/wiki/Assassin%27s_Creed:_Brotherhood) | PC/PS3/X360 | Ubisoft | 2011 | in progress |
+| [Assassin's Creed: Brotherhood](https://en.wikipedia.org/wiki/Assassin%27s_Creed:_Brotherhood) | PC/PS3/X360 | Ubisoft | 2011 | in progress ([Phoenix Network](https://discord.gg/7dpFgtV4uc)) |
 | [Assassin's Creed: Revelations](https://en.m.wikipedia.org/wiki/Assassin%27s_Creed:_Revelations) | PC/PS3/X360 | Ubisoft | 2011 | no |
 | [Assassin's Creed III](https://en.wikipedia.org/wiki/Assassin%27s_Creed_III) |  PC/PS3/X360/Wii U | Ubisoft | 2012 | no |
 | [Assassin's Creed III: Liberation](https://en.wikipedia.org/wiki/Assassin%27s_Creed_III:_Liberation) | PC/PS3/X360 | Ubisoft | 2012 | no |
@@ -22,7 +22,7 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 | Company of Heroes: Opposing Fronts | PC | THQ | 2007 | no |
 | Darkwatch: Curse of the West | PS2/Xbox | Capcom/Ubisoft | 2005 | no |
 | Driver '76 | PSP | Ubisoft | 2007 | no |
-| [Driver San Francisco](https://en.wikipedia.org/wiki/Driver:_San_Francisco) | PC/PS3/X360 | Ubisoft | 2011 | [yes](https://github.com/ReHamster/AlcatrazServer) |
+| [Driver San Francisco](https://en.wikipedia.org/wiki/Driver:_San_Francisco) | PC/PS3/X360 | Ubisoft | 2011 | yes ([Alcatraz](https://github.com/ReHamster/AlcatrazServer)) |
 | Ghost Recon Online/Phantoms | PC | Ubisoft | 2014 | this project |
 | Ghost Recon Future Soldier | PC/PS3 | Ubisoft | 2012 | no |
 | Ghostbusters | PS3/X360 | Terminal Reality/Threewave/Atari | 2009 | no |
@@ -43,10 +43,10 @@ Note that Quazal was bought by Ubisoft in 2010 and some of the Ubi games release
 | Spartacus Legends | PS3/X360 | Ubisoft | 2013 | no |
 | Splinter Cell: Double Agent | PC | Ubisoft | 2006 | no |
 | TAB Arcade System | Arcades | TAB Austria | 2006 | no |
-| Test Drive Unlimited | PS2/PSP | Atari | 2006 | no |
+| Test Drive Unlimited | PS2/PSP | Atari | 2006 | in progress ([TDUW](https://tduworld.com/)) |
 | The Beatles: Rock Band | PS3/X360/Wii | Harmonix/MTV Games/EA | 2009 | no |
 | The Conduit | Wii | High Voltage Software/Sega | 2009 | no |
-| The Crew | PC/PS4/X360 | Ubisoft | 2014 | no |
+| The Crew | PC/PS4/X360 | Ubisoft | 2014 | in progress ([TCU](https://discord.com/invite/gUczTkphGE)) |
 | TNA Impact! | PS3/X360 | Midway | 2008 | no |
 | Tomb Raider 2013 | PC/PS3/X360 | Square Enix| 2013 | no |
 | Turtles In Time - Re-Shelled | PS3/X360 | Ubisoft | 2009 | no |

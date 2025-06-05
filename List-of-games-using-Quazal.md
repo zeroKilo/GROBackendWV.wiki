@@ -43,6 +43,7 @@ For Nintendo's NEX title support see Pretendo's [list](https://wiki.pretendo.zip
 | Rock Band 2 | PS3/X360/Wii | Harmonix/EA | 2008 | no |
 | Rocky Balboa | PSP | Ubisoft | 2007 | no |
 | Spartacus Legends | PS3/X360 | Ubisoft | 2013 | no |
+| [Split/Second](https://en.wikipedia.org/wiki/Split/Second:_Velocity) | PC/PS3/PSP/X360 | Disney Interactive Studios | 2010 | no |
 | Splinter Cell: Double Agent | PC | Ubisoft | 2006 | no |
 | TAB Arcade System | Arcades | TAB Austria | 2006 | no |
 | Test Drive Unlimited | PS2/PSP | Atari | 2006 | [TDUW](https://tduworld.com/) (in progress) |

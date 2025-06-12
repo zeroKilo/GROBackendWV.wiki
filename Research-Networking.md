@@ -19,7 +19,7 @@ The main _Quazal_'s legacy products included are NetZ, Rendez Vous and Duplicate
 
 ### Common
 
-* [TCP Webrequest](https://github.com/zeroKilo/GROBackendWV/wiki/TCP-Webrequests)
+* [HTTP Online Config Service](https://github.com/zeroKilo/GROBackendWV/wiki/HTTP-Online-Config-Service)
 * [PRUDP/Quazal/NetZ](https://github.com/zeroKilo/GROBackendWV/wiki/PRUDP-Quazal-NetZ)
 * [PRUDP/Quazal/NetZ Packet Processing](https://github.com/zeroKilo/GROBackendWV/wiki/Packet-Processing)
 

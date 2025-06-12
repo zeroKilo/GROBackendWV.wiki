@@ -1,35 +1,27 @@
-# TCP Webrequests
+# Example exchange
 
-## Example Request:
+## Request
 
-`GET /OnlineConfigService.svc/GetOnlineConfig?onlineConfigID=23ad683803a0457cabce83f905811dbc&target=client HTTP/1.1`
+```
+GET /OnlineConfigService.svc/GetOnlineConfig?onlineConfigID=23ad683803a0457cabce83f905811dbc&target=client HTTP/1.1
+Accept: */*
+Host: onlineconfigservice.ubi.com
+Port: 10264
+```
 
-`Accept: */*`
+## Response
+```
+HTTP/1.1 200 OK
+Cache-Control: private
+Content-Length: 699
+Content-Type: application/json; charset=utf-8
+Server: Microsoft-IIS/7.5
+X-AspNet-Version: 2.0.50727
+X-Powered-By: ASP.NET
+Date: Fri, 01 Nov 2019 14:04:13 GMT
+```
 
-`Host: onlineconfigservice.ubi.com`
-
-`Port: 10264`
-
-## Example Reply
-
-`HTTP/1.1 200 OK`
-
-`Cache-Control: private`
-
-`Content-Length: 699`
-
-`Content-Type: application/json; charset=utf-8`
-
-`Server: Microsoft-IIS/7.5`
-
-`X-AspNet-Version: 2.0.50727`
-
-`X-Powered-By: ASP.NET`
-
-`Date: Fri, 01 Nov 2019 14:04:13 GMT`
-
-
-```javascript
+```json
 [
     {
        "Name":"SandboxUrl",

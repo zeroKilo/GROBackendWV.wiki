@@ -1,7 +1,7 @@
 # Overview 
-Namespace items supply all the RTTI available for all the types of elements listed below.
+Namespace items are DDL tree elements that can hold service and network object structure definitions.
 
-The type information can be parsed from a tree-like structure from any Quazal game's binary using Namespace Parser tool (formerly Dare Parser).
+The type information can be parsed from `ParseTree` structure for any Quazal game using DDL Parser tool (formerly Namespace/Dare Parser).
 
 # Namespace types
 

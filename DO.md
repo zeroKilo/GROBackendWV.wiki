@@ -5,7 +5,7 @@ DO protocol generally stays the same (minor changes in message IDs between old a
 * [Classes](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Classes)
 * [Packet Format](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Packet-Format)
 
-## Methods
+## Messages
 * 0x00 = [JoinRequestMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Join-Request-Message)
 * 0x01 = [JoinResponseMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Join-Response-Message)
 * 0x02 = UpdateMessage

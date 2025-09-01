@@ -1,34 +1,42 @@
 # DO Join Request Message
 
-* `BYTE byType; //0 for JoinRequestMessage`
-* `Quazal::ProcessAuthentication pAuth; //see below`
-* `Quazal::StationIdentification sInfo; //see below`
+| Type | Name |
+|:-:|--|
+| uint8 | [doMsgType](https://github.com/zeroKilo/GROBackendWV/wiki/DO#messages) (0) |
+| [ProcessAuthentication](#quazalprocessauthentication) | pAuth |
+| [StationIdentification](#quazalstationidentification) | sInfo |
 
 ## Quazal::ProcessAuthentication
-* `BYTE  structVersion; //should be 0x2`
-* `BYTE  libraryVersion; //should be 0x2`
-* `BYTE  unknown; //should be 0xA`
-* `DWORD quazalMajorVersion; //should be 0x10004`
-* `DWORD quazalMinorVersion; //should be 0x1CA2B`
-* `DWORD titleChecksum; //should be 0x6BD`
-* `DWORD protocolFlags; //should be 0x0`
+
+| Type | Name | Example value |
+|:-:|--|--|
+| uint8 | structVersion | 2 |
+| uint8 | libraryVersion | 2 |
+| uint8 | unknown | 10 |
+| uint32 | quazalMajorVersion | 0x10004 |
+| uint32 | quazalMinorVersion | 0x1CA2B |
+| uint32 | titleChecksum | 0x6BD |
+| uint32 | protocolFlags | 0 |
 
 ## Quazal::StationIdentification
-* `DWORD m_strIdentificationToken;`
-* `DWORD m_strProcessName;`
-* `DWORD m_uiProcessType;`
-* `DWORD m_uiProductVersion;`
+
+| Type | Name |
+|:-:|--|
+| [string](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | m_strIdentificationToken |
+| [string](https://github.com/kinnay/NintendoClients/wiki/NEX-Common-Types#string) | m_strProcessName |
+| uint32 | m_uiProcessType |
+| uint32 | m_uiProductVersion |
 
 ## Title Checksum Algorithm
-the checksum is simply the sum of all ascii chars in the game title
+The checksum is simply the sum of all ascii chars in the game title; for example:
 
-example: 
-1. String of game title = "Ghost.Recon.Online" 
-2. Hex bytes of string = `47 68 6F 73 74 2E 52 65 63 6F 6E 2E 4F 6E 6C 69 6E 65`
-3. Sum = 0x6BD
+1. String of game title: `Ghost.Recon.Online`
+2. Hex bytes of string: `47 68 6F 73 74 2E 52 65 63 6F 6E 2E 4F 6E 6C 69 6E 65`
+3. Sum: 0x6BD
+
 ## Example Message
 
-`
+
 
 	13.05.2020 22:07:20 : [05][UDP Dedicated Server] received : UDPPacket { DATA ( R WS )}
 	13.05.2020 22:07:20 : [10][UDP Dedicated Server] received : 11 11 72 25 78 56 34 12 03 00 00 21 00 02 78 9C 53 62 00 02 26 26 2E 16 06 46 06 ED 53 8C 0C 7B D9 18 C0 80 11 8C 60 E0 23 00 33 65 02 E2 A6 
@@ -45,17 +53,18 @@ example:
 		PayLoad      : 22 00 00 00 00 02 02 0A 04 00 01 00 2B CA 01 00 BD 06 00 00 00 00 00 00 01 00 00 01 00 00 00 00 00 00 00 00 00 00 F1 
 		Checksum     : 0xA6
 	}
-	BYTE  00 		//DO method = JoinRequest
-				//Quazal::ProcessAuthentication
-	BYTE  02 		//Structure Version
-	BYTE  02 		//Library Protocol
-	BYTE  0A 		//unknown, should be 0xA
-	DWORD 04 00 01 00	//Quazal Major Version
-	DWORD 2B CA 01 00	//Quazal Minor Version
-	DWORD BD 06 00 00	//Title Checksum
-	DWORD 00 00 00 00	//Protocol Flags
-				//Quazal::StationIdentification
-	DWORD 01 00 00		//m_strIdentificationToken
-	DWORD 01 00 00		//m_strProcessName
-	DWORD 00 00 00 00	//m_uiProcessType
-	DWORD 00 00 00 00	//m_uiProductVersion`
+
+	BYTE  00 		// DO method = JoinRequest
+	//Quazal::ProcessAuthentication
+	BYTE  02 		// Structure Version
+	BYTE  02 		// Library Protocol
+	BYTE  0A 		// unknown, should be 0xA
+	DWORD 04 00 01 00	// Quazal Major Version
+	DWORD 2B CA 01 00	// Quazal Minor Version
+	DWORD BD 06 00 00	// Title Checksum
+	DWORD 00 00 00 00	// Protocol Flags
+	//Quazal::StationIdentification
+	DWORD 01 00 00		// m_strIdentificationToken
+	DWORD 01 00 00		// m_strProcessName
+	DWORD 00 00 00 00	// m_uiProcessType
+	DWORD 00 00 00 00	// m_uiProductVersion

@@ -11,7 +11,7 @@
 | Type | Name | Example value |
 |:-:|--|--|
 | uint8 | structVersion | 2 |
-| uint8 | libraryVersion | 2 |
+| uint8 | libraryProtoVersion | 2 |
 | uint8 | unknown | 10 |
 | uint32 | quazalMajorVersion | 0x10004 |
 | uint32 | quazalMinorVersion | 0x1CA2B |

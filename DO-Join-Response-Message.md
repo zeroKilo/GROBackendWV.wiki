@@ -1,7 +1,10 @@
 # DO Join Response Message
 
-* `BYTE byType				//1 for JoinResponseMessage`
-* `BYTE Success			//bool for join success, should be 1`
-* `DWORD clientStationID`
-* `DWORD masterStationID`
-* `WORD count				//0 for now, List of BootstrapStationURLs`
+| Type | Name |
+|:-:|--|
+| uint8 | [doMsgType](https://github.com/zeroKilo/GROBackendWV/wiki/DO#messages) (1) |
+| bool | success |
+| uint32 | clientStationID |
+| uint32 | masterStationID |
+| uint16 | count |
+| list\<BootstrapStationURL> | bootstrapURLs |

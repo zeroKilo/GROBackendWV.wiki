@@ -1,11 +1,13 @@
 # DO RMCCall Message
 
-(this method is used to enable [DO RMC Calls](https://github.com/zeroKilo/GROBackendWV/wiki/DO-RMC-Calls))
+This message enables [DO RMC](https://github.com/zeroKilo/GROBackendWV/wiki/DO-RMC-Calls).
 
-* `BYTE byType`
-* `WORD callID`
-* `DWORD flags`
-* `DWORD sourceID`
-* `DWORD targetObject //of DOC class`
-* `WORD DOC_methodID`
-* `double elapsedTime`
+| Type | Name |
+|:-:|--|
+| uint8 | [doMsgType](https://github.com/zeroKilo/GROBackendWV/wiki/DO#messages) (10) |
+| uint16 | callID |
+| uint32 | flags |
+| uint32 | sourceID |
+| uint32 | docTargetObject |
+| uint16 | docMethodID |
+| double | elapsedTime |

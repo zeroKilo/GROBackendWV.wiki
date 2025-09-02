@@ -11,7 +11,7 @@ DO protocol generally stays the same (minor changes in message IDs between old a
 * 0x02 = UpdateMessage
 * 0x04 = DeleteMessage
 * 0x05 = ActionMessage
-* 0x08 = CallOutcomeMessage
+* 0x08 = [CallOutcomeMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Call-Outcome-Message)
 * 0x0A = [RMCCallMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-RMCCallMessage)
 * 0x0B = RMCResponseMessage
 * 0x0D = FetchRequestMessage

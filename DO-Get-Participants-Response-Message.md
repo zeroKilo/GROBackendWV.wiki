@@ -1,5 +1,7 @@
 # DO Get Participants Response Message
 
-* `BYTE byType				//0x15 for GetParticipantsResponseMessage`
-* `BYTE Success			//bool for join success, should be 1`
-* `DWORD count				//0 for now, List of participants`
+| Type | Name |
+|:-:|--|
+| uint8 | [doMsgType](https://github.com/zeroKilo/GROBackendWV/wiki/DO#messages) (15) |
+| bool | bSuccess |
+| list<list<StationURL>> | lstParticipants |

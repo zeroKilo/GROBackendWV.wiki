@@ -10,4 +10,6 @@ This message enables [DO RMC](https://github.com/zeroKilo/GROBackendWV/wiki/DO-R
 | uint32 | sourceID |
 | uint32 | docTargetObject |
 | uint16 | docMethodID |
-| double | elapsedTime |
+| double | elapsedTime* |
+
+*Fields after `docMethodID` are optional and vary.

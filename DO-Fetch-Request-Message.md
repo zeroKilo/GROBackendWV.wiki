@@ -4,4 +4,4 @@
 |:-:|--|
 | uint16 | callID |
 | uint32 | fetchedDO |
-| uint32 | sourceStation |
+| uint32 | masterStation |

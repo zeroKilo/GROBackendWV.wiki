@@ -8,7 +8,7 @@ DO protocol generally stays the same (minor changes in message IDs between old a
 ## Messages
 * 0x00 = [JoinRequestMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Join-Request-Message)
 * 0x01 = [JoinResponseMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Join-Response-Message)
-* 0x02 = UpdateMessage
+* 0x02 = [UpdateMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Update-Message)
 * 0x04 = DeleteMessage
 * 0x05 = ActionMessage
 * 0x08 = [CallOutcomeMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Call-Outcome-Message)

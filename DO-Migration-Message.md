@@ -2,7 +2,7 @@
 
 | Type | Name |
 |:-:|--|
-| uint8 | [doMsgType](https://github.com/zeroKilo/GROBackendWV/wiki/DO#messages) (13) |
+| uint8 | [doMsgType](https://github.com/zeroKilo/GROBackendWV/wiki/DO#messages) (17) |
 | uint16 | callID |
 | uint32 | sourceStation |
 | uint32 | recipientStation |

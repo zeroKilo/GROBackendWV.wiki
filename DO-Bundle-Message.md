@@ -1,9 +1,8 @@
 # DO Bundle Message
-this is used for sending multiple DO messages at once
-* `BYTE byType				//F for Bundle Message`
+Used for sending multiple DO messages at once. Each contained message has its own header (size followed by message ID).
 
-then for each message inside:
-* `DWORD size`
-* `BYTE[size] message`
-
-at the end of the message DWORD 0 is expected, indicating the next message has no size
+| Type | Name |
+|:-:|--|
+| uint8 | [doMsgType](https://github.com/zeroKilo/GROBackendWV/wiki/DO#messages) (15) |
+|  | messages |
+| uint32 | endOfBundle (0) |

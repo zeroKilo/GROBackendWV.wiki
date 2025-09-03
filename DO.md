@@ -14,7 +14,7 @@ DO protocol generally stays the same (minor changes in message IDs between old a
 * 0x08 = [CallOutcomeMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Call-Outcome-Message)
 * 0x0A = [RMCCallMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-RMCCallMessage)
 * 0x0B = [RMCResponseMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-RMC-Response-Message)
-* 0x0D = FetchRequestMessage
+* 0x0D = [FetchRequestMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Fetch-Request-Message)
 * 0x0F = [BundleMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Bundle-Message)
 * 0x11 = [MigrationMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Migration-Message)
 * 0x12 = CreateDuplicaMessage

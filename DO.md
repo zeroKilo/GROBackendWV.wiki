@@ -17,7 +17,7 @@ DO protocol generally stays the same (minor changes in message IDs between old a
 * 0x0D = [FetchRequestMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Fetch-Request-Message)
 * 0x0F = [BundleMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Bundle-Message)
 * 0x11 = [MigrationMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Migration-Message)
-* 0x12 = CreateDuplicaMessage
+* 0x12 = [CreateDuplicaMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Create-Duplica-Message)
 * 0x13 = [CreateAndPromoteDuplicaMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Create-And-Promote-Duplica-Message)
 * 0x14 = [GetParticipantsRequestMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Get-Participants-Request-Message)
 * 0x15 = [GetParticipantsResponseMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-Get-Participants-Response-Message)

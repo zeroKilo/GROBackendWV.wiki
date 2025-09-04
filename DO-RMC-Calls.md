@@ -1,39 +1,39 @@
 # DO RMC Calls
+These calls are done over DO packets with [RMC Call](https://github.com/zeroKilo/GROBackendWV/wiki/DO-RMCCallMessage) messages.
 
-these calls are done over DO packets with the method [RMC Call](https://github.com/zeroKilo/GROBackendWV/wiki/DO-RMCCallMessage)
+## Methods
+Some basic methods like `RootDO`'s `AddDuplicaLocation` are defined by OSDK library and shared across games, other like `AskForSettingPlayerParameters` are engine- or game-specific.
 
-## Registered Methods
-
-Some basic methods like `RootDO`'s `AddDuplicaLocation` are defined by osdk library and shared across games, other like `AskForSettingPlayerParameters` are engine- or game-specific.
-
-* ID 01 = AddDuplicaLocation
-* ID 02 = DeleteDuplica
-* ID 03 = RemoveFromCachedDuplicationSet
-* ID 04 = AdjustTime
-* ID 05 = SyncRequest
-* ID 06 = SyncResponse
-* ID 07 = AskForSettingPlayerParameters
-* ID 08 = AskForSettingPlayerState
-* ID 09 = SetPlayerParameters
-* ID 10 = SetPlayerState
-* ID 11 = SetPlayerIdentity
-* ID 12 = SetPlayerRDVInfo
-* ID 13 = AskForSettingSessionParameters
-* ID 14 = Disconnect
-* ID 15 = IncreasePlayerNb
-* ID 16 = OnEndMatch
-* ID 17 = OnStartMatch
-* ID 18 = PlayVoiceChat
-* ID 19 = PlayVoiceChatWithMutedPlayers
-* ID 20 = UpdateSessionHostAfterMigration
-* ID 21 = RequestIDRangeFromMaster
-* ID 22 = ConfirmElection
-* ID 23 = DeclinePromotion
-* ID 24 = ElectNewMaster
-* ID 25 = KickOut
-* ID 26 = ReportFault
-* ID 27 = RetrieveURLs
-* ID 28 = SynchronizeTermination
-* ID 29 = SignalAsFaulty
-* ID 30 = [ProcessMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-RMC-Broadcast-Messages)
-* ID 31 = RouteMessage
+| ID | DO class | Method |
+|:-:|:-:|--|
+| 1 | RootDO | AddDuplicaLocation |
+| 2 | RootDO | DeleteDuplica |
+| 3 | RootDO | RemoveFromCachedDuplicationSet |
+| 4 | SessionClock | AdjustTime |
+| 5 | SessionClock | SyncRequest |
+| 6 | SessionClock | SyncResponse |
+| 7 | SES_cl_Player_NetZ | AskForSettingPlayerParameters |
+| 8 | SES_cl_Player_NetZ | AskForSettingPlayerState |
+| 9 | SES_cl_Player_NetZ | SetPlayerParameters |
+| 10 | SES_cl_Player_NetZ | SetPlayerState |
+| 11 | SES_cl_RDVInfo_NetZ | SetPlayerIdentity |
+| 12 | SES_cl_RDVInfo_NetZ | SetPlayerRDVInfo |
+| 13 | SES_cl_SessionInfos | AskForSettingSessionParameters |
+| 14 | SES_cl_SessionInfos | Disconnect |
+| 15 | SES_cl_SessionInfos | IncreasePlayerNb |
+| 16 | SES_cl_SessionInfos | OnEndMatch |
+| 17 | SES_cl_SessionInfos | OnStartMatch |
+| 18 | SES_cl_SessionInfos | PlayVoiceChat |
+| 19 | SES_cl_SessionInfos | PlayVoiceChatWithMutedPlayers |
+| 20 | SES_cl_SessionInfos | UpdateSessionHostAfterMigration |
+| 21 | IDGenerator | RequestIDRangeFromMaster |
+| 22 | PromotionReferee | ConfirmElection |
+| 23 | PromotionReferee | DeclinePromotion |
+| 24 | PromotionReferee | ElectNewMaster |
+| 25 | Session | KickOut |
+| 26 | Session | ReportFault |
+| 27 | Session | RetrieveURLs |
+| 28 | Session | SynchronizeTermination |
+| 29 | Station | SignalAsFaulty |
+| 30 | NET_MessageBroker | [ProcessMessage](https://github.com/zeroKilo/GROBackendWV/wiki/DO-RMC-Broadcast-Messages) |
+| 31 | NET_MessageBroker | RouteMessage |

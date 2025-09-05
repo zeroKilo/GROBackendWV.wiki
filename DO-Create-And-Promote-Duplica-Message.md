@@ -52,4 +52,4 @@ After the header follows the discovery message, it contains 4 parts. Each part s
 
 | Type | Name |
 |:-:|--|
-| uint16 | m_StationState |
+| uint16 | m_ui16State |

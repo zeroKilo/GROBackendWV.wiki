@@ -1,9 +1,8 @@
 # CONNECT Packet
 
-this packet is the second UDP packet a client sends. Its used to give the server an ID, which he will use for all future packets as signature ID. in the connection to the secure server this packet also contains a payload. This payload is a kerberos ticket aquired from the authentication/redirector server.
+This packet is the second UDP packet a client sends. Its used to give the server an ID, which it will use for all future packets as signature ID. While connecting to the secure server, this packet also contains a payload with the kerberos ticket acquired from the authentication/redirector server.
 
-## Example Packet Exchange with Authentication Server
-`
+## Example packet exchange with Authentication Server
 
 	09.11.2019 18:47:44 : [UDP Redirector] received : 3F 31 31 1F 78 56 34 12 01 00 01 00 26 7F 5E 
 	09.11.2019 18:47:44 : [UDP Redirector] received : UDPPacket {

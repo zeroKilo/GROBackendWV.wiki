@@ -33,7 +33,7 @@ This packet is the second UDP packet a client sends. Its used to give the server
 		Checksum     : 0x36
 	}
 	
-	09.11.2019 18:47:44 : [UDP Redirector] send : UDPPacket { CONNECT (  A   )}`
+	09.11.2019 18:47:44 : [UDP Redirector] send : UDPPacket { CONNECT (  A   )}
 
 ## Example packet exchange with Secure Server
 
@@ -67,4 +67,4 @@ This packet is the second UDP packet a client sends. Its used to give the server
 		Checksum     : 0x3B
 	}
 	
-	09.11.2019 18:47:45 : [UDP Main] send : UDPPacket { CONNECT (  A   )}`
+	09.11.2019 18:47:45 : [UDP Main] send : UDPPacket { CONNECT (  A   )}

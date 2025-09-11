@@ -35,8 +35,7 @@ This packet is the second UDP packet a client sends. Its used to give the server
 	
 	09.11.2019 18:47:44 : [UDP Redirector] send : UDPPacket { CONNECT (  A   )}`
 
-## Example Packet Exchange with Secure Server
-`
+## Example packet exchange with Secure Server
 
 	09.11.2019 18:47:45 : [UDP Main] received : 3F 31 31 B6 78 56 34 12 01 00 01 00 27 7F 0F A3 44 DB 13 89 0D 1B A3 83 F7 2E D9 8C 7E CB D8 5B 3F 46 6D 77 AC F1 F5 AD D6 95 1F 1B 56 5A 7E 92 AB 6D C4 AE 63 8B FA F3 AB E5 3C 9E C1 E4 2B 0D F8 C0 F7 C9 A6 25 82 06 65 E8 59 5A E3 AE 51 99 A1 E7 2E 62 31 84 A6 47 
 	09.11.2019 18:47:45 : [UDP Main] received : UDPPacket {

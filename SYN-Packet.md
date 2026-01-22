@@ -4,8 +4,6 @@ this packet is the first UDP packet a client sends to make a connection. Session
 
 ## Example Exchange
 
-`
-
 	09.11.2019 18:47:44 : [UDP Redirector] received : 3F 31 20 00 00 00 00 00 00 00 00 00 00 00 73 
 	09.11.2019 18:47:44 : [UDP Redirector] received : UDPPacket {
 		From         : VPort[port=15 type=OldRVSec]
@@ -37,4 +35,3 @@ this packet is the first UDP packet a client sends to make a connection. Session
 		Checksum     : 0x6F
 	}
 	09.11.2019 18:47:44 : [UDP Redirector] send : UDPPacket { SYN (  A   )}
-	`
